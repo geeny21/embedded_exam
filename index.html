@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>기능사 필기 모의고사</title>
+<title>임베디드기능사 필기 모의고사</title>
 <style>
   :root {
     --bg: #f4f5fb; --card: #fff; --text: #171a2b; --muted: #6b7085; --line: #e4e6f0;
@@ -324,7 +324,7 @@ function drawSetup() {
     : `${chosen.length}개 회차 · ${catName} · ${count}문제 · ${s.minutes}분`;
 
   app.innerHTML = `<main>
-    <div class="hero"><h1>전자계산기기능사 필기 모의고사</h1><p>회차와 영역을 골라 실전처럼 풀어 보세요.</p></div>
+    <div class="hero"><h1>임베디드기능사 필기 모의고사</h1><p>회차와 영역을 골라 실전처럼 풀어 보세요.</p></div>
     ${section("exam", "회차", `${chosen.length}개 선택`, `<label class="check all"><input type="checkbox" id="allExams" data-key="all">전체</label>${rounds}`)}
     ${section("cat", "영역", `${cap}문제 가능`, `<div class="grid wide">${radios("cat", [["", "전체"], ...Object.entries(CATS)], s.cat)}</div>`)}
     ${section("count", "문제 수", ready ? `${count}문제` : "-", `<div class="grid">${radios("count", counts, ready ? count : "")}</div><p class="muted">${chosen.length === 1 ? "한 회차만 고르면 그 회차의 문제를 모두 낼 수 있습니다." : "여러 회차를 고르면 비슷한 문제는 하나만 냅니다."}</p>`)}
