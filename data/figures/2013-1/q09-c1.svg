@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 70" width="170" height="70" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>완만하게 상승한 뒤 급히 떨어지는 파형</title>
+<rect width="170" height="70" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 55 H35 Q38 12 70 12 V45 Q71 55 82 55 H95 Q98 12 128 12 V45 Q129 55 140 55 H160" />
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 58" width="190" height="58" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>직선으로 상승하는 파형</title>
+<rect width="190" height="58" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 10 H112" stroke-dasharray="5 4"/>
+<path d="M44 16 V38" />
+<path d="M44 11 L40 19 L48 19 Z" fill="#222" stroke="none"/>
+<path d="M44 43 L40 35 L48 35 Z" fill="#222" stroke="none"/>
+<text x="24" y="32" text-anchor="middle" fill="#222" stroke="none" font-style="italic">E</text>
+<path d="M22 44 H60 L112 10 V44 H165" />
+<text x="175" y="49" text-anchor="middle" fill="#222" stroke="none" font-style="italic">t</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 145" width="320" height="145" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>RC 미분회로의 입력과 출력 파형</title>
+<rect width="320" height="145" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="20" text-anchor="start" fill="#222" stroke="none">IN PUT</text>
+<text x="240" y="20" text-anchor="start" fill="#222" stroke="none">OUT PUT</text>
+<circle cx="75" cy="30" r="3.5" fill="#fff"/>
+<circle cx="255" cy="30" r="3.5" fill="#fff"/>
+<circle cx="75" cy="130" r="3.5" fill="#fff"/>
+<circle cx="255" cy="130" r="3.5" fill="#fff"/>
+<path d="M79 30 H115.5 M123.5 30 H160 M115.5 20 V40 M123.5 20 V40" />
+<path d="M160 30 H251 M79 130 H251" />
+<path d="M175 30 V62.0 L181 65.0 L169 71.0 L181 77.0 L169 83.0 L181 89.0 L169 95.0 L175 98.0 V130" />
+<circle cx="175" cy="30" r="3" fill="#222" stroke="none"/>
+<circle cx="175" cy="130" r="3" fill="#222" stroke="none"/>
+<text x="120" y="16" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4"></tspan></text>
+<text x="196" y="85" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<path d="M20 95 H35 V70 H55 V95 H75 V70 H95 V95 H115" />
+<path d="M225 80 H240 V55 Q243 78 258 80 V105 Q262 82 276 80 V55 Q279 78 294 80" />
+</g>
+</svg>

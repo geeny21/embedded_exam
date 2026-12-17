@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A, B의 XOR 출력과 C를 XNOR 게이트에 입력</title>
+<rect width="300" height="120" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="40" cy="20" r="3.5" fill="#fff"/>
+<circle cx="40" cy="44" r="3.5" fill="#fff"/>
+<circle cx="40" cy="92" r="3.5" fill="#fff"/>
+<path d="M90 14.0 Q119.9 14.0 136 32 Q119.9 50.0 90 50.0 Q102.88 32 90 14.0 Z" />
+<path d="M82 14 Q95 32 82 50" />
+<path d="M170 61.0 Q199.9 61.0 216 79 Q199.9 97.0 170 97.0 Q182.88 79 170 61.0 Z" />
+<path d="M162 61 Q175 79 162 97" />
+<circle cx="220" cy="79" r="4" fill="#fff"/>
+<path d="M44 20 H94 M44 44 H94 M136 32 H155 V66 H173 M44 92 H173 M224 79 H260" />
+<text x="22" y="25" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="22" y="49" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="22" y="97" text-anchor="middle" fill="#222" stroke="none">C</text>
+<text x="276" y="84" text-anchor="middle" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

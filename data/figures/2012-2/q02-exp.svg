@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 272" width="560" height="272" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>연산증폭기 적분기 회로의 입출력 파형</title>
+<rect width="560" height="272" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="60" y="18" text-anchor="middle" fill="#222" stroke="none">입력 신호</text>
+<text x="250" y="24" text-anchor="middle" fill="#222" stroke="none">〈적분기〉</text>
+<text x="455" y="14" text-anchor="middle" fill="#222" stroke="none">출력 신호</text>
+<text x="455" y="32" text-anchor="middle" fill="#222" stroke="none">(적분된 신호)</text>
+<path d="M145 40 H355 V240 H145 Z" stroke-dasharray="5 4"/>
+<path d="M60 137 V47 M60 95 H140" />
+<path d="M60 44 L56 52 L64 52 Z" fill="#222" stroke="none"/>
+<path d="M143 95 L135 91 L135 99 Z" fill="#222" stroke="none"/>
+<text x="46" y="51" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">i</tspan></text>
+<text x="138" y="112" text-anchor="middle" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M60 242 V152 M60 200 H140" />
+<path d="M60 149 L56 157 L64 157 Z" fill="#222" stroke="none"/>
+<path d="M143 200 L135 196 L135 204 Z" fill="#222" stroke="none"/>
+<text x="46" y="156" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">i</tspan></text>
+<text x="138" y="217" text-anchor="middle" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M420 137 V47 M420 95 H500" />
+<path d="M420 44 L416 52 L424 52 Z" fill="#222" stroke="none"/>
+<path d="M503 95 L495 91 L495 99 Z" fill="#222" stroke="none"/>
+<text x="406" y="51" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">o</tspan></text>
+<text x="498" y="112" text-anchor="middle" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M420 242 V152 M420 200 H500" />
+<path d="M420 149 L416 157 L424 157 Z" fill="#222" stroke="none"/>
+<path d="M503 200 L495 196 L495 204 Z" fill="#222" stroke="none"/>
+<text x="406" y="156" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">o</tspan></text>
+<text x="498" y="217" text-anchor="middle" fill="#222" stroke="none" font-style="italic">t</text>
+<text x="52" y="69" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="52" y="99" text-anchor="middle" fill="#222" stroke="none">0</text>
+<text x="52" y="174" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="52" y="204" text-anchor="middle" fill="#222" stroke="none">0</text>
+<path d="M60 65 H115" />
+<path d="M60 170 H78 V230 H96 V170 H114 V225" />
+<path d="M420 95 L490 140" />
+<path d="M420 170 L448 230 L474 170 L500 230" />
+<text x="20" y="99" text-anchor="middle" fill="#222" stroke="none">입력 1</text>
+<text x="20" y="204" text-anchor="middle" fill="#222" stroke="none">입력 2</text>
+<text x="528" y="99" text-anchor="middle" fill="#222" stroke="none">출력 1</text>
+<text x="528" y="204" text-anchor="middle" fill="#222" stroke="none">출력 2</text>
+<path d="M140 95 H145 M355 95 H415 M140 200 H145 M355 200 H415" stroke-dasharray="5 4"/>
+<path d="M250 135 L300 165 L250 195 Z" />
+<text x="261" y="152" text-anchor="middle" fill="#222" stroke="none">−</text>
+<text x="261" y="185" text-anchor="middle" fill="#222" stroke="none">+</text>
+<path d="M145 147 H165.5 L168.5 141 L174.5 153 L180.5 141 L186.5 153 L192.5 141 L198.5 153 L201.5 147 H222" />
+<path d="M222 147 H250" />
+<circle cx="222" cy="147" r="3" fill="#222" stroke="none"/>
+<text x="182" y="133" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4"></tspan></text>
+<path d="M222 147 V88" />
+<path d="M222 88 H271.0 M279.0 88 H328 M271.0 78 V98 M279.0 78 V98" />
+<path d="M328 88 V165" />
+<path d="M300 165 H355" />
+<circle cx="328" cy="165" r="3" fill="#222" stroke="none"/>
+<text x="264" y="113" text-anchor="middle" fill="#222" stroke="none">+</text>
+<text x="288" y="113" text-anchor="middle" fill="#222" stroke="none">−</text>
+<text x="275" y="71" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">p</tspan></text>
+<path d="M243 47 V59 M307 47 V59 M247 53 H260 M290 53 H303" />
+<path d="M246 53 L254 49 L254 57 Z" fill="#222" stroke="none"/>
+<path d="M304 53 L296 49 L296 57 Z" fill="#222" stroke="none"/>
+<text x="275" y="52" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">c</tspan></text>
+<path d="M160 162 H222 Q234 162 234 150 V135 Q234 123 246 123 H305" />
+<path d="M312 123 L304 119 L304 127 Z" fill="#222" stroke="none"/>
+<text x="292" y="141" text-anchor="middle" fill="#222" stroke="none" font-style="italic">I</text>
+<path d="M250 178 H228 V218" />
+<path d="M216 218 H240 M220 218 l-6 9 M228 218 l-6 9 M236 218 l-6 9" />
+<text x="270" y="262" text-anchor="middle" fill="#222" stroke="none">[적분기 회로의 입출력 파형]</text>
+</g>
+</svg>

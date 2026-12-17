@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 90" width="170" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>아래쪽이 기울어진 구형파</title>
+<rect width="170" height="90" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 15 H28 V75 L62 62 V15 H98 V75 L132 62 V15 H160" />
+</g>
+</svg>

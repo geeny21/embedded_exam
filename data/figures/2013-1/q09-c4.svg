@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 70" width="170" height="70" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>아래로만 뾰족하게 내려갔다가 돌아오는 파형</title>
+<rect width="170" height="70" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 12 H30 V58 Q36 13 62 12 H72 V58 Q78 13 104 12 H114 V58 Q120 13 146 12 H160" />
+</g>
+</svg>

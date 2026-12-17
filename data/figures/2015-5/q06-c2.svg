@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 90" width="170" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>일정 간격의 뾰족한 펄스 파형</title>
+<rect width="170" height="90" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 72 H28 C30 5 45 5 48 45 C50 70 55 72 65 72 H100 C102 5 117 5 120 45 C122 70 127 72 137 72 H160" />
+</g>
+</svg>

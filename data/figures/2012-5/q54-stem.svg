@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" width="280" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>XNOR 게이트 3개를 2단으로 연결</title>
+<rect width="280" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 10.0 Q92.5 10.0 110 30 Q92.5 50.0 60 50.0 Q74.0 30 60 10.0 Z" />
+<path d="M52 10 Q66 30 52 50" />
+<circle cx="114" cy="30" r="4" fill="#fff"/>
+<path d="M60 80.0 Q92.5 80.0 110 100 Q92.5 120.0 60 120.0 Q74.0 100 60 80.0 Z" />
+<path d="M52 80 Q66 100 52 120" />
+<circle cx="114" cy="100" r="4" fill="#fff"/>
+<path d="M180 45.0 Q212.5 45.0 230 65 Q212.5 85.0 180 85.0 Q194.0 65 180 45.0 Z" />
+<path d="M172 45 Q186 65 172 85" />
+<circle cx="234" cy="65" r="4" fill="#fff"/>
+<path d="M30 20 H63 M30 40 H63 M30 90 H63 M30 110 H63" />
+<path d="M118 30 H140 V55 H183" />
+<path d="M118 100 H140 V75 H183" />
+<path d="M238 65 H265" />
+<text x="18" y="25" text-anchor="middle" fill="#222" stroke="none">x</text>
+<text x="18" y="45" text-anchor="middle" fill="#222" stroke="none">y</text>
+<text x="18" y="95" text-anchor="middle" fill="#222" stroke="none">z</text>
+<text x="18" y="115" text-anchor="middle" fill="#222" stroke="none">p</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 110" width="300" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A의 부정과 B를 OR한 것을 A와 AND하는 회로</title>
+<rect width="300" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="14" y="20" text-anchor="middle" fill="#222" stroke="none">A</text>
+<circle cx="28" cy="15" r="3" fill="#222" stroke="none"/>
+<path d="M28 15 H210" />
+<circle cx="65" cy="15" r="3" fill="#222" stroke="none"/>
+<path d="M65 15 V68 H82" />
+<path d="M82 61.0 L96 68 L82 75.0 Z" />
+<circle cx="100" cy="68" r="4" fill="#fff"/>
+<path d="M104 68 H128" />
+<text x="14" y="92" text-anchor="middle" fill="#222" stroke="none">B</text>
+<circle cx="28" cy="86" r="3" fill="#222" stroke="none"/>
+<path d="M28 86 H128" />
+<path d="M122 61.0 Q148.0 61.0 162 77 Q148.0 93.0 122 93.0 Q133.2 77 122 61.0 Z" />
+<path d="M162 77 H190 V35 H210" />
+<path d="M210 8.0 H229.0 A17.0 17.0 0 0 1 229.0 42.0 H210 Z" />
+<path d="M250 25 H272" />
+<circle cx="272" cy="25" r="3" fill="#222" stroke="none"/>
+<text x="286" y="30" text-anchor="middle" fill="#222" stroke="none">F</text>
+</g>
+</svg>

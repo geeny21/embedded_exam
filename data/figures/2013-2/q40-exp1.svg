@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 430" width="270" height="430" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>프로그래밍 절차: 문제 분석, 입출력 설계, 순서도 작성, 코딩, 입력, 번역, 오류 수정, 실행, 문서화</title>
+<rect width="270" height="430" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M140 10 h120 v24 h-120 Z" />
+<text x="200" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="13">문제 분석</text>
+<path d="M140 56 h120 v24 h-120 Z" />
+<text x="200" y="73" text-anchor="middle" fill="#222" stroke="none" font-size="13">입출력 설계</text>
+<path d="M200 34 V56" />
+<path d="M200 56 L196 48 L204 48 Z" fill="#222" stroke="none"/>
+<path d="M140 102 h120 v24 h-120 Z" />
+<text x="200" y="119" text-anchor="middle" fill="#222" stroke="none" font-size="13">순서도 작성</text>
+<path d="M200 80 V102" />
+<path d="M200 102 L196 94 L204 94 Z" fill="#222" stroke="none"/>
+<path d="M140 148 h120 v24 h-120 Z" />
+<text x="200" y="165" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 코딩</text>
+<path d="M200 126 V148" />
+<path d="M200 148 L196 140 L204 140 Z" fill="#222" stroke="none"/>
+<path d="M140 194 h120 v24 h-120 Z" />
+<text x="200" y="211" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 입력</text>
+<path d="M200 172 V194" />
+<path d="M200 194 L196 186 L204 186 Z" fill="#222" stroke="none"/>
+<path d="M140 240 h120 v24 h-120 Z" />
+<text x="200" y="257" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 번역</text>
+<path d="M200 218 V240" />
+<path d="M200 240 L196 232 L204 232 Z" fill="#222" stroke="none"/>
+<path d="M5 240 h120 v24 h-120 Z" />
+<text x="65" y="257" text-anchor="middle" fill="#222" stroke="none" font-size="13">착오 수정</text>
+<path d="M65 240 V46 H196" />
+<path d="M200 46 L192 42 L192 50 Z" fill="#222" stroke="none"/>
+<path d="M65 92 H196" />
+<path d="M200 92 L192 88 L192 96 Z" fill="#222" stroke="none"/>
+<path d="M65 138 H196" />
+<path d="M200 138 L192 134 L192 142 Z" fill="#222" stroke="none"/>
+<path d="M65 184 H196" />
+<path d="M200 184 L192 180 L192 188 Z" fill="#222" stroke="none"/>
+<path d="M65 230 H196" />
+<path d="M200 230 L192 226 L192 234 Z" fill="#222" stroke="none"/>
+<path d="M200 264 V285" />
+<path d="M200 285 L196 277 L204 277 Z" fill="#222" stroke="none"/>
+<path d="M200 285 L260 305 L200 325 L140 305 Z" />
+<text x="200" y="310" text-anchor="middle" fill="#222" stroke="none" font-size="13">오류?</text>
+<path d="M140 305 H65 V266" />
+<path d="M65 264 L61 272 L69 272 Z" fill="#222" stroke="none"/>
+<text x="100" y="298" text-anchor="middle" fill="#222" stroke="none" font-size="12">YES</text>
+<path d="M200 325 V355" />
+<path d="M200 355 L196 347 L204 347 Z" fill="#222" stroke="none"/>
+<text x="183" y="343" text-anchor="middle" fill="#222" stroke="none" font-size="12">NO</text>
+<path d="M140 355 h120 v24 h-120 Z" />
+<text x="200" y="372" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 실행</text>
+<path d="M200 379 V400" />
+<path d="M200 400 L196 392 L204 392 Z" fill="#222" stroke="none"/>
+<path d="M140 400 h120 v24 h-120 Z" />
+<text x="200" y="417" text-anchor="middle" fill="#222" stroke="none" font-size="13">문서화</text>
+</g>
+</svg>

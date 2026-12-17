@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 82" width="200" height="82" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>NOT 게이트</title>
+<rect width="200" height="82" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="15" y="35" text-anchor="middle" fill="#222" stroke="none">A</text>
+<path d="M28 30 H90" />
+<path d="M90 7.0 L140 30 L90 53.0 Z" />
+<circle cx="144" cy="30" r="4" fill="#fff"/>
+<path d="M148 30 H158" />
+<text x="172" y="36" text-anchor="middle" fill="#222" stroke="none">A</text>
+<path d="M166 20 H178" />
+<text x="100" y="72" text-anchor="middle" fill="#222" stroke="none">C = A</text>
+<path d="M112 58 H122" />
+</g>
+</svg>

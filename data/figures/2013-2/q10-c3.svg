@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" width="240" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>가운데 부분이 0이 되고 꼭대기만 남은 파형</title>
+<rect width="240" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 125 V12" />
+<path d="M40 8 L36 16 L44 16 Z" fill="#222" stroke="none"/>
+<path d="M20 65 H215" />
+<path d="M220 65 L212 61 L212 69 Z" fill="#222" stroke="none"/>
+<text x="230" y="70" text-anchor="middle" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M40 20 H215 M40 110 H215 M130 20 V110" stroke-dasharray="5 4"/>
+<path d="M40 65 H58 Q68 20 82 20 T108 65 H148 Q158 110 172 110 T198 65 H212" />
+<text x="22" y="25" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">V<tspan font-size="11" dy="4">R</tspan></text>
+<text x="22" y="115" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">−V<tspan font-size="11" dy="4">R</tspan></text>
+<text x="30" y="80" text-anchor="middle" fill="#222" stroke="none">0</text>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 90" width="230" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>XOR 게이트</title>
+<rect width="230" height="90" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="15" y="25" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="15" y="49" text-anchor="middle" fill="#222" stroke="none">B</text>
+<path d="M28 20 H92 M28 44 H92" />
+<path d="M86 10.0 Q119.80000000000001 10.0 138 32 Q119.80000000000001 54.0 86 54.0 Q100.56 32 86 10.0 Z" />
+<path d="M78 10 Q93 32 78 54" />
+<path d="M138 32 H168" />
+<text x="195" y="37" text-anchor="middle" fill="#222" stroke="none">A⊕B</text>
+<text x="100" y="76" text-anchor="middle" fill="#222" stroke="none">C = A⊕B</text>
+</g>
+</svg>

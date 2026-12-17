@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>베이스에 Rb, 컬렉터에 Rc가 VCC에 연결되고 이미터가 접지된 고정 바이어스 회로</title>
+<rect width="300" height="175" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="25" cy="45" r="3.5" fill="#fff"/>
+<path d="M29 45 H105 M105 31 V59 M105 40 L125 23 V15 H260 M105 50 L125 68 V95" />
+
+<path d="M125 68 L115 65 L120 58 Z" fill="#222" stroke="none"/>
+<path d="M113 95 H137 M117 95 l-6 8 M125 95 l-6 8 M133 95 l-6 8" />
+<circle cx="55" cy="45" r="3" fill="#222" stroke="none"/>
+<path d="M55 45 V59.5 L61 62.5 L49 68.5 L61 74.5 L49 80.5 L61 86.5 L49 92.5 L55 95.5 V110" />
+<path d="M55 110 V135 H210 V152" />
+<path d="M210 15 V57.0 L216 60.0 L204 66.0 L216 72.0 L204 78.0 L216 84.0 L204 90.0 L210 93.0 V135" />
+<circle cx="210" cy="15" r="3" fill="#222" stroke="none"/>
+<circle cx="210" cy="135" r="3" fill="#222" stroke="none"/>
+<circle cx="264" cy="15" r="3.5" fill="#fff"/>
+<circle cx="210" cy="156" r="3.5" fill="#fff"/>
+<text x="62" y="24" text-anchor="middle" fill="#222" stroke="none" font-size="13">β=49</text>
+<text x="75" y="84" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>b</tspan></text>
+<text x="230" y="80" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>c</tspan></text>
+<text x="236" y="161" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>CC</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" width="240" height="140" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>VR을 중심으로 0에서 2VR 사이에서 잘린 파형</title>
+<rect width="240" height="140" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 135 V12" />
+<path d="M40 8 L36 16 L44 16 Z" fill="#222" stroke="none"/>
+<path d="M20 115 H215" />
+<path d="M220 115 L212 111 L212 119 Z" fill="#222" stroke="none"/>
+<text x="230" y="120" text-anchor="middle" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M40 30 H215 M40 72 H215 M130 30 V115" stroke-dasharray="5 4"/>
+<path d="M40 72 L68 30 H100 L130 72 L160 115 H190 L215 72 L228 30" />
+<text x="22" y="35" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">2V<tspan font-size="11" dy="4">R</tspan></text>
+<text x="22" y="77" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">V<tspan font-size="11" dy="4">R</tspan></text>
+<text x="30" y="130" text-anchor="middle" fill="#222" stroke="none">0</text>
+</g>
+</svg>

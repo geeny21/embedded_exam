@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 170" width="250" height="170" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A는 2~3구간에서 1, B는 1구간과 3구간에서 1, Y는 1~3구간에서 1인 파형</title>
+<rect width="250" height="170" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 8 V160" stroke-dasharray="5 4"/>
+<path d="M107 8 V160" stroke-dasharray="5 4"/>
+<path d="M144 8 V160" stroke-dasharray="5 4"/>
+<path d="M181 8 V160" stroke-dasharray="5 4"/>
+<text x="22" y="55" text-anchor="middle" fill="#222" stroke="none">A</text>
+<path d="M34 50 H107 V22 H181 V50 H215" />
+<text x="22" y="100" text-anchor="middle" fill="#222" stroke="none">B</text>
+<path d="M34 95 H70 V66 H107 V95 H144 V66 H181 V95 H215" />
+<text x="22" y="145" text-anchor="middle" fill="#222" stroke="none">Y</text>
+<path d="M34 140 H70 V114 H181 V140 H215" />
+</g>
+</svg>

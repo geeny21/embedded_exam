@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 130" width="330" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A와 B의 AND, C와 NOT D의 AND를 OR 게이트에 입력</title>
+<rect width="330" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 18 H70 M30 40 H70" />
+<path d="M70 11.0 H98.0 A18.0 18.0 0 0 1 98.0 47.0 H70 Z" />
+<path d="M30 80 H160 M30 104 H75" />
+<path d="M75 94.0 L95 104 L75 114.0 Z" />
+<circle cx="99" cy="104" r="4" fill="#fff"/>
+<path d="M103 104 H160" />
+<path d="M160 74.0 H188.0 A18.0 18.0 0 0 1 188.0 110.0 H160 Z" />
+<path d="M116 29 H236 M206 92 H220 V56 H236" />
+<path d="M230 22.0 Q261.2 22.0 278 42 Q261.2 62.0 230 62.0 Q243.44 42 230 22.0 Z" />
+<path d="M278 42 H290" />
+<text x="18" y="23" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="18" y="45" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="18" y="85" text-anchor="middle" fill="#222" stroke="none">C</text>
+<text x="18" y="109" text-anchor="middle" fill="#222" stroke="none">D</text>
+<text x="310" y="47" text-anchor="middle" fill="#222" stroke="none" font-size="13">OUT</text>
+</g>
+</svg>

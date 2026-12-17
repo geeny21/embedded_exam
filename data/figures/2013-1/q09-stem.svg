@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 135" width="250" height="135" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>직렬 C, 병렬 R로 된 회로에 구형파 입력</title>
+<rect width="250" height="135" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="30" cy="20" r="3.5" fill="#fff"/>
+<path d="M34 20 H86 M94 20 H216 M86 10 V30 M94 10 V30" />
+<circle cx="220" cy="20" r="3.5" fill="#fff"/>
+<circle cx="30" cy="120" r="3.5" fill="#fff"/>
+<path d="M34 120 H216" />
+<circle cx="220" cy="120" r="3.5" fill="#fff"/>
+<path d="M160 20 V52.0 L166 55.0 L154 61.0 L166 67.0 L154 73.0 L166 79.0 L154 85.0 L160 88.0 V120" />
+<text x="55" y="44" text-anchor="middle" fill="#222" stroke="none" font-size="13">입력</text>
+<path d="M35 62 H43 V50 H51 V62 H59 V50 H67 V62 H75" />
+<text x="90" y="62" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="138" y="68" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<text x="136" y="85" text-anchor="middle" fill="#222" stroke="none" font-size="13">출력</text>
+<circle cx="160" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="160" cy="120" r="3" fill="#222" stroke="none"/>
+</g>
+</svg>

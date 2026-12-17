@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 80" width="170" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>윗부분과 아랫부분이 기울어진 구형파</title>
+<rect width="170" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 40 H160" />
+<path d="M20 40 V10 L40 15 V72 L62 66 V10 L82 15 V72 L104 66 V10 L124 15 V72 L134 68" />
+</g>
+</svg>

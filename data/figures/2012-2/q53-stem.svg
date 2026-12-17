@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" width="320" height="170" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>직렬 스위치 회로</title>
+<rect width="320" height="170" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 88 V20 H260 V60 M260 100 V140 H212 M168 140 H128 M84 140 H40 V116" />
+<circle cx="40" cy="102" r="14"/>
+<text x="40" y="107" text-anchor="middle" fill="#222" stroke="none">N</text>
+<circle cx="88" cy="140" r="3.5" fill="#fff"/>
+<circle cx="124" cy="140" r="3.5" fill="#fff"/>
+<path d="M91 138 L124 126" />
+<text x="106" y="160" text-anchor="middle" fill="#222" stroke="none">A</text>
+<circle cx="172" cy="140" r="3.5" fill="#fff"/>
+<circle cx="208" cy="140" r="3.5" fill="#fff"/>
+<path d="M175 138 L208 126" />
+<text x="190" y="160" text-anchor="middle" fill="#222" stroke="none">B</text>
+<circle cx="260" cy="80" r="20"/>
+<path d="M260 60 C244 72 276 74 260 80 C244 86 276 88 260 100" />
+<path d="M284 64 L296 56 M286 74 L300 70 M287 84 L301 85 M284 94 L296 101 M278 56 L286 45" />
+</g>
+</svg>

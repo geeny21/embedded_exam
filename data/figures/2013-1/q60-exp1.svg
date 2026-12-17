@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>NOR 게이트는 OR 게이트 뒤에 NOT 게이트를 붙인 것과 같다</title>
+<rect width="260" height="160" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 20 H66 M30 44 H66" />
+<path d="M60 14.0 Q89.9 14.0 106 32 Q89.9 50.0 60 50.0 Q72.88 32 60 14.0 Z" />
+<circle cx="110" cy="32" r="4" fill="#fff"/>
+<path d="M114 32 H150" />
+<text x="18" y="25" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="18" y="49" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="178" y="37" text-anchor="middle" fill="#222" stroke="none">A+B</text>
+<path d="M163 20 H194" />
+<text x="100" y="70" text-anchor="middle" fill="#222" stroke="none">C = (A+B)′</text>
+<path d="M30 105 H66 M30 129 H66" />
+<path d="M60 99.0 Q89.9 99.0 106 117 Q89.9 135.0 60 135.0 Q72.88 117 60 99.0 Z" />
+<path d="M106 117 H140" />
+<text x="123" y="110" text-anchor="middle" fill="#222" stroke="none">A+B</text>
+<path d="M140 104.0 L166 117 L140 130.0 Z" />
+<circle cx="170" cy="117" r="4" fill="#fff"/>
+<path d="M174 117 H195" />
+<text x="218" y="122" text-anchor="middle" fill="#222" stroke="none">A+B</text>
+<path d="M203 105 H234" />
+<text x="18" y="110" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="18" y="134" text-anchor="middle" fill="#222" stroke="none">B</text>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반전 입력에 C, 되먹임에 R을 연결한 연산증폭기 회로</title>
+<rect width="280" height="140" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="40" cy="80" r="3.5" fill="#fff"/>
+<path d="M44 80 H70" />
+<path d="M70 70 V90 M78 70 V90" />
+<path d="M78 80 H120" />
+<circle cx="100" cy="80" r="3" fill="#222" stroke="none"/>
+<path d="M120 55 L180 80 L120 105 Z" />
+<text x="128" y="77" text-anchor="middle" fill="#222" stroke="none">−</text>
+<text x="128" y="100" text-anchor="middle" fill="#222" stroke="none">+</text>
+<path d="M180 80 H236" />
+<circle cx="240" cy="80" r="3.5" fill="#fff"/>
+<path d="M100 80 V20 H125" />
+<path d="M125 20 H137.0 L140.0 14 L146.0 26 L152.0 14 L158.0 26 L164.0 14 L170.0 26 L173.0 20 H185" />
+<path d="M185 20 H210 V80" />
+<circle cx="210" cy="80" r="3" fill="#222" stroke="none"/>
+<path d="M120 95 H100 V125" />
+<path d="M88 125 H112 M92 125 l-6 9 M100 125 l-6 9 M108 125 l-6 9" />
+<text x="74" y="62" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="155" y="10" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<text x="22" y="85" text-anchor="middle" fill="#222" stroke="none" font-style="italic">e<tspan font-size="11" dy="4">i</tspan></text>
+<text x="260" y="85" text-anchor="middle" fill="#222" stroke="none" font-style="italic">e<tspan font-size="11" dy="4">o</tspan></text>
+<path d="M145 66 V45" />
+<path d="M145 45 L141 53 L149 53 Z" fill="#222" stroke="none"/>
+<text x="168" y="52" text-anchor="middle" fill="#222" stroke="none">+V<tspan font-size="11" dy="4">CC</tspan></text>
+<path d="M145 94 V115" />
+<path d="M145 115 L141 107 L149 107 Z" fill="#222" stroke="none"/>
+<text x="168" y="118" text-anchor="middle" fill="#222" stroke="none">−V<tspan font-size="11" dy="4">CC</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 150" width="140" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력 A, B와 출력 X0~X3를 가진 블록</title>
+<rect width="140" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 15 H90 V140 H50 Z" />
+<path d="M32 30 H48 M32 55 H48" />
+<path d="M48 30 L40 26 L40 34 Z" fill="#222" stroke="none"/>
+<path d="M48 55 L40 51 L40 59 Z" fill="#222" stroke="none"/>
+<path d="M92 30 H108 M92 55 H108 M92 80 H108 M92 105 H108" />
+<path d="M108 30 L100 26 L100 34 Z" fill="#222" stroke="none"/>
+<path d="M108 55 L100 51 L100 59 Z" fill="#222" stroke="none"/>
+<path d="M108 80 L100 76 L100 84 Z" fill="#222" stroke="none"/>
+<path d="M108 105 L100 101 L100 109 Z" fill="#222" stroke="none"/>
+<text x="18" y="35" text-anchor="middle" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="18" y="60" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B</text>
+<text x="124" y="35" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X<tspan font-size="11" dy="4">0</tspan></text>
+<text x="124" y="60" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X<tspan font-size="11" dy="4">1</tspan></text>
+<text x="124" y="85" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X<tspan font-size="11" dy="4">2</tspan></text>
+<text x="124" y="110" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X<tspan font-size="11" dy="4">3</tspan></text>
+</g>
+</svg>

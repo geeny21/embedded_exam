@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 220" width="330" height="220" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>R과 C의 접점을 UJT의 이미터에, B2는 저항을 거쳐 VCC에, B1은 저항을 거쳐 접지에 연결하고 B1에서 출력을 얻는 회로</title>
+<rect width="330" height="220" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 18 H270" />
+<path d="M276 18 L268 14 L268 22 Z" fill="#222" stroke="none"/>
+<circle cx="195" cy="18" r="3" fill="#222" stroke="none"/>
+<text x="302" y="23" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>CC</tspan></text>
+<path d="M50 18 V30" />
+<path d="M50 30 V37.0 L56 40.0 L44 46.0 L56 52.0 L44 58.0 L56 64.0 L44 70.0 L50 73.0 V80" />
+<path d="M50 80 V110 H145" />
+<circle cx="50" cy="110" r="3" fill="#222" stroke="none"/>
+
+<path d="M50 110 V140 M36 140 H64 M36 148 H64 M50 148 V190" />
+<path d="M35 190 H65 M41 190 l-7 9 M51 190 l-7 9 M61 190 l-7 9" />
+<path d="M195 18 V27.0 L201 30.0 L189 36.0 L201 42.0 L189 48.0 L201 54.0 L189 60.0 L195 63.0 V72" />
+<path d="M195 72 V95 H170 M170 85 V130 M145 110 L167 120 M170 120 H195 V155" />
+<circle cx="173" cy="108" r="32" fill="none"/>
+<path d="M170 121 L162 117 L162 125 Z" fill="#222" stroke="none"/>
+<circle cx="195" cy="148" r="3" fill="#222" stroke="none"/>
+<path d="M195 148 V151.0 L201 154.0 L189 160.0 L201 166.0 L189 172.0 L201 178.0 L189 184.0 L195 187.0 V190" />
+<path d="M180 190 H210 M186 190 l-7 9 M196 190 l-7 9 M206 190 l-7 9" />
+<path d="M195 148 H266" />
+<circle cx="270" cy="148" r="3.5" fill="#fff"/>
+<circle cx="270" cy="170" r="3.5" fill="#fff"/>
+<path d="M270 174 V190" />
+<path d="M255 190 H285 M261 190 l-7 9 M271 190 l-7 9 M281 190 l-7 9" />
+<text x="68" y="60" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<text x="73" y="150" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="128" y="103" text-anchor="middle" fill="#222" stroke="none" font-style="italic">E</text>
+<text x="220" y="82" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B<tspan font-size='11' dy='4'>2</tspan></text>
+<text x="220" y="137" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="288" y="164" text-anchor="middle" fill="#222" stroke="none" font-style="italic">e<tspan font-size='11' dy='4'>o</tspan></text>
+</g>
+</svg>

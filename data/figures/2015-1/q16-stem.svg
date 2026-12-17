@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>하나의 회선에 여러 스테이션이 송·수신기로 접속된 통신망</title>
+<rect width="280" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 85 H250 M25 72 V98 M250 72 V98" />
+<path d="M65 85 V52 M160 85 V52 M215 85 V52 M105 85 V115" />
+<circle cx="65" cy="38" r="14" fill="#fff"/>
+<circle cx="160" cy="38" r="14" fill="#fff"/>
+<circle cx="215" cy="38" r="14" fill="#fff"/>
+<circle cx="105" cy="129" r="14" fill="#fff"/>
+<circle cx="65" cy="85" r="3" fill="#222" stroke="none"/>
+<circle cx="105" cy="85" r="3" fill="#222" stroke="none"/>
+<circle cx="160" cy="85" r="3" fill="#222" stroke="none"/>
+<circle cx="215" cy="85" r="3" fill="#222" stroke="none"/>
+<text x="180" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="13">스테이션</text>
+<text x="68" y="108" text-anchor="middle" fill="#222" stroke="none" font-size="13">송·수신기</text>
+</g>
+</svg>

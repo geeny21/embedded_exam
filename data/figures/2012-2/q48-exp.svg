@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 148" width="400" height="148" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반가산기</title>
+<rect width="400" height="148" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="15" y="25" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="15" y="55" text-anchor="middle" fill="#222" stroke="none">B</text>
+<path d="M28 20 H92 M28 50 H92" />
+<path d="M86 12.0 Q122.4 12.0 142 35 Q122.4 58.0 86 58.0 Q101.68 35 86 12.0 Z" />
+<path d="M78 12 Q94 35 78 58" />
+<path d="M142 35 H170" />
+<text x="175" y="40" text-anchor="start" fill="#222" stroke="none">S = <tspan text-decoration='overline'>A</tspan>B + A<tspan text-decoration='overline'>B</tspan></text>
+<path d="M62 20 V95 H92 M42 50 V125 H92" />
+<circle cx="62" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="42" cy="50" r="3" fill="#222" stroke="none"/>
+<path d="M92 87.0 H125.0 A23.0 23.0 0 0 1 125.0 133.0 H92 Z" />
+<path d="M148 110 H170" />
+<text x="175" y="115" text-anchor="start" fill="#222" stroke="none">C = A · B</text>
+<text x="315" y="18" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="355" y="18" text-anchor="middle" fill="#222" stroke="none">B</text>
+<path d="M315 26 V50 M355 26 V50" />
+<rect x="290" y="50" width="90" height="42"/>
+<text x="335" y="77" text-anchor="middle" fill="#222" stroke="none">반가산기</text>
+<path d="M315 92 V112 M355 92 V112" />
+<path d="M315 115 L311 107 L319 107 Z" fill="#222" stroke="none"/>
+<path d="M355 115 L351 107 L359 107 Z" fill="#222" stroke="none"/>
+<text x="315" y="135" text-anchor="middle" fill="#222" stroke="none">S</text>
+<text x="355" y="135" text-anchor="middle" fill="#222" stroke="none">C</text>
+</g>
+</svg>

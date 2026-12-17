@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 195" width="440" height="195" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반파 배전압 정류회로</title>
+<rect width="440" height="195" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 40 H30 V92 M30 128 V180 H70" />
+<circle cx="30" cy="110" r="18"/>
+<path d="M20 110 q5 -10 10 0 t10 0" />
+<path d="M70 40 V62 M70 158 V180" />
+<path d="M70 62 a9 8 0 0 1 0 16 a9 8 0 0 1 0 16 a9 8 0 0 1 0 16 a9 8 0 0 1 0 16 a9 8 0 0 1 0 16 a9 8 0 0 1 0 16" />
+<path d="M94 58 V162" />
+<path d="M118 62 V40 H196" />
+<path d="M118 62 a9 8 0 0 0 0 16 a9 8 0 0 0 0 16 a9 8 0 0 0 0 16 a9 8 0 0 0 0 16 a9 8 0 0 0 0 16 a9 8 0 0 0 0 16" />
+<path d="M118 158 V180 H406" />
+<path d="M145 95 V46 M145 125 V174" />
+<path d="M145 42 L141 50 L149 50 Z" fill="#222" stroke="none"/>
+<path d="M145 178 L141 170 L149 170 Z" fill="#222" stroke="none"/>
+<text x="145" y="116" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4"></tspan></text>
+<path d="M196 40 H210.0 M218.0 40 H232 M210.0 30 V50 M218.0 30 V50" />
+<path d="M232 40 H310" />
+<text x="214" y="22" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">1</tspan></text>
+<circle cx="258" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="258" cy="180" r="3" fill="#222" stroke="none"/>
+<path d="M258 40 V98 M258 120 V180 M247 98 H269" />
+<path d="M258 98 L247 120 H269 Z" fill="#222"/>
+<text x="233" y="116" text-anchor="middle" fill="#222" stroke="none" font-style="italic">D<tspan font-size="11" dy="4">1</tspan></text>
+<path d="M310 29 V51 L332 40 Z" fill="#222"/>
+<path d="M332 29 V51 M332 40 H406" />
+<text x="322" y="20" text-anchor="middle" fill="#222" stroke="none" font-style="italic">D<tspan font-size="11" dy="4">2</tspan></text>
+<circle cx="370" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="370" cy="180" r="3" fill="#222" stroke="none"/>
+<path d="M370 40 V104 M370 116 V180 M357 104 H383 M357 116 H383" />
+<text x="340" y="115" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">2</tspan></text>
+<circle cx="410" cy="40" r="3.5" fill="#fff"/>
+<circle cx="410" cy="180" r="3.5" fill="#fff"/>
+<path d="M410 95 V48 M410 125 V172" />
+<path d="M410 46 L406 54 L414 54 Z" fill="#222" stroke="none"/>
+<path d="M410 174 L406 166 L414 166 Z" fill="#222" stroke="none"/>
+<text x="412" y="116" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">0</tspan></text>
+</g>
+</svg>

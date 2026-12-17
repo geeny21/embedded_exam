@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>비반전 연산증폭기: − 입력에 1MΩ(접지)과 2MΩ(궤환), + 입력에 신호원 Vs</title>
+<rect width="280" height="210" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 75 H42 M22 75 l-6 9 M30 75 l-6 9 M38 75 l-6 9" />
+<path d="M30 75 V30 H45" />
+<path d="M45 30 H69.5 L72.5 24 L78.5 36 L84.5 24 L90.5 36 L96.5 24 L102.5 36 L105.5 30 H130" />
+<circle cx="130" cy="30" r="3" fill="#222" stroke="none"/>
+<path d="M130 30 H154.5 L157.5 24 L163.5 36 L169.5 24 L175.5 36 L181.5 24 L187.5 36 L190.5 30 H215" />
+<path d="M215 30 V115" />
+<text x="88" y="16" text-anchor="middle" fill="#222" stroke="none" font-size="13">1[MΩ]</text>
+<text x="172" y="16" text-anchor="middle" fill="#222" stroke="none" font-size="13">2[MΩ]</text>
+<path d="M108 46 H70" />
+<path d="M68 46 L76 42 L76 50 Z" fill="#222" stroke="none"/>
+<text x="90" y="66" text-anchor="middle" fill="#222" stroke="none" font-style="italic">I<tspan font-size="11" dy="4">1</tspan></text>
+<path d="M130 30 V95 H145" />
+<path d="M145 80 L205 115 L145 150 Z" />
+<text x="155" y="101" text-anchor="middle" fill="#222" stroke="none">−</text>
+<text x="155" y="138" text-anchor="middle" fill="#222" stroke="none">+</text>
+<path d="M205 115 H250" />
+<circle cx="215" cy="115" r="3" fill="#222" stroke="none"/>
+<circle cx="254" cy="115" r="3.5" fill="#fff"/>
+<text x="245" y="102" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">o</tspan></text>
+<path d="M145 135 H115 V153" />
+<circle cx="115" cy="165" r="12"/>
+<path d="M108 165 q4 -8 7 0 t7 0" />
+<path d="M115 177 V195" />
+<path d="M103 195 H127 M107 195 l-6 9 M115 195 l-6 9 M123 195 l-6 9" />
+<text x="90" y="170" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">s</tspan></text>
+<text x="134" y="152" text-anchor="middle" fill="#222" stroke="none">+</text>
+<text x="134" y="190" text-anchor="middle" fill="#222" stroke="none">−</text>
+</g>
+</svg>

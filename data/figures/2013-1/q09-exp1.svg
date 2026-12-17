@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" width="300" height="140" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>CR 미분회로의 입력 구형파와 출력 파형</title>
+<rect width="300" height="140" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="60" cy="25" r="3.5" fill="#fff"/>
+<path d="M64 25 H116 M124 25 H236 M116 15 V35 M124 15 V35" />
+<circle cx="240" cy="25" r="3.5" fill="#fff"/>
+<circle cx="60" cy="115" r="3.5" fill="#fff"/>
+<path d="M64 115 H236" />
+<circle cx="240" cy="115" r="3.5" fill="#fff"/>
+<path d="M170 25 V52.0 L176 55.0 L164 61.0 L176 67.0 L164 73.0 L176 79.0 L164 85.0 L170 88.0 V115" />
+<circle cx="170" cy="25" r="3" fill="#222" stroke="none"/>
+<circle cx="170" cy="115" r="3" fill="#222" stroke="none"/>
+<text x="25" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="12">INPUT</text>
+<text x="272" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="12">OUTPUT</text>
+<text x="120" y="11" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="190" y="75" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<path d="M10 85 H20 V55 H35 V85 H50 V55 H58" />
+<path d="M225 70 H245 V40 Q249 69 262 70 V100 Q266 71 278 70 V45 L288 68" />
+</g>
+</svg>

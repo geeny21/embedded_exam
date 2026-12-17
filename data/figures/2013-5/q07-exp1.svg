@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140" width="100" height="140" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>DIAC 기호</title>
+<rect width="100" height="140" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M45 15 V55 M45 85 V125 M25 55 H65 M25 85 H65" />
+<path d="M27 55 H45 L36 85 Z M45 85 H63 L54 55 Z" fill="#222" stroke="none"/>
+<text x="63" y="22" text-anchor="middle" fill="#222" stroke="none">A<tspan font-size="11" dy="4">1</tspan></text>
+<text x="63" y="124" text-anchor="middle" fill="#222" stroke="none">A<tspan font-size="11" dy="4">2</tspan></text>
+</g>
+</svg>

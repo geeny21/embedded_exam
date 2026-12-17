@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 240" width="290" height="240" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A, B와 그 부정을 AND 게이트 4개에 조합해 Y0~Y3를 출력</title>
+<rect width="290" height="240" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="30" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="110" cy="20" r="3" fill="#222" stroke="none"/>
+<text x="30" y="12" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="110" y="12" text-anchor="middle" fill="#222" stroke="none">B</text>
+<path d="M30 20 V205 H210" />
+<path d="M110 20 V220 H210" />
+<path d="M30 40 H65 V50 M110 40 H145 V50" />
+<circle cx="30" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="110" cy="40" r="3" fill="#222" stroke="none"/>
+<path d="M55 50 H75 L65 68 Z" />
+<circle cx="65" cy="72" r="4" fill="#fff"/>
+<path d="M135 50 H155 L145 68 Z" />
+<circle cx="145" cy="72" r="4" fill="#fff"/>
+<path d="M65 76 V120 H210" />
+<path d="M65 85 H210" />
+<circle cx="65" cy="85" r="3" fill="#222" stroke="none"/>
+<path d="M145 76 V175 H210" />
+<path d="M145 103 H210" />
+<circle cx="145" cy="103" r="3" fill="#222" stroke="none"/>
+<path d="M110 138 H210" />
+<circle cx="110" cy="138" r="3" fill="#222" stroke="none"/>
+<path d="M30 163 H210" />
+<circle cx="30" cy="163" r="3" fill="#222" stroke="none"/>
+<path d="M210 81.0 H231.0 A13.0 13.0 0 0 1 231.0 107.0 H210 Z" />
+<path d="M210 116.0 H231.0 A13.0 13.0 0 0 1 231.0 142.0 H210 Z" />
+<path d="M210 156.0 H231.0 A13.0 13.0 0 0 1 231.0 182.0 H210 Z" />
+<path d="M210 200.0 H231.0 A13.0 13.0 0 0 1 231.0 226.0 H210 Z" />
+<path d="M244 94 H258 M244 129 H258 M244 169 H258 M244 213 H258" />
+<text x="270" y="99" text-anchor="middle" fill="#222" stroke="none">Y<tspan font-size="11" dy="4">0</tspan></text>
+<text x="270" y="134" text-anchor="middle" fill="#222" stroke="none">Y<tspan font-size="11" dy="4">1</tspan></text>
+<text x="270" y="174" text-anchor="middle" fill="#222" stroke="none">Y<tspan font-size="11" dy="4">2</tspan></text>
+<text x="270" y="218" text-anchor="middle" fill="#222" stroke="none">Y<tspan font-size="11" dy="4">3</tspan></text>
+</g>
+</svg>

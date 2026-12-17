@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>양방향으로 대칭인 부성저항 V-I 특성 곡선</title>
+<rect width="320" height="240" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M160 225 V20" />
+<path d="M160 15 L156 23 L164 23 Z" fill="#222" stroke="none"/>
+<path d="M25 120 H285" />
+<text x="146" y="22" text-anchor="middle" fill="#222" stroke="none" font-style="italic">I</text>
+<text x="280" y="137" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V</text>
+<path d="M175 30 L169 85 Q170 95 182 95" />
+<path d="M182 95 Q230 90 245 105" stroke-dasharray="5 4"/>
+<path d="M245 105 Q245 112 160 120" />
+<path d="M160 120 Q70 126 65 140 Q62 144 66 148" />
+<path d="M66 148 Q80 162 135 147" stroke-dasharray="5 4"/>
+<path d="M135 147 Q150 145 150 160 L144 215" />
+<text x="40" y="112" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">BO2</tspan></text>
+<text x="235" y="140" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">BO1</tspan></text>
+</g>
+</svg>

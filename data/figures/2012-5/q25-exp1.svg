@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 110" width="380" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반가산기 2개와 OR 게이트로 만든 전가산기</title>
+<rect width="380" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M55 8 H320 V104 H55 Z" stroke-dasharray="5 4"/>
+<path d="M30 40 H90" />
+<path d="M30 62 H90" />
+<path d="M30 90 H175" />
+<path d="M90 30 H130 V70 H90 Z" />
+<text x="110" y="55" text-anchor="middle" fill="#222" stroke="none">HA</text>
+<path d="M175 55 H215 V100 H175 Z" />
+<text x="195" y="82" text-anchor="middle" fill="#222" stroke="none">HA</text>
+<path d="M130 38 H263" />
+<text x="155" y="33" text-anchor="middle" fill="#222" stroke="none" font-size="12">자리 올림</text>
+<path d="M130 62 H175" />
+<text x="145" y="57" text-anchor="middle" fill="#222" stroke="none" font-size="12">합</text>
+<path d="M215 62 H263" />
+<text x="235" y="57" text-anchor="middle" fill="#222" stroke="none" font-size="12">자리 올림</text>
+<path d="M255 32.0 Q284.25 32.0 300 50 Q284.25 68.0 255 68.0 Q267.6 50 255 32.0 Z" />
+<path d="M300 50 H325" />
+<path d="M215 90 H325" />
+<text x="230" y="86" text-anchor="middle" fill="#222" stroke="none" font-size="12">합</text>
+<text x="18" y="45" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="18" y="67" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="18" y="95" text-anchor="middle" fill="#222" stroke="none">C</text>
+<text x="352" y="54" text-anchor="middle" fill="#222" stroke="none" font-size="12">자리 올림</text>
+<text x="342" y="94" text-anchor="middle" fill="#222" stroke="none" font-size="12">합</text>
+</g>
+</svg>

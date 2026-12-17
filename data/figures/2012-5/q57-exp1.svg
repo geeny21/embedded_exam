@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" width="360" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>JK 플립플롭의 J, K를 묶어 만든 T 플립플롭</title>
+<rect width="360" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 15 H120 V95 H70 Z" />
+<text x="108" y="32" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<text x="108" y="85" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<path d="M102 71 H114" />
+<path d="M120 27 H130 M120 80 H130" />
+<text x="79" y="60" text-anchor="middle" fill="#222" stroke="none">T</text>
+<path d="M200 15 H250 V95 H200 Z" />
+<text x="238" y="32" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<text x="238" y="85" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<path d="M232 71 H244" />
+<path d="M250 27 H260 M250 80 H260" />
+<text x="209" y="60" text-anchor="middle" fill="#222" stroke="none">T</text>
+<path d="M285 15 H335 V95 H285 Z" />
+<text x="323" y="32" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<text x="323" y="85" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<path d="M317 71 H329" />
+<path d="M335 27 H345 M335 80 H345" />
+<text x="294" y="60" text-anchor="middle" fill="#222" stroke="none">T</text>
+<text x="80" y="32" text-anchor="middle" fill="#222" stroke="none">J</text>
+<text x="80" y="85" text-anchor="middle" fill="#222" stroke="none">K</text>
+<path d="M45 27 H70" />
+<path d="M45 80 H70" />
+<path d="M55 27 V80" />
+<circle cx="55" cy="55" r="3" fill="#222" stroke="none"/>
+<path d="M38 55 H62" />
+<circle cx="66" cy="55" r="4" fill="#fff"/>
+<text x="36" y="22" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="18" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">입력</text>
+<path d="M140 55 H158" />
+<path d="M160 55 L152 51 L152 59 Z" fill="#222" stroke="none"/>
+<path d="M188 55 H192" />
+<circle cx="196" cy="55" r="4" fill="#fff"/>
+<text x="175" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">입력</text>
+<path d="M265 55 H285" />
+</g>
+</svg>

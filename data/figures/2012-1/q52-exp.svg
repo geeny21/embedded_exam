@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 185" width="330" height="185" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>2×4 디코더 회로</title>
+<rect width="330" height="185" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="15" y="25" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="15" y="115" text-anchor="middle" fill="#222" stroke="none">B</text>
+<path d="M28 20 H90" />
+<path d="M90 11.0 L112 20 L90 29.0 Z" />
+<circle cx="116" cy="20" r="4" fill="#fff"/>
+<path d="M120 20 H185" />
+<path d="M28 110 H90" />
+<path d="M90 101.0 L112 110 L90 119.0 Z" />
+<circle cx="116" cy="110" r="4" fill="#fff"/>
+<path d="M120 110 H185" />
+<path d="M185 13.0 H210.0 A15.0 15.0 0 0 1 210.0 43.0 H185 Z" />
+<path d="M185 57.0 H210.0 A15.0 15.0 0 0 1 210.0 87.0 H185 Z" />
+<path d="M185 101.0 H210.0 A15.0 15.0 0 0 1 210.0 131.0 H185 Z" />
+<path d="M185 145.0 H210.0 A15.0 15.0 0 0 1 210.0 175.0 H185 Z" />
+<path d="M140 20 V62 H185" />
+<circle cx="140" cy="20" r="3" fill="#222" stroke="none"/>
+<path d="M162 110 V36 H185" />
+<path d="M162 110 H185" />
+<circle cx="162" cy="110" r="3" fill="#222" stroke="none"/>
+<path d="M70 20 V124 H185" />
+<path d="M70 124 V152 H185" />
+<circle cx="70" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="70" cy="124" r="3" fill="#222" stroke="none"/>
+<path d="M50 110 V82 H185" />
+<path d="M50 110 V168 H185" />
+<circle cx="50" cy="110" r="3" fill="#222" stroke="none"/>
+<path d="M225 28 H245" />
+<text x="250" y="33" text-anchor="start" fill="#222" stroke="none">D₀ = <tspan text-decoration='overline'>A</tspan> <tspan text-decoration='overline'>B</tspan></text>
+<path d="M225 72 H245" />
+<text x="250" y="77" text-anchor="start" fill="#222" stroke="none">D₁ = <tspan text-decoration='overline'>A</tspan> B</text>
+<path d="M225 116 H245" />
+<text x="250" y="121" text-anchor="start" fill="#222" stroke="none">D₂ = A <tspan text-decoration='overline'>B</tspan></text>
+<path d="M225 160 H245" />
+<text x="250" y="165" text-anchor="start" fill="#222" stroke="none">D₃ = A B</text>
+</g>
+</svg>

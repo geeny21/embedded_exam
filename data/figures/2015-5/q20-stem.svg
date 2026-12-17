@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160" width="300" height="160" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력 A, B에 각각 다이오드의 음극이 연결되고 공통 양극에 저항으로 +Vcc를 가한 회로</title>
+<rect width="300" height="160" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="30" y="90" text-anchor="middle" fill="#222" stroke="none" font-size="13">입력</text>
+<text x="52" y="75" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="52" y="108" text-anchor="middle" fill="#222" stroke="none">B</text>
+<circle cx="68" cy="70" r="3.5" fill="#fff"/>
+<path d="M72 70 H125" />
+<path d="M141 61 L127 70 L141 79 Z" fill="#222"/>
+<path d="M126 61 V79" />
+<path d="M141 70 H236" />
+<circle cx="68" cy="103" r="3.5" fill="#fff"/>
+<path d="M72 103 H125" />
+<path d="M141 94 L127 103 L141 112 Z" fill="#222"/>
+<path d="M126 94 V112" />
+<path d="M141 103 H180 V70" />
+<circle cx="180" cy="70" r="3" fill="#222" stroke="none"/>
+<path d="M180 22 V28.0 L186 31.0 L174 37.0 L186 43.0 L174 49.0 L186 55.0 L174 61.0 L180 64.0 V70" />
+<path d="M180 22 V10" />
+<path d="M180 7 L176 15 L184 15 Z" fill="#222" stroke="none"/>
+<text x="204" y="16" text-anchor="middle" fill="#222" stroke="none" font-size="13">+Vcc</text>
+<text x="196" y="48" text-anchor="middle" fill="#222" stroke="none" font-size="13">R</text>
+<circle cx="240" cy="70" r="3.5" fill="#fff"/>
+<text x="256" y="75" text-anchor="middle" fill="#222" stroke="none">C</text>
+<circle cx="240" cy="103" r="3.5" fill="#fff"/>
+<path d="M240 107 V130 M225 130 H255 M231 136 H249 M236 142 H244" />
+<text x="262" y="92" text-anchor="middle" fill="#222" stroke="none" font-size="13">출력</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 150" width="310" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>11101001과 00001111을 ALU에서 AND 연산</title>
+<rect width="310" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 15 H130 V40 H20 Z M180 15 H290 V40 H180 Z" />
+<text x="75" y="33" text-anchor="middle" fill="#222" stroke="none" font-size="14">1110 1001</text>
+<text x="235" y="33" text-anchor="middle" fill="#222" stroke="none" font-size="14">0000 1111</text>
+<path d="M75 40 V62 M235 40 V62" />
+<path d="M75 62 L71 54 L79 54 Z" fill="#222" stroke="none"/>
+<path d="M235 62 L231 54 L239 54 Z" fill="#222" stroke="none"/>
+<path d="M55 62 H140 L155 78 L170 62 H255 L225 98 H85 Z" />
+<text x="155" y="93" text-anchor="middle" fill="#222" stroke="none">A L U</text>
+<path d="M155 98 V118" />
+<path d="M155 118 L151 110 L159 110 Z" fill="#222" stroke="none"/>
+<path d="M100 118 H210 V143 H100 Z" />
+<text x="155" y="136" text-anchor="middle" fill="#222" stroke="none" font-size="14"></text>
+<text x="32" y="85" text-anchor="middle" fill="#222" stroke="none" font-size="14">AND</text>
+<path d="M54 80 H68" />
+<path d="M70 80 L62 76 L62 84 Z" fill="#222" stroke="none"/>
+</g>
+</svg>

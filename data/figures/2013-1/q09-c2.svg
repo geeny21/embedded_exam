@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 80" width="170" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>위로 뾰족한 펄스와 아래로 뾰족한 펄스가 번갈아 나타나는 파형</title>
+<rect width="170" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 40 H35 V8 Q39 39 58 40 H75 V74 Q79 41 98 40 H125 V8 Q129 39 150 40 H160" />
+</g>
+</svg>

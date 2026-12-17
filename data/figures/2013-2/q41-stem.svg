@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A·B 직렬 스위치와 C·D 직렬 스위치를 병렬 연결해 램프 Y를 켜는 회로</title>
+<rect width="320" height="180" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 90 V40 H70 M70 20 V70 M250 20 V70 M250 40 H290 V88 M290 122 V165 H20 V104" />
+<path d="M70 20 H96 M138 20 H176 M218 20 H250 M70 70 H96 M138 70 H176 M218 70 H250" />
+<circle cx="100" cy="20" r="3.5" fill="#fff"/>
+<path d="M103 18 L130 6" />
+<circle cx="136" cy="20" r="3.5" fill="#fff"/>
+<text x="104" y="11" text-anchor="middle" fill="#222" stroke="none" font-size="14">A</text>
+<circle cx="180" cy="20" r="3.5" fill="#fff"/>
+<path d="M183 18 L210 6" />
+<circle cx="216" cy="20" r="3.5" fill="#fff"/>
+<text x="184" y="11" text-anchor="middle" fill="#222" stroke="none" font-size="14">B</text>
+<circle cx="100" cy="70" r="3.5" fill="#fff"/>
+<path d="M103 68 L130 56" />
+<circle cx="136" cy="70" r="3.5" fill="#fff"/>
+<text x="104" y="61" text-anchor="middle" fill="#222" stroke="none" font-size="14">C</text>
+<circle cx="180" cy="70" r="3.5" fill="#fff"/>
+<path d="M183 68 L210 56" />
+<circle cx="216" cy="70" r="3.5" fill="#fff"/>
+<text x="184" y="61" text-anchor="middle" fill="#222" stroke="none" font-size="14">D</text>
+<circle cx="70" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="250" cy="40" r="3" fill="#222" stroke="none"/>
+<path d="M8 90 H32 M13 104 H27" />
+<circle cx="290" cy="105" r="17"/>
+<path d="M280 112 q4 -20 10 -5 q6 -15 10 5" />
+<text x="312" y="130" text-anchor="middle" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

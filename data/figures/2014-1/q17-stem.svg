@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 160" width="310" height="160" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A=11001100, B=10011001 두 레지스터를 ALU에서 OR 연산해 C 레지스터에 저장</title>
+<rect width="310" height="160" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 25 H130 V50 H20 Z M180 25 H290 V50 H180 Z" />
+<text x="75" y="16" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="235" y="16" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="75" y="43" text-anchor="middle" fill="#222" stroke="none" font-size="14">1100 1100</text>
+<text x="235" y="43" text-anchor="middle" fill="#222" stroke="none" font-size="14">1001 1001</text>
+<path d="M75 50 V72 M235 50 V72" />
+<path d="M75 72 L71 64 L79 64 Z" fill="#222" stroke="none"/>
+<path d="M235 72 L231 64 L239 64 Z" fill="#222" stroke="none"/>
+<path d="M55 72 H140 L155 88 L170 72 H255 L225 108 H85 Z" />
+<text x="155" y="103" text-anchor="middle" fill="#222" stroke="none">A L U</text>
+<path d="M155 108 V128" />
+<path d="M155 128 L151 120 L159 120 Z" fill="#222" stroke="none"/>
+<path d="M100 128 H210 V153 H100 Z" />
+<text x="155" y="146" text-anchor="middle" fill="#222" stroke="none" font-size="14">C</text>
+<text x="32" y="95" text-anchor="middle" fill="#222" stroke="none" font-size="14">OR</text>
+<path d="M50 90 H68" />
+<path d="M70 90 L62 86 L62 94 Z" fill="#222" stroke="none"/>
+</g>
+</svg>

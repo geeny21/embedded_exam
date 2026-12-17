@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 210" width="330" height="210" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>펄스 파형. a는 100% 기준선보다 솟은 높이, b는 상단의 처짐, c는 하단 아래로 처진 높이, d는 50% 지점의 폭</title>
+<rect width="330" height="210" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 170 H130 L150 60 Q158 45 165 45 Q172 45 176 62 Q184 78 196 70 Q208 62 214 76 Q220 92 232 82 Q246 72 258 90 L290 178 Q298 200 308 188 Q318 165 326 172" />
+<path d="M45 45 H165 M45 60 H290 M235 95 H292 M258 122 H300 M230 170 H330 M300 192 H325" stroke-dasharray="5 4"/>
+<path d="M50 15 V45 M50 85 V60" />
+<path d="M50 45 L46 37 L54 37 Z" fill="#222" stroke="none"/>
+<path d="M50 60 L46 68 L54 68 Z" fill="#222" stroke="none"/>
+<text x="62" y="58" text-anchor="middle" fill="#222" stroke="none">a</text>
+<path d="M80 61 V169" />
+<path d="M80 61 L76 69 L84 69 Z" fill="#222" stroke="none"/>
+<path d="M80 169 L76 161 L84 161 Z" fill="#222" stroke="none"/>
+<rect x="58" y="100" width="46" height="18" fill="#fff" stroke="none"/>
+<text x="80" y="114" text-anchor="middle" fill="#222" stroke="none" font-size="13">100[%]</text>
+<path d="M285 61 V94" />
+<path d="M285 61 L281 69 L289 69 Z" fill="#222" stroke="none"/>
+<path d="M285 94 L281 86 L289 86 Z" fill="#222" stroke="none"/>
+<text x="296" y="83" text-anchor="middle" fill="#222" stroke="none">b</text>
+<path d="M145 122 H258" />
+<path d="M143 122 L151 118 L151 126 Z" fill="#222" stroke="none"/>
+<path d="M258 122 L250 118 L250 126 Z" fill="#222" stroke="none"/>
+<rect x="192" y="112" width="16" height="18" fill="#fff" stroke="none"/>
+<text x="200" y="127" text-anchor="middle" fill="#222" stroke="none">d</text>
+<path d="M236 96 V169" />
+<path d="M236 96 L232 104 L240 104 Z" fill="#222" stroke="none"/>
+<path d="M236 169 L232 161 L240 161 Z" fill="#222" stroke="none"/>
+<path d="M280 123 V169" />
+<path d="M280 123 L276 131 L284 131 Z" fill="#222" stroke="none"/>
+<path d="M280 169 L276 161 L284 161 Z" fill="#222" stroke="none"/>
+<text x="232" y="152" text-anchor="middle" fill="#222" stroke="none" font-size="12">90[%]</text>
+<text x="285" y="152" text-anchor="middle" fill="#222" stroke="none" font-size="12">50[%]</text>
+<text x="322" y="189" text-anchor="middle" fill="#222" stroke="none">c</text>
+</g>
+</svg>

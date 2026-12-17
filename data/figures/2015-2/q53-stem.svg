@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 110" width="270" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>J와 K를 함께 묶어 ? 입력에 연결하고 C를 클록으로 입력한 플립플롭</title>
+<rect width="270" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M95 8 H170 V100 H95 Z" />
+<path d="M40 25 H95 M40 52 H95 M66 25 V80 H95" />
+<path d="M95 45 l10 7 l-10 7" />
+<path d="M170 25 H215 M170 80 H215" />
+<text x="28" y="30" text-anchor="middle" fill="#222" stroke="none">?</text>
+<text x="28" y="57" text-anchor="middle" fill="#222" stroke="none">C</text>
+<text x="105" y="30" text-anchor="middle" fill="#222" stroke="none">J</text>
+<text x="105" y="85" text-anchor="middle" fill="#222" stroke="none">K</text>
+<text x="155" y="30" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<text x="155" y="85" text-anchor="middle" fill="#222" stroke="none">Q</text>
+<path d="M148 70 H162" />
+<text x="130" y="20" text-anchor="middle" fill="#222" stroke="none" font-size="11">SET</text>
+<text x="130" y="96" text-anchor="middle" fill="#222" stroke="none" font-size="11">CLR</text>
+</g>
+</svg>

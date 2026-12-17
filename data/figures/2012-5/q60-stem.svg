@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 265" width="260" height="265" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>AND 게이트 4개와 반가산기 2개로 구성한 2비트 회로</title>
+<rect width="260" height="265" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 15 H215 V50" />
+<path d="M150 15 V50" />
+<path d="M165 32 V50" />
+<path d="M230 32 V50" />
+<path d="M215 50 V50" />
+<path d="M145 50 H169 V64 A12 12 0 0 1 145 64 Z" />
+<path d="M210 50 H234 V64 A12 12 0 0 1 210 64 Z" />
+<path d="M30 90 H190 V130" />
+<path d="M55 90 V130" />
+<path d="M70 108 V130" />
+<path d="M205 108 V130" />
+<path d="M50 130 H74 V144 A12 12 0 0 1 50 144 Z" />
+<path d="M185 130 H209 V144 A12 12 0 0 1 185 144 Z" />
+<path d="M40 165 H106 V205 H40 Z" />
+<text x="73" y="180" text-anchor="middle" fill="#222" stroke="none" font-size="13">HA</text>
+<text x="57" y="200" text-anchor="middle" fill="#222" stroke="none" font-size="13">C</text>
+<text x="90" y="200" text-anchor="middle" fill="#222" stroke="none" font-size="13">S</text>
+<path d="M150 165 H216 V205 H150 Z" />
+<text x="183" y="180" text-anchor="middle" fill="#222" stroke="none" font-size="13">HA</text>
+<text x="167" y="200" text-anchor="middle" fill="#222" stroke="none" font-size="13">C</text>
+<text x="200" y="200" text-anchor="middle" fill="#222" stroke="none" font-size="13">S</text>
+<path d="M62 156 V165" />
+<path d="M157 76 V165" />
+<path d="M197 156 V165" />
+<path d="M222 76 V235" />
+<path d="M167 205 V218 H132 V150 H90 V165" />
+<path d="M57 205 V235" />
+<path d="M90 205 V235" />
+<path d="M200 205 V235" />
+<path d="M57 237 L53 229 L61 229 Z" fill="#222" stroke="none"/>
+<path d="M90 237 L86 229 L94 229 Z" fill="#222" stroke="none"/>
+<path d="M200 237 L196 229 L204 229 Z" fill="#222" stroke="none"/>
+<path d="M222 237 L218 229 L226 229 Z" fill="#222" stroke="none"/>
+<text x="18" y="20" text-anchor="middle" fill="#222" stroke="none">a<tspan font-size="11" dy="4">0</tspan></text>
+<text x="18" y="95" text-anchor="middle" fill="#222" stroke="none">a<tspan font-size="11" dy="4">1</tspan></text>
+<text x="177" y="36" text-anchor="middle" fill="#222" stroke="none">b<tspan font-size="11" dy="4">1</tspan></text>
+<text x="244" y="32" text-anchor="middle" fill="#222" stroke="none">b<tspan font-size="11" dy="4">0</tspan></text>
+<text x="82" y="114" text-anchor="middle" fill="#222" stroke="none">b<tspan font-size="11" dy="4">1</tspan></text>
+<text x="218" y="108" text-anchor="middle" fill="#222" stroke="none">b<tspan font-size="11" dy="4">0</tspan></text>
+<text x="57" y="255" text-anchor="middle" fill="#222" stroke="none">c<tspan font-size="11" dy="4">3</tspan></text>
+<text x="90" y="255" text-anchor="middle" fill="#222" stroke="none">c<tspan font-size="11" dy="4">2</tspan></text>
+<text x="200" y="255" text-anchor="middle" fill="#222" stroke="none">c<tspan font-size="11" dy="4">1</tspan></text>
+<text x="222" y="255" text-anchor="middle" fill="#222" stroke="none">c<tspan font-size="11" dy="4">0</tspan></text>
+</g>
+</svg>
