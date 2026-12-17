@@ -148,8 +148,11 @@ function shuffle(a) {
 
 const pool = (exams, cat) => ALL.filter(q => exams.includes(q.examId) && (!cat || q.category === cat));
 
-/** 함께 낼 수 있는 최대 문제 수 (같은 group은 하나) */
-const capacity = (exams, cat) => new Set(pool(exams, cat).map(q => q.key)).size;
+/** 유사 문제(같은 group)는 여러 회차를 섞을 때만 하나로 센다. 한 회차만 고르면 실제 시험처럼 모두 낸다 */
+const unitKey = (q, exams) => exams.length === 1 ? q.id : q.key;
+
+/** 함께 낼 수 있는 최대 문제 수 */
+const capacity = (exams, cat) => new Set(pool(exams, cat).map(q => unitKey(q, exams))).size;
 
 /** 영역 비율대로 n문제를 나누고, 부족한 영역의 몫은 여유 있는 영역에 준다 */
 function quotas(n, available) {
@@ -174,8 +177,9 @@ function quotas(n, available) {
 function pick(exams, cat, n) {
   const units = new Map();
   for (const q of pool(exams, cat)) {
-    if (!units.has(q.key)) units.set(q.key, []);
-    units.get(q.key).push(q);
+    const key = unitKey(q, exams);
+    if (!units.has(key)) units.set(key, []);
+    units.get(key).push(q);
   }
   const chosen = shuffle([...units.values()].map(list => list[Math.floor(Math.random() * list.length)]));
   const buckets = {};
@@ -323,7 +327,7 @@ function drawSetup() {
     <div class="hero"><h1>전자계산기기능사 필기 모의고사</h1><p>회차와 영역을 골라 실전처럼 풀어 보세요.</p></div>
     ${section("exam", "회차", `${chosen.length}개 선택`, `<label class="check all"><input type="checkbox" id="allExams" data-key="all">전체</label>${rounds}`)}
     ${section("cat", "영역", `${cap}문제 가능`, `<div class="grid wide">${radios("cat", [["", "전체"], ...Object.entries(CATS)], s.cat)}</div>`)}
-    ${section("count", "문제 수", ready ? `${count}문제` : "-", `<div class="grid">${radios("count", counts, ready ? count : "")}</div><p class="muted">비슷한 문제는 하나만 냅니다.</p>`)}
+    ${section("count", "문제 수", ready ? `${count}문제` : "-", `<div class="grid">${radios("count", counts, ready ? count : "")}</div><p class="muted">${chosen.length === 1 ? "한 회차만 고르면 그 회차의 문제를 모두 낼 수 있습니다." : "여러 회차를 고르면 비슷한 문제는 하나만 냅니다."}</p>`)}
     ${section("time", "시험 시간", `${s.minutes}분`, `<div class="grid four">${radios("minutes", [15, 30, 45, 60].map(m => [m, `${m}분`]), s.minutes)}</div>`)}
     <div class="startbar"><p>${esc(notice)}</p><button class="primary" id="start" ${ready ? "" : "disabled"}>시험 시작</button></div>
   </main>`;
