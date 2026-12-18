@@ -146,13 +146,13 @@ function shuffle(a) {
   return a;
 }
 
-const pool = (exams, cat) => ALL.filter(q => exams.includes(q.examId) && (!cat || q.category === cat));
+const pool = (exams, cats) => ALL.filter(q => exams.includes(q.examId) && (!cats || cats.includes(q.category)));
 
 /** 유사 문제(같은 group)는 여러 회차를 섞을 때만 하나로 센다. 한 회차만 고르면 실제 시험처럼 모두 낸다 */
 const unitKey = (q, exams) => exams.length === 1 ? q.id : q.key;
 
 /** 함께 낼 수 있는 최대 문제 수 */
-const capacity = (exams, cat) => new Set(pool(exams, cat).map(q => unitKey(q, exams))).size;
+const capacity = (exams, cats) => new Set(pool(exams, cats).map(q => unitKey(q, exams))).size;
 
 /** 영역 비율대로 n문제를 나누고, 부족한 영역의 몫은 여유 있는 영역에 준다 */
 function quotas(n, available) {
@@ -174,9 +174,9 @@ function quotas(n, available) {
   return got;
 }
 
-function pick(exams, cat, n) {
+function pick(exams, cats, n) {
   const units = new Map();
-  for (const q of pool(exams, cat)) {
+  for (const q of pool(exams, cats)) {
     const key = unitKey(q, exams);
     if (!units.has(key)) units.set(key, []);
     units.get(key).push(q);
@@ -189,7 +189,7 @@ function pick(exams, cat, n) {
 }
 
 // ---------- 상태 저장 ----------
-let state = { phase: "setup", settings: { exams: null, cat: "", count: 60, minutes: 60 } };   // exams: null이면 전체
+let state = { phase: "setup", settings: { exams: null, cats: null, count: 60, minutes: 60 } };   // exams: null이면 전체
 let timerId = null;
 
 function store() {
@@ -275,8 +275,13 @@ function confirmBox(text) {
 /** 고른 회차. null(전체)이면 나중에 추가한 회차도 포함한다 */
 const selectedExams = s => s.exams === null ? [...EXAMS] : EXAMS.filter(id => s.exams.includes(id));
 
+/** 고른 영역. null(전체)이면 모든 영역 */
+const selectedCats = s => s.cats === null ? null : Object.keys(CATS).filter(c => s.cats.includes(c));
+
 /** 이전 버전에서 저장한 설정(exam 하나)을 옮긴다 */
 function upgrade(s) {
+  if (s.cats === undefined) s.cats = s.cat ? [s.cat] : null;
+  delete s.cat;
   if (s.exams === undefined) s.exams = s.exam ? [s.exam] : null;
   delete s.exam;
 }
@@ -305,7 +310,8 @@ function drawSetup() {
   const s = state.settings;
   upgrade(s);
   const chosen = selectedExams(s);
-  const cap = capacity(chosen, s.cat);
+  const sc = selectedCats(s);
+  const cap = capacity(chosen, sc);
   const max = Math.min(60, Math.floor(cap / 10) * 10);
   const count = effectiveCount(s, max);
   const counts = [];
@@ -318,15 +324,15 @@ function drawSetup() {
       <div class="grid rounds">${list.map(e => `<label class="opt"><input type="checkbox" data-key="exam:${e.id}" data-exam="${esc(e.id)}" ${chosen.includes(e.id) ? "checked" : ""}><span>${esc(e.label)}</span></label>`).join("")}</div>
     </div>`).join("");
 
-  const ready = chosen.length > 0 && max >= 10;
-  const catName = s.cat ? CATS[s.cat] : "전체 영역";
-  const notice = !chosen.length ? "회차를 선택하세요" : !ready ? "이 범위에는 문제가 10개보다 적습니다"
+  const ready = chosen.length > 0 && (sc ? sc.length > 0 : true) && max >= 10;
+  const catName = !sc ? "전체 영역" : sc.map(c => CATS[c]).join("·");
+  const notice = !chosen.length ? "회차를 선택하세요" : !(sc ? sc.length : 1) ? "영역을 선택하세요" : !ready ? "이 범위에는 문제가 10개보다 적습니다"
     : `${chosen.length}개 회차 · ${catName} · ${count}문제 · ${s.minutes}분`;
 
   app.innerHTML = `<main>
     <div class="hero"><h1>임베디드기능사 필기 모의고사</h1><p>회차와 영역을 골라 실전처럼 풀어 보세요.</p></div>
     ${section("exam", "회차", `${chosen.length}개 선택`, `<label class="check all"><input type="checkbox" id="allExams" data-key="all">전체</label>${rounds}`)}
-    ${section("cat", "영역", `${cap}문제 가능`, `<div class="grid wide">${radios("cat", [["", "전체"], ...Object.entries(CATS)], s.cat)}</div>`)}
+    ${section("cat", "영역", `${cap}문제 가능`, `<label class="check all"><input type="checkbox" id="allCats" data-key="allcats">전체</label><div class="grid wide">${Object.entries(CATS).map(([c, name]) => `<label class="opt"><input type="checkbox" data-key="cat:${c}" data-cat="${esc(c)}" ${!sc || sc.includes(c) ? "checked" : ""}><span>${esc(name)}</span></label>`).join("")}</div>`)}
     ${section("count", "문제 수", ready ? `${count}문제` : "-", `<div class="grid">${radios("count", counts, ready ? count : "")}</div><p class="muted">${chosen.length === 1 ? "한 회차만 고르면 그 회차의 문제를 모두 낼 수 있습니다." : "여러 회차를 고르면 비슷한 문제는 하나만 냅니다."}</p>`)}
     ${section("time", "시험 시간", `${s.minutes}분`, `<div class="grid four">${radios("minutes", [15, 30, 45, 60].map(m => [m, `${m}분`]), s.minutes)}</div>`)}
     <div class="startbar"><p>${esc(notice)}</p><button class="primary" id="start" ${ready ? "" : "disabled"}>시험 시작</button></div>
@@ -342,12 +348,23 @@ function drawSetup() {
   mark(all, EXAMS);
   app.querySelectorAll("[data-year]").forEach(el => mark(el, el.dataset.year.split(",")));
 
+  const allCats = document.getElementById("allCats");
+  const nc = sc ? sc.length : Object.keys(CATS).length;
+  allCats.checked = nc === Object.keys(CATS).length;
+  allCats.indeterminate = nc > 0 && nc < Object.keys(CATS).length;
+  const setCats = list => { s.cats = Object.keys(CATS).every(c => list.includes(c)) ? null : Object.keys(CATS).filter(c => list.includes(c)); };
   const redraw = el => {
     store();
     drawSetup();
     app.querySelector(`[data-key="${el.dataset.key}"]`)?.focus({ preventScroll: true });
   };
   const setExams = ids => { s.exams = EXAMS.every(id => ids.includes(id)) ? null : EXAMS.filter(id => ids.includes(id)); };
+  allCats.onchange = () => { s.cats = allCats.checked ? null : []; redraw(allCats); };
+  app.querySelectorAll("[data-cat]").forEach(el => el.onchange = () => {
+    const cur = sc || Object.keys(CATS);
+    setCats(el.checked ? [...cur, el.dataset.cat] : cur.filter(c => c !== el.dataset.cat));
+    redraw(el);
+  });
   all.onchange = () => { s.exams = all.checked ? null : []; redraw(all); };
   app.querySelectorAll("[data-year], [data-exam]").forEach(el => el.onchange = () => {
     const ids = el.dataset.year ? el.dataset.year.split(",") : [el.dataset.exam];
@@ -356,7 +373,7 @@ function drawSetup() {
     redraw(el);
   });
   app.querySelectorAll("input[type=radio]").forEach(el => el.onchange = () => {
-    s[el.name] = el.name === "cat" ? el.value : +el.value;
+    s[el.name] = +el.value;
     redraw(el);
   });
   document.getElementById("start").onclick = startExam;
@@ -365,8 +382,8 @@ function drawSetup() {
 function startExam() {
   const s = state.settings;
   const chosen = selectedExams(s);
-  const count = effectiveCount(s, Math.min(60, Math.floor(capacity(chosen, s.cat) / 10) * 10));
-  state = { phase: "exam", settings: s, ids: pick(chosen, s.cat, count), answers: {},
+  const count = effectiveCount(s, Math.min(60, Math.floor(capacity(chosen, selectedCats(s)) / 10) * 10));
+  state = { phase: "exam", settings: s, ids: pick(chosen, selectedCats(s), count), answers: {},
             startedAt: Date.now(), endsAt: Date.now() + s.minutes * 60000 };
   store();
   show();
