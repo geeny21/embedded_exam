@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" width="330" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>AND 게이트와 NOT 게이트</title>
+<rect width="330" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 22.0 H72.0 A18.0 18.0 0 0 1 72.0 58.0 H50 Z" />
+<path d="M30 31.0 H54 M30 49.0 H54" />
+<path d="M90 40 H120" />
+<text x="150" y="45" text-anchor="middle" fill="#222" stroke="none" font-size="18">+</text>
+<path d="M175 40 H190" />
+<path d="M190 27.0 L216 40 L190 53.0 Z" />
+<circle cx="220" cy="40" r="4" fill="#fff"/>
+<path d="M224 40 H250" />
+</g>
+</svg>

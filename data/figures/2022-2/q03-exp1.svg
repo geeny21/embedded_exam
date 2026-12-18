@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 195" width="420" height="195" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>n채널 JFET과 p채널 JFET의 회로 기호</title>
+<rect width="420" height="195" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="90" r="26" fill="none"/>
+<path d="M92 78 V102" />
+<path d="M92 78 H110 V40" />
+<path d="M92 102 H110 V140" />
+<path d="M52 90 H92" />
+<polygon points="104,102 94,96 94,108" fill="#222"/>
+<text x="100" y="28" text-anchor="middle" fill="#222" stroke="none">드레인(D)</text>
+<text x="48" y="78" text-anchor="end" fill="#222" stroke="none">게이트</text>
+<text x="48" y="94" text-anchor="end" fill="#222" stroke="none">(G)</text>
+<text x="112" y="162" text-anchor="middle" fill="#222" stroke="none">소스(S)</text>
+<text x="100" y="182" text-anchor="middle" fill="#222" stroke="none">(a) n채널 JFET</text>
+<circle cx="310" cy="90" r="26" fill="none"/>
+<path d="M302 78 V102" />
+<path d="M302 78 H320 V40" />
+<path d="M302 102 H320 V140" />
+<path d="M262 90 H302" />
+<polygon points="302,102 312,96 312,108" fill="#222"/>
+<text x="310" y="28" text-anchor="middle" fill="#222" stroke="none">드레인(D)</text>
+<text x="258" y="78" text-anchor="end" fill="#222" stroke="none">게이트</text>
+<text x="258" y="94" text-anchor="end" fill="#222" stroke="none">(G)</text>
+<text x="322" y="162" text-anchor="middle" fill="#222" stroke="none">소스(S)</text>
+<text x="310" y="182" text-anchor="middle" fill="#222" stroke="none">(b) p채널 JFET</text>
+</g>
+</svg>

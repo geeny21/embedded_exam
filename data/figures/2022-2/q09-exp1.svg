@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" width="300" height="180" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A 자리에 콘덴서 C가 들어간 수정 발진기 회로</title>
+<rect width="300" height="180" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 25 L100 25" />
+<path d="M100 25 H116.0 M124.0 25 H140 M116.0 15 V35 M124.0 15 V35" />
+<text x="120" y="48" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M140 25 L200 25" />
+<circle cx="200" cy="25" r="3" fill="#222" stroke="none"/>
+<path d="M200 25 L240 25" />
+<circle cx="244" cy="25" r="3.5" fill="#fff"/>
+<path d="M200 25 L200 62" />
+<path d="M188 62 H212" />
+<rect x="190" y="68" width="20" height="10" fill="#222"/>
+<path d="M188 84 H212" />
+<path d="M200 84 L200 125" />
+<circle cx="200" cy="125" r="3" fill="#222" stroke="none"/>
+<path d="M200 125 L240 125" />
+<circle cx="244" cy="125" r="3.5" fill="#fff"/>
+<text x="220" y="80" text-anchor="start" fill="#222" stroke="none">X-TAL</text>
+<path d="M40 25 L40 125" />
+<path d="M40 125 L40 150" />
+<path d="M28 150 H52 M32 150 l-6 9 M40 150 l-6 9 M48 150 l-6 9" />
+<path d="M40 125 L80 125" />
+<path d="M80 125 H96.0 M104.0 125 H120 M96.0 115 V135 M104.0 115 V135" />
+<text x="100" y="150" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M120 125 L200 125" />
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 130" width="340" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>XOR 게이트와 AND 게이트로 구성한 반감산기</title>
+<rect width="340" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="24" text-anchor="start" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="8" y="42" text-anchor="start" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M24 20 H130" />
+<path d="M24 38 H130" />
+<circle cx="50" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="100" cy="38" r="3" fill="#222" stroke="none"/>
+<path d="M150 11.0 Q178.6 11.0 194 29 Q178.6 47.0 150 47.0 Q162.32 29 150 11.0 Z" />
+<path d="M144 11.0 Q156.32 29 144 47.0" />
+<path d="M130 20.0 H154 M130 38.0 H154" />
+<path d="M194 29 H224" />
+<text x="235" y="33" text-anchor="start" fill="#222" stroke="none">차=A⊕B</text>
+<path d="M50 20 L50 91 L60 91" />
+<path d="M60 78.0 L86 91 L60 104.0 Z" />
+<circle cx="90" cy="91" r="4" fill="#fff"/>
+<path d="M94 91 L130 91" />
+<text x="112" y="84" text-anchor="middle" fill="#222" stroke="none" font-style="italic">Ā</text>
+<path d="M100 38 L100 109 L130 109" />
+<path d="M150 82.0 H172.0 A18.0 18.0 0 0 1 172.0 118.0 H150 Z" />
+<path d="M130 91.0 H154 M130 109.0 H154" />
+<path d="M190 100 H220" />
+<text x="220" y="104" text-anchor="start" fill="#222" stroke="none">빌림수=ĀB</text>
+</g>
+</svg>

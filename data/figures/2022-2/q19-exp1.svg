@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>배타적 NOR 게이트 기호</title>
+<rect width="200" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="28" text-anchor="start" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="8" y="52" text-anchor="start" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M60 22.0 Q88.6 22.0 104 40 Q88.6 58.0 60 58.0 Q72.32 40 60 22.0 Z" />
+<path d="M54 22.0 Q66.32 40 54 58.0" />
+<path d="M40 31.0 H64 M40 49.0 H64" />
+<circle cx="108" cy="40" r="4" fill="#fff"/>
+<path d="M112 40 H134" />
+<text x="158" y="44" text-anchor="start" fill="#222" stroke="none" font-style="italic">F</text>
+</g>
+</svg>

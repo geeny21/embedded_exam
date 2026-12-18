@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 140" width="260" height="140" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>J와 K를 묶어 ?를 입력하고 클록 C를 가진 플립플롭</title>
+<rect width="260" height="140" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="100" y="20" width="90" height="100" fill="none"/>
+<text x="112" y="46" text-anchor="start" fill="#222" stroke="none" font-style="italic">J</text>
+<text x="128" y="38" text-anchor="start" fill="#222" stroke="none" font-size="11">SET</text>
+<text x="162" y="46" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q</text>
+<text x="112" y="110" text-anchor="start" fill="#222" stroke="none" font-style="italic">K</text>
+<text x="128" y="110" text-anchor="start" fill="#222" stroke="none" font-size="11">CLR</text>
+<text x="162" y="110" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q̄</text>
+<path d="M100 62 L112 72 L100 82"/>
+<path d="M190 40 H230" />
+<path d="M190 102 H230" />
+<text x="10" y="44" text-anchor="start" fill="#222" stroke="none" font-size="15">?</text>
+<path d="M26 40 H100" />
+<text x="10" y="76" text-anchor="start" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M26 72 H100" />
+<circle cx="58" cy="40" r="3" fill="#222" stroke="none"/>
+<path d="M58 40 L58 102 L100 102" />
+</g>
+</svg>

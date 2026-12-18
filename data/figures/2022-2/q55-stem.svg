@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 110" width="310" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A를 부정한 값과 B, C의 OR를 AND하는 논리회로</title>
+<rect width="310" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform='translate(20,0)'>
+<circle cx="14" cy="22" r="3.5" fill="#fff"/>
+<text x="6" y="26" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<path d="M18 22 H40" />
+<path d="M40 9.0 L66 22 L40 35.0 Z" />
+<circle cx="70" cy="22" r="4" fill="#fff"/>
+<path d="M74 22 L134 22 L134 43 L170 43" />
+<circle cx="14" cy="63" r="3.5" fill="#fff"/>
+<text x="6" y="67" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M18 63 H100" />
+<circle cx="14" cy="81" r="3.5" fill="#fff"/>
+<text x="6" y="85" text-anchor="end" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M18 81 H100" />
+<path d="M100 54.0 Q128.6 54.0 144 72 Q128.6 90.0 100 90.0 Q112.32 72 100 54.0 Z" />
+<path d="M144 72 L152 72 L152 61 L170 61" />
+<path d="M170 34.0 H192.0 A18.0 18.0 0 0 1 192.0 70.0 H170 Z" />
+<path d="M210 52 H240" />
+<circle cx="244" cy="52" r="3.5" fill="#fff"/>
+<text x="256" y="56" text-anchor="start" fill="#222" stroke="none" font-style="italic">X</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>트랜지스터 2개가 교차 결합된 비안정 멀티바이브레이터</title>
+<rect width="340" height="250" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 20 L290 20" />
+<circle cx="105" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="175" cy="20" r="3" fill="#222" stroke="none"/>
+<path d="M50 20 V47.0 L56 50.0 L44 56.0 L56 62.0 L44 68.0 L56 74.0 L44 80.0 L50 83.0 V110" />
+<text x="44" y="68" text-anchor="end" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>C1</tspan></text>
+<path d="M105 20 V47.0 L111 50.0 L99 56.0 L111 62.0 L99 68.0 L111 74.0 L99 80.0 L105 83.0 V110" />
+<text x="111" y="62" text-anchor="start" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>b2</tspan></text>
+<path d="M175 20 V47.0 L181 50.0 L169 56.0 L181 62.0 L169 68.0 L181 74.0 L169 80.0 L175 83.0 V110" />
+<text x="169" y="62" text-anchor="end" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>b1</tspan></text>
+<path d="M230 20 V47.0 L236 50.0 L224 56.0 L236 62.0 L224 68.0 L236 74.0 L224 80.0 L230 83.0 V110" />
+<text x="238" y="68" text-anchor="start" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>C2</tspan></text>
+<circle cx="50" cy="110" r="3" fill="#222" stroke="none"/>
+<circle cx="105" cy="110" r="3" fill="#222" stroke="none"/>
+<circle cx="175" cy="110" r="3" fill="#222" stroke="none"/>
+<circle cx="230" cy="110" r="3" fill="#222" stroke="none"/>
+<path d="M50 110 H73.5 M81.5 110 H105 M73.5 100 V120 M81.5 100 V120" />
+<path d="M175 110 H198.5 M206.5 110 H230 M198.5 100 V120 M206.5 100 V120" />
+<text x="77.5" y="96" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="202.5" y="96" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size='11' dy='4'>2</tspan></text>
+<path d="M50 110 L50 144" />
+<path d="M230 110 L230 144" />
+<path d="M175 110 L175 128 L86 170" />
+<path d="M105 110 L105 128 L194 170" />
+<path d="M290 20 L290 112" />
+<path d="M278 112 H302" />
+<path d="M284 120 H296" />
+<path d="M290 120 L290 215" />
+<text x="304" y="120" text-anchor="start" fill="#222" stroke="none" font-style="italic">E</text>
+<path d="M50 196 L50 215 L290 215" />
+<path d="M230 196 L230 215" />
+<circle cx="140" cy="215" r="3" fill="#222" stroke="none"/>
+<text x="22" y="178" text-anchor="middle" fill="#222" stroke="none" font-style="italic">T<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="262" y="178" text-anchor="middle" fill="#222" stroke="none" font-style="italic">T<tspan font-size='11' dy='4'>2</tspan></text>
+<g transform="translate(112,0) scale(-1,1)"><circle cx="56" cy="170" r="18"/>
+<path d="M26 170 H50 M50 160 V180" />
+<path d="M50 166 L62 154 V144" />
+<path d="M50 174 L62 186 V196" />
+<path d="M62 186 L59.1 177.5 L53.5 183.1 Z" fill="#222" stroke="none"/></g>
+<circle cx="224" cy="170" r="18"/>
+<path d="M194 170 H218 M218 160 V180" />
+<path d="M218 166 L230 154 V144" />
+<path d="M218 174 L230 186 V196" />
+<path d="M230 186 L227.1 177.5 L221.5 183.1 Z" fill="#222" stroke="none"/>
+<path d="M140 215 L140 224" />
+<path d="M128 224 H152 M132 224 l-6 9 M140 224 l-6 9 M148 224 l-6 9" />
+</g>
+</svg>
