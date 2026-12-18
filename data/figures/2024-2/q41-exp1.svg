@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>2진 비교기 회로(A가 큰 경우, 같은 경우, 작은 경우 출력)</title>
+<rect width="320" height="180" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="14" y="74" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="14" y="92" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M18 70 H60" />
+<path d="M18 88 H46" />
+<circle cx="60" cy="70" r="3" fill="#222" stroke="none"/>
+<circle cx="46" cy="88" r="3" fill="#222" stroke="none"/>
+<path d="M46 88 L46 24 L62 24" />
+<path d="M62 15.0 L86 24 L62 33.0 Z" />
+<circle cx="90" cy="24" r="4" fill="#fff"/>
+<path d="M94 24 L130 24 L130 36 L160 36" />
+<path d="M60 70 L60 48 L160 48" />
+<path d="M160 24.0 H186.0 A18.0 18.0 0 0 1 186.0 60.0 H160 Z" />
+<path d="M204 42 H250" />
+<text x="256" y="47" text-anchor="start" fill="#222" stroke="none" font-style="italic">A&gt;B</text>
+<path d="M60 70 H140" />
+<path d="M46 88 L140 88" />
+<path d="M146 61.0 Q174.6 61.0 190 79 Q174.6 97.0 146 97.0 Q158.32 79 146 61.0 Z" />
+<path d="M140 61.0 Q152.32 79 140 97.0" />
+<path d="M196 70.0 L218 79 L196 88.0 Z" />
+<circle cx="222" cy="79" r="4" fill="#fff"/>
+<path d="M226 79 H250" />
+<text x="256" y="84" text-anchor="start" fill="#222" stroke="none" font-style="italic">A=B</text>
+<path d="M60 70 L60 140 L62 140" />
+<path d="M62 131.0 L86 140 L62 149.0 Z" />
+<circle cx="90" cy="140" r="4" fill="#fff"/>
+<path d="M94 140 L130 140 L130 132 L160 132" />
+<path d="M46 88 L46 150 L160 150" />
+<path d="M160 123.0 H186.0 A18.0 18.0 0 0 1 186.0 159.0 H160 Z" />
+<path d="M204 141 H250" />
+<text x="256" y="146" text-anchor="start" fill="#222" stroke="none" font-style="italic">A&lt;B</text>
+</g>
+</svg>

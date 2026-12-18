@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>미분회로: 입력에 직렬 콘덴서, 되먹임 저항</title>
+<rect width="340" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform='translate(8,12)'>
+<text x="8" y="46" text-anchor="start" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>i</tspan></text>
+<path d="M16 60 H40" />
+<circle cx="14" cy="60" r="3.5" fill="#fff"/>
+<path d="M40 60 H56.0 M64.0 60 H80 M56.0 50 V70 M64.0 50 V70" />
+<text x="60" y="46" text-anchor="middle" fill="#222" stroke="none">C</text>
+<path d="M80 60 H110" />
+<circle cx="100" cy="60" r="3" fill="#222" stroke="none"/>
+<path d="M100 60 V20 H200" />
+<path d="M120 20 H132.0 L135.0 14 L141.0 26 L147.0 14 L153.0 26 L159.0 14 L165.0 26 L168.0 20 H180" />
+<path d="M180 20 H240 V60" />
+<path d="M100 20 H120" />
+<path d="M110 45.0 L190 75 L110 105.0 Z" />
+<text x="118" y="65.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">−</text>
+<text x="118" y="95.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">+</text>
+<path d="M190 75 H240" />
+<circle cx="240" cy="75" r="3" fill="#222" stroke="none"/>
+<path d="M240 75 H270" />
+<circle cx="274" cy="75" r="3.5" fill="#fff"/>
+<text x="286" y="80" text-anchor="start" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>o</tspan></text>
+<text x="150" y="8" text-anchor="middle" fill="#222" stroke="none">R</text>
+<path d="M110 90 H96 V110" />
+<path d="M84 110 H108 M88 110 l-6 9 M96 110 l-6 9 M104 110 l-6 9" />
+<path d="M100 60 V60" />
+</g>
+</g>
+</svg>

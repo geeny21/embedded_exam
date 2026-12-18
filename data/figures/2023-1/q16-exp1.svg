@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>JK 플립플롭의 J 입력에 D, K 입력에 NOT을 거친 D를 연결한 D 플립플롭</title>
+<rect width="300" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="10" y="38" text-anchor="start" fill="#222" stroke="none" font-style="italic">D</text>
+<path d="M26 34 H130" />
+<circle cx="60" cy="34" r="3" fill="#222" stroke="none"/>
+<text x="10" y="78" text-anchor="start" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M26 74 H121" />
+<circle cx="125" cy="74" r="4" fill="#fff"/>
+<rect x="130" y="15" width="90" height="120" fill="none"/>
+<text x="142" y="40" text-anchor="start" fill="#222" stroke="none" font-style="italic">J</text>
+<text x="212" y="40" text-anchor="end" fill="#222" stroke="none" font-style="italic">Q</text>
+<text x="150" y="82" text-anchor="start" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M130 66 L142 74 L130 82" />
+<text x="142" y="128" text-anchor="start" fill="#222" stroke="none" font-style="italic">K</text>
+<text x="212" y="128" text-anchor="end" fill="#222" stroke="none" font-style="italic">Q̄</text>
+<path d="M60 34 L60 125 L82 125" />
+<path d="M82 114.0 L108 125 L82 136.0 Z" />
+<circle cx="112" cy="125" r="4" fill="#fff"/>
+<path d="M116 125 H130" />
+<path d="M220 34 H260" />
+<text x="268" y="38" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q</text>
+<path d="M220 125 H260" />
+<text x="268" y="129" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q̄</text>
+</g>
+</svg>

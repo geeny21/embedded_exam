@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 225" width="160" height="225" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>NPN 트랜지스터 두 개를 직렬로 연결한 회로 (입력 A, B, 출력 Y)</title>
+<rect width="160" height="225" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="76" y="14" text-anchor="middle" fill="#222" stroke="none">Vcc</text>
+<path d="M76 18 V34" />
+<circle cx="70" cy="60" r="18"/>
+<path d="M40 60 H64 M64 50 V70" />
+<path d="M64 56 L76 44 V34" />
+<path d="M64 64 L76 76 V86" />
+<path d="M76 76 L73.1 67.5 L67.5 73.1 Z" fill="#222" stroke="none"/>
+<text x="20" y="64" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<path d="M24 60 H40" />
+<path d="M76 86 V114" />
+<circle cx="70" cy="140" r="18"/>
+<path d="M40 140 H64 M64 130 V150" />
+<path d="M64 136 L76 124 V114" />
+<path d="M64 144 L76 156 V166" />
+<path d="M76 156 L73.1 147.5 L67.5 153.1 Z" fill="#222" stroke="none"/>
+<text x="20" y="144" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M24 140 H40" />
+<path d="M76 166 V196" />
+<path d="M76 200 L72 192 L80 192 Z" fill="#222" stroke="none"/>
+<text x="76" y="218" text-anchor="middle" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

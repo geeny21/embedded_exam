@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 125" width="230" height="125" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>H 입력에 부정 표시가 있는 3입력 AND 게이트</title>
+<rect width="230" height="125" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 40 H70" />
+<path d="M20 62 H70" />
+<path d="M20 84 H62" />
+<circle cx="66" cy="84" r="4" fill="#fff"/>
+<text x="10" y="44" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="10" y="66" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<text x="10" y="88" text-anchor="end" fill="#222" stroke="none" font-style="italic">H</text>
+<path d="M70 34.0 H102.0 A28.0 28.0 0 0 1 102.0 90.0 H70 Z" />
+<path d="M130 62 H190" />
+<text x="200" y="67" text-anchor="start" fill="#222" stroke="none" font-style="italic">X</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 125" width="220" height="125" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>D 플립플롭의 기호</title>
+<rect width="220" height="125" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="80" y="15" width="80" height="90" fill="none"/>
+<text x="92" y="40" text-anchor="start" fill="#222" stroke="none" font-style="italic">D</text>
+<text x="152" y="40" text-anchor="end" fill="#222" stroke="none" font-style="italic">Q</text>
+<text x="100" y="88" text-anchor="start" fill="#222" stroke="none" font-style="italic">C</text>
+
+<path d="M20 36 H80" />
+<path d="M160 36 H200" />
+<path d="M80 84 H70" />
+<circle cx="66" cy="84" r="4" fill="#fff"/>
+<path d="M62 84 H20" />
+<path d="M80 76 L92 84 L80 92" />
+<text x="152" y="96" text-anchor="end" fill="#222" stroke="none" font-style="italic">Q̄</text>
+<path d="M160 92 H200" />
+</g>
+</svg>

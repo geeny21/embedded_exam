@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" width="300" height="180" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>두 8비트 입력을 AND 연산하는 ALU와 결과 상자</title>
+<rect width="300" height="180" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform='translate(24,0)'>
+<rect x="30" y="10" width="90" height="28" fill="none"/>
+<text x="75" y="29" text-anchor="middle" fill="#222" stroke="none">10101010</text>
+<rect x="150" y="10" width="90" height="28" fill="none"/>
+<text x="195" y="29" text-anchor="middle" fill="#222" stroke="none">11101110</text>
+<path d="M75 38 V62" />
+<path d="M75 66 L71 58 L79 58 Z" fill="#222" stroke="none"/>
+<path d="M195 38 V62" />
+<path d="M195 66 L191 58 L199 58 Z" fill="#222" stroke="none"/>
+<path d="M30 66 H100 L125 82 L145 82 L170 66 H240 L215 110 H55 Z" />
+<text x="135" y="100" text-anchor="middle" fill="#222" stroke="none">ALU</text>
+<text x="14" y="80" text-anchor="end" fill="#222" stroke="none">AND</text>
+<path d="M18 76 H40" />
+<path d="M44 76 L36 72 L36 80 Z" fill="#222" stroke="none"/>
+<path d="M135 110 V132" />
+<path d="M135 136 L131 128 L139 128 Z" fill="#222" stroke="none"/>
+<rect x="80" y="140" width="110" height="28" fill="none"/>
+<text x="135" y="159" text-anchor="middle" fill="#222" stroke="none">결 과</text>
+</g>
+</g>
+</svg>

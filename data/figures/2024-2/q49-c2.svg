@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 65" width="180" height="65" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력에 부정 표시가 있는 AND 게이트</title>
+<rect width="180" height="65" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="12" y="24" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="12" y="48" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M16 20 H42" />
+<circle cx="46" cy="20" r="4" fill="#fff"/>
+<path d="M16 44 H42" />
+<circle cx="46" cy="44" r="4" fill="#fff"/>
+<path d="M50 14.0 H72.0 A18.0 18.0 0 0 1 72.0 50.0 H50 Z" />
+<path d="M90 32 H140" />
+<text x="150" y="37" text-anchor="start" fill="#222" stroke="none" font-style="italic">F</text>
+</g>
+</svg>

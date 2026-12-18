@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 175" width="330" height="175" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>XNOR 3개로 이루어진 논리도: A, B와 C, P를 각각 XNOR한 뒤 다시 XNOR</title>
+<rect width="330" height="175" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="14" y="40" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="14" y="58" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M18 36 H54" />
+<path d="M18 54 H54" />
+<path d="M56 28.0 Q84.6 28.0 100 46 Q84.6 64.0 56 64.0 Q68.32 46 56 28.0 Z" />
+<path d="M50 28.0 Q62.31999999999999 46 50 64.0" />
+<circle cx="104" cy="46" r="4" fill="#fff"/>
+<path d="M104 46 L130 46 L130 84 L180 84" />
+<text x="14" y="130" text-anchor="end" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="14" y="148" text-anchor="end" fill="#222" stroke="none" font-style="italic">P</text>
+<path d="M18 126 H54" />
+<path d="M18 144 H54" />
+<path d="M56 118.0 Q84.6 118.0 100 136 Q84.6 154.0 56 154.0 Q68.32 136 56 118.0 Z" />
+<path d="M50 118.0 Q62.31999999999999 136 50 154.0" />
+<circle cx="104" cy="136" r="4" fill="#fff"/>
+<path d="M104 136 L130 136 L130 98 L180 98" />
+<path d="M184 73.0 Q212.6 73.0 228 91 Q212.6 109.0 184 109.0 Q196.32 91 184 73.0 Z" />
+<path d="M178 73.0 Q190.32 91 178 109.0" />
+<circle cx="232" cy="91" r="4" fill="#fff"/>
+<path d="M236 91 H280" />
+<text x="290" y="96" text-anchor="start" fill="#222" stroke="none" font-style="italic">Y</text>
+</g>
+</svg>

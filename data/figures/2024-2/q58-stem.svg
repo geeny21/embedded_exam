@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 180" width="310" height="180" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력 A, B와 출력 Y의 파형</title>
+<rect width="310" height="180" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 40 L90 40 L90 40 L90 40 L140 40 L140 40 L140 14 L190 14 L190 14 L190 14 L240 14 L240 14 L240 40 L290 40" />
+<text x="30" y="34" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<path d="M40 100 L90 100 L90 100 L90 74 L140 74 L140 74 L140 100 L190 100 L190 100 L190 74 L240 74 L240 74 L240 100 L290 100" />
+<text x="30" y="94" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M40 160 L90 160 L90 160 L90 134 L140 134 L140 134 L140 134 L190 134 L190 134 L190 134 L240 134 L240 134 L240 160 L290 160" />
+<text x="30" y="154" text-anchor="end" fill="#222" stroke="none" font-style="italic">Y</text>
+<path d="M90 6 V170" stroke-dasharray="5 4"/>
+<path d="M140 6 V170" stroke-dasharray="5 4"/>
+<path d="M190 6 V170" stroke-dasharray="5 4"/>
+<path d="M240 6 V170" stroke-dasharray="5 4"/>
+</g>
+</svg>

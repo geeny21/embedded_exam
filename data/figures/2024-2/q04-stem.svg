@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 110" width="290" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력에 직렬 콘덴서, 되먹임에 저항을 가진 −A 증폭기 회로</title>
+<rect width="290" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="14" cy="60" r="3.5" fill="#fff"/>
+<path d="M18 60 H44" />
+<path d="M44 60 H56.0 M64.0 60 H76 M56.0 50 V70 M64.0 50 V70" />
+<path d="M76 60 H100" />
+<circle cx="100" cy="60" r="3" fill="#222" stroke="none"/>
+<path d="M100 60 V20 H140" />
+<path d="M140 20 H152.0 L155.0 14 L161.0 26 L167.0 14 L173.0 26 L179.0 14 L185.0 26 L188.0 20 H200" />
+<path d="M200 20 H240 V60" />
+<path d="M100 60 H110" />
+<path d="M110 30 L190 60 L110 90 Z" />
+<text x="138" y="66" text-anchor="middle" fill="#222" stroke="none">−A</text>
+<path d="M190 60 H240" />
+<circle cx="240" cy="60" r="3" fill="#222" stroke="none"/>
+<path d="M240 60 H262" />
+<circle cx="266" cy="60" r="3.5" fill="#fff"/>
+</g>
+</svg>

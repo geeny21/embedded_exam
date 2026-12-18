@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 190" width="230" height="190" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>XNOR의 입출력 파형</title>
+<rect width="230" height="190" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 40 L80 40 L80 40 L80 40 L120 40 L120 40 L120 18 L160 18 L160 18 L160 18 L200 18" />
+<text x="26" y="34" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="60" y="56" text-anchor="middle" fill="#222" stroke="none">0</text>
+<text x="100" y="56" text-anchor="middle" fill="#222" stroke="none">0</text>
+<text x="140" y="56" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="180" y="56" text-anchor="middle" fill="#222" stroke="none">1</text>
+<path d="M40 100 L80 100 L80 100 L80 78 L120 78 L120 78 L120 100 L160 100 L160 100 L160 78 L200 78" />
+<text x="26" y="94" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<text x="60" y="116" text-anchor="middle" fill="#222" stroke="none">0</text>
+<text x="100" y="116" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="140" y="116" text-anchor="middle" fill="#222" stroke="none">0</text>
+<text x="180" y="116" text-anchor="middle" fill="#222" stroke="none">1</text>
+<path d="M40 138 L80 138 L80 138 L80 160 L120 160 L120 160 L120 160 L160 160 L160 160 L160 138 L200 138" />
+<text x="26" y="154" text-anchor="end" fill="#222" stroke="none" font-style="italic">Y</text>
+<text x="60" y="176" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="100" y="176" text-anchor="middle" fill="#222" stroke="none">0</text>
+<text x="140" y="176" text-anchor="middle" fill="#222" stroke="none">0</text>
+<text x="180" y="176" text-anchor="middle" fill="#222" stroke="none">1</text>
+</g>
+</svg>
