@@ -1,0 +1,790 @@
+{
+  "examId": "2023-1",
+  "title": "2023년 제1회",
+  "questions": [
+    {
+      "no": 1,
+      "category": "elec",
+      "group": "ripple-factor",
+      "stem": "다음 중 맥동률이 가장 작은 정류방식은?",
+      "choices": ["단상 전파정류", "3상 전파정류", "단상 반파정류", "3상 반파정류"],
+      "answer": 2,
+      "explanation": [
+        "맥동률\n직류(전압) 전류 속에 포함되는 교류 성분의 정도",
+        {
+          "type": "table",
+          "header": ["정류방식", "맥동률"],
+          "rows": [["단상 반파정류", "121[%]"], ["단상 전파정류", "48[%]"], ["3상 반파정류", "19[%]"], ["3상 전파정류", "4.2[%]"]]
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "category": "elec",
+      "group": "base-current",
+      "stem": "베이스 접지 시 전류증폭률이 0.89인 트랜지스터를 이미터 접지회로에 사용할 때 전류증폭률은?",
+      "choices": ["8.1", "6.9", "0.99", "0.89"],
+      "answer": 1,
+      "explanation": "$\\beta=\\frac{\\alpha}{1-\\alpha}=\\frac{0.89}{1-0.89}=8.09$"
+    },
+    {
+      "no": 3,
+      "category": "elec",
+      "group": "electric-energy",
+      "stem": "100[Ω]의 저항에 10[A]의 전류를 1분간 흐르게 하였을 때의 발열량은?",
+      "choices": ["35[kcal]", "72[kcal]", "144[kcal]", "288[kcal]"],
+      "answer": 3,
+      "explanation": "저항 $R$[Ω]에 전류 $I$[A]가 $t$[sec] 동안 흘렀을 때 발생하는 열량 $H$[J]은\n$H=0.24I^2Rt$[cal](1[J]=0.24[cal])\n$=0.24\\times10^2\\times100\\times60$\n$=144{,}000$[cal]\n$=144$[kcal]"
+    },
+    {
+      "no": 4,
+      "category": "elec",
+      "group": "kirchhoff",
+      "stem": ["다음 보기의 설명과 가장 관련 깊은 것은?", {"type": "box", "content": "한 폐회로 내에서 전압 상승과 전압 강하의 대수합은 영이다."}],
+      "choices": ["테브낭의 정리", "노턴의 정리", "키르히호프의 법칙", "패러데이의 법칙"],
+      "answer": 3,
+      "explanation": "키르히호프의 법칙\n- 키르히호프의 제1법칙 : 회로의 접속점(Node)에서 볼 때 접속점에 흘러 들어오는 전류의 합은 흘러 나가는 전류의 합과 같다(∑유입전류 = ∑유출전류).\n- 키르히호프의 제2법칙 : 임의의 폐회로에서 기전력의 총합은 회로 소자에서 발생하는 전압 강하의 총합과 같다(∑기전력 = ∑전압 강하)."
+    },
+    {
+      "no": 5,
+      "category": "elec",
+      "group": "negative-feedback",
+      "stem": "어떤 증폭기에서 궤환이 없을 때 이득이 100이다. 궤환율 0.01의 부궤환을 걸면 이 증폭기의 이득은?",
+      "choices": ["15", "20", "25", "50"],
+      "answer": 4,
+      "explanation": "되먹임 증폭도 $A_f=\\frac{V_2}{V_1}=\\frac{A}{1+A\\beta}=\\frac{100}{1+(100\\times0.01)}=50$"
+    },
+    {
+      "no": 6,
+      "category": "elec",
+      "group": "ideal-opamp",
+      "stem": "연산증폭기의 입력 오프셋 전압에 대한 설명으로 가장 옳은 것은?",
+      "choices": [
+        "차동출력을 0[V]가 되도록 하기 위하여 입력단자 사이에 걸어주는 전압이다.",
+        "출력전압이 무한대가 되게 하기 위하여 입력단자 사이에 걸어주는 전압이다.",
+        "출력전압과 입력전압이 같게 될 때의 증폭기의 입력전압이다.",
+        "두 입력단자가 접지되었을 때 두 출력단자 사이에 나타나는 직류전압의 차이다."
+      ],
+      "answer": 1,
+      "explanation": "연산증폭기 입력 오프셋 전압(Input Offset Current Drift)\n이상적인 OP-AMP는 입력에 0[V]가 인가되면 출력에 0[V]가 나온다. 그러나 실제의 OP-AMP는 입력이 인가되지 않아도 출력에 직류전압이 나타난다. 차동출력을 0[V]가 되도록 하기 위하여 입력단자 사이에 걸어주는 전압이다."
+    },
+    {
+      "no": 7,
+      "category": "elec",
+      "group": "pierce-oscillator",
+      "stem": "피어스 BC형 발진회로와 구성이 비슷한 발진회로는?",
+      "choices": ["이상형 발진회로", "하틀레이 발진회로", "빈브리지 발진회로", "콜피츠 발진회로"],
+      "answer": 4,
+      "explanation": "피어스 BC(Pierce B-C) 발진기\n- 수정진동자가 컬렉터와 베이스 사이에 존재한다.\n- 콜피츠 발진회로와 구성이 유사하다."
+    },
+    {
+      "no": 8,
+      "category": "elec",
+      "group": "sine-oscillator",
+      "stem": "다음 중 저주파 정현파 발진기로 주로 사용되는 것은?",
+      "choices": ["빈 브리지 발진회로", "LC 발진회로", "수정발진회로", "멀티바이브레이터"],
+      "answer": 1,
+      "explanation": "빈 브리지(Wien-bridge) 발진기\n발진 주파수가 안정하고, 파형의 일그러짐이 적으며 정현파에 가까운 발진 파형이 얻어지므로 저주파 발진기에 사용된다."
+    },
+    {
+      "no": 9,
+      "category": "elec",
+      "group": "am-modulation",
+      "stem": "진폭 변조와 비교하여 주파수 변조에 대한 설명으로 가장 옳지 않은 것은?",
+      "choices": ["신호대 잡음비가 좋다.", "반향(Echo) 영향이 많아진다.", "초단파 통신에 적합하다.", "점유 주파수 대역폭이 넓다."],
+      "answer": 2,
+      "explanation": "진폭 변조(AM ; Amplitude Modulation)\n- 전파의 진폭을 변화시키는 방법이다.\n- 회로가 간단하다.\n- 비용이 적게 드는 반면 전력효율이 떨어진다.\n- 잡음에 약하다.\n주파수 변조(FM ; Frequency Modulation)\n- 진폭은 변하지 않고 필요에 따라 주파수만 변화시키는 방법이다.\n- 피변조파의 진폭을 미리 일정하게 만들어 송신한다.\n- 에코(Echo), 간섭, 페이딩의 영향이 작다.\n- 잡음에 강하다.\n- 광대역의 주파수대가 필요하다.\n- 주로 음악이나 무선 마이크 등에 사용된다.\n- 주로 초단파(VHF)대의 FM방송에 사용된다."
+    },
+    {
+      "no": 10,
+      "category": "elec",
+      "group": "duty-factor",
+      "stem": "펄스폭이 15[$\\mu s$]이고 주파수가 500[kHz]일 때 충격계수는?",
+      "choices": ["1", "7.5", "10", "0.1"],
+      "answer": 2,
+      "explanation": "충격계수(Duty Factor)\n- 펄스파가 얼마나 날카로운가를 나타내는 수치이다.\n- $D=\\frac{\\text{펄스폭}(\\tau)}{\\text{펄스 반복주기}(T)}$, $T=\\frac{1}{f}$이므로\n$D=\\frac{15\\times10^{-6}}{\\frac{1}{500\\times10^3}}=7.500\\times10^{-3}=7.5$"
+    },
+    {
+      "no": 11,
+      "category": "arch",
+      "group": "t-flipflop",
+      "stem": "누를 때마다 ON, OFF가 교차되는 스위치를 만들 때 사용하는 플립플롭은?",
+      "choices": ["RS 플립플롭", "D 플립플롭", "JK 플립플롭", "T 플립플롭"],
+      "answer": 4,
+      "explanation": "스위치로 사용되는 플립플롭은 T 플립플롭이다. ON, OFF로 교차되는 토글은 두 가지 안정 상태 중 어느 한 상태를 유지하는 회로이다."
+    },
+    {
+      "no": 12,
+      "category": "arch",
+      "group": "nor-gate",
+      "stem": [
+        "다음 진리표에 대한 논리식으로 옳은 것은?",
+        {
+          "type": "table",
+          "header": ["A", "B", "Y"],
+          "rows": [["0", "0", "1"], ["0", "1", "0"], ["1", "0", "0"], ["1", "1", "0"]]
+        }
+      ],
+      "choices": ["$Y=A\\cdot B$", "$Y=\\overline{A\\cdot B}$", "$Y=A+B$", "$Y=\\overline{A+B}$"],
+      "answer": 4,
+      "explanation": "부정 논리합(NOR) 회로\n$C=\\overline{A+B}$"
+    },
+    {
+      "no": 13,
+      "category": "arch",
+      "group": "register",
+      "stem": "레지스터의 사용에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "출력장치에 정보를 전송하기 위해 일시 기억하는 경우",
+        "사칙연산장치의 입력 부분에 장치하여 데이터를 일시 기억하는 경우",
+        "기억장치 등으로부터 이송된 정보를 일시적으로 기억시켜 두는 경우",
+        "일시 저장된 정보 내용을 영구히 고정시키는 경우"
+      ],
+      "answer": 4,
+      "explanation": "레지스터(Register)\n2진 데이터를 일시 저장하는 데 적합한 2진 기억 소자들의 집합이다. 1개의 플립플롭은 2진 데이터의 1비트를 저장할 수 있는 기억 소자의 역할을 하므로 레지스터는 플립플롭의 집합이다."
+    },
+    {
+      "no": 14,
+      "category": "arch",
+      "group": "sequential-logic",
+      "stem": "카운터와 같이 플립플롭을 사용하는 디지털회로는?",
+      "choices": ["조합논리회로", "아날로그 논리회로", "순서논리회로", "멀티플렉서 논리회로"],
+      "answer": 3,
+      "explanation": "- 조합논리회로 : 출력신호가 현재의 입력신호의 조합만으로 결정되는 회로로서 논리게이트를 구성한다.\n- 순서논리회로 : 출력신호가 현재의 입력신호와 과거의 입력신호에 의하여 결정되는 논리회로로서, 플립플롭(Flip-Flop)과 같은 기억 소자와 논리게이트로 구성된다."
+    },
+    {
+      "no": 15,
+      "category": "arch",
+      "group": "down-counter",
+      "stem": "플립플롭을 4단 연결한 2진 하향 계수기를 리셋시킨 후 첫번째 클록 펄스가 인가되면 나타나는 출력은?",
+      "choices": ["3", "5", "8", "15"],
+      "answer": 4,
+      "explanation": "하향 계수기\n- 계수기가 기억할 수 있는 최댓값인 플립플롭 전체가 1을 기억한 후 펄스가 하나씩 입력될 때마다 기억된 내용이 1씩 감소되는 계수기이다.\n- 4단의 플립플롭이 모두 1인 1111상태에서 시작하여 펄스가 하나씩 입력될 때마다 1110, 1101, …, 0000의 순으로 하나씩 뺄셈을 수행할 것과 같은 결과이다.\n- 플립플롭을 4단 연결한 2진 하향 계수기를 리셋시킨 후 첫번째 클록 펄스가 인가되면 나타나는 출력은 1111이 되므로 15가 된다."
+    },
+    {
+      "no": 16,
+      "category": "arch",
+      "group": "d-flipflop",
+      "stem": "플립플롭회로가 불확정한 상태가 되지 않도록 반전기(NOT Gate)를 설치한 회로는?",
+      "choices": ["JK-FF", "RS-FF", "T-FF", "D-FF"],
+      "answer": 4,
+      "explanation": [
+        "D 플립플롭\n- 클록형 RS 플립플롭 또는 JK 플립플롭을 변형시킨 것이다. 데이터 입력신호 D가 그대로 출력 Q에 전달되는 특성으로 데이터의 일시적인 보존이나 디지털 신호의 지연 등에 이용된다.\n- 불확실한 상태가 되지 않도록 반전기(NOT Gate)를 설치한다.",
+        {
+          "type": "figure",
+          "src": "2023-1/q16-exp1.svg",
+          "alt": "JK 플립플롭의 K 입력에 NOT을 거친 D를 연결한 D 플립플롭"
+        },
+        {
+          "type": "table",
+          "groups": [["입력", 2], ["출력", 1]],
+          "header": ["C", "D", "$Q_{n+1}$"],
+          "rows": [["0", "X", "$Q_n$"], ["1", "1", "1"], ["1", "0", "0"]]
+        },
+        {"type": "figure", "src": "2023-1/q16-exp2.svg", "alt": "D 플립플롭의 기호"}
+      ]
+    },
+    {
+      "no": 17,
+      "category": "arch",
+      "group": "shift-register",
+      "stem": "클록 펄스에 의해서 기억된 내용을 한 자리씩 우측이나 좌측으로 이동시키는 레지스터는?",
+      "choices": ["시프트 레지스터", "범용 레지스터", "베이스 레지스터", "인덱스 레지스터"],
+      "answer": 1,
+      "explanation": "시프트 레지스터(Shift Register)\n2진수를 직렬로 1비트씩 차례로 입력시키면 레지스터가 기억하는 데이터를 오른쪽 또는 왼쪽으로 한 자리씩 이동(Shift)시킬 수 있는 레지스터이다."
+    },
+    {
+      "no": 18,
+      "category": "arch",
+      "group": "xnor",
+      "stem": [
+        "다음 논리회로 기호에서 입력 $A=1$, $B=0$일 때 출력 $Y$의 값은?",
+        {"type": "figure", "src": "2023-1/q18-stem.svg", "alt": "XNOR 게이트 기호"}
+      ],
+      "choices": ["$Y=0$", "$Y=1$", "$Y=$ 이전 상태", "$Y=$ 반대 상태"],
+      "answer": 1,
+      "explanation": [
+        "XNOR(배타적 부정 논리합) 회로\n- 게이트 구성",
+        {
+          "type": "figure",
+          "src": "2023-1/q18-exp1.svg",
+          "alt": "NOT 2개, AND 2개, OR 1개로 구성한 XNOR 회로"
+        },
+        "- 논리기호\n- 논리식\n$Y=\\overline{A}\\,\\overline{B}+AB$\n$=\\overline{A\\oplus B}$\n$=A\\odot B$\n- 진리표",
+        {
+          "type": "table",
+          "header": ["A", "B", "Y"],
+          "rows": [["0", "0", "1"], ["0", "1", "0"], ["1", "0", "0"], ["1", "1", "1"]]
+        },
+        "- 입출력 파형",
+        {"type": "figure", "src": "2023-1/q18-exp2.svg", "alt": "XNOR의 입출력 파형"}
+      ]
+    },
+    {
+      "no": 19,
+      "category": "arch",
+      "group": "full-subtractor",
+      "stem": "다음 중 전감산기의 출력 D(차)와 결과가 같은 것은?",
+      "choices": ["전가산기 S(합) 출력", "반가산기 C(자리올림수)", "전감산기 B(자리내림수)", "전가산기 C(자리올림수)"],
+      "answer": 1,
+      "explanation": "전감산기(Full-subtracter)\n두 개의 비트 X, Y와 앞자리에서 꿔주는 빌림수(Borrow) Z까지 고려하여 Y, Z의 두 비트를 감산하는 조합논리회로로서, 차 D는 전가산기의 합 S와 같으며 B는 빌림수(Borrow) X를 보수로 취하는 것이 전가산기의 캐리 C와 다른 점이다."
+    },
+    {
+      "no": 20,
+      "category": "arch",
+      "group": "gate-expression",
+      "stem": [
+        "다음을 논리식으로 옳게 나타낸 것은?",
+        {"type": "figure", "src": "2023-1/q20-stem.svg", "alt": "A, B를 OR한 값과 C의 NOT을 AND하는 회로"}
+      ],
+      "choices": [
+        "$(A+B)+\\overline{C}$",
+        "$(A+B)\\cdot\\overline{C}$",
+        "$A+B+C$",
+        "$A\\overline{C}+\\overline{C}+A$"
+      ],
+      "answer": 2,
+      "explanation": [
+        {"type": "figure", "src": "2023-1/q20-exp1.svg", "alt": "OR 출력 (A+B)와 C의 NOT을 AND하는 회로"},
+        "$Y=(A+B)\\cdot\\overline{C}$이다."
+      ]
+    },
+    {
+      "no": 21,
+      "category": "arch",
+      "group": "decoder",
+      "stem": "디지털시스템에서 사용되는 2진 코드를 우리가 쉽게 인지할 수 있는 숫자나 문자로 변환해 주는 회로는?",
+      "choices": ["인코더 회로", "플립플롭 회로", "전가산기 회로", "디코더 회로"],
+      "answer": 4,
+      "explanation": "• 디코더(Decoder, 해독기)\n- 입력단자에 가해지는 부호화된 2진 데이터를 그에 해당하는 10진수로 변환하여 해독하는 조합논리회로로, 출력은 AND 게이트로 구성된다.\n- $n$개의 입력과 $m$개의 출력을 가지는 $n\\times m$ 디코더 : 입력에 가해지는 $N$비트 코드를 해독하여 그 값에 따라 $m$개의 출력 중에서 특정한 하나의 출력을 '1'로 하고 나머지 출력들은 '0'으로 만든다.\n• 인코더(Encoder, 부호기)\n- 숫자나 문자 등의 10진수 입력을 2진수로 변환하는 회로로, OR 게이트로 구성된다.\n- $n$개의 비트로 구성되는 코드는 최대 $2^n$개의 서로 다른 정보를 나타낼 수 있으므로 인코더는 $2^n$개 이하의 입력과 $n$개의 출력을 가진다."
+    },
+    {
+      "no": 22,
+      "category": "arch",
+      "group": "gray-code",
+      "stem": "한 수에서 다음 수로 진행할 때 오직 한 비트만 변화하기 때문에 연속적으로 변화하는 양을 부호화하는데 가장 적합한 코드는?",
+      "choices": ["3초과 코드", "BCD 코드", "그레이 코드", "패리티 코드"],
+      "answer": 3,
+      "explanation": "③ 그레이 코드(Gray Code) : BCD 코드의 인접한 자리를 XOR 연산으로 만든 코드로, 이웃하는 코드가 한 비트만 다르기 때문에 코드 변환이 용이해서 A/D 변환에 주로 사용한다.\n① 3초과 코드(Excess-3 BCD Code) : BCD 코드에 3(10)=0011(2)을 더해 얻는 코드로, 비가중치(Unweighted Code), 자기보수 코드이고, 3초과 코드는 비트마다 일정한 값을 갖지 않는다.\n② BCD(Binary Coded Decimal) 코드 : '0'과 '1'을 사용하여 10진수를 나타내는 2진수의 10진법 표현 방식으로서 2진화 10진 코드라고도 한다.\n④ 패리티 코드(Parity Code) : 정보 비트에 1비트 여유 비트를 부가하여 전체의 비트 중에서 1 또는 0을 홀수나 짝수로 하여 오류를 검출할 수 있도록 만든 코드이다."
+    },
+    {
+      "no": 23,
+      "category": "arch",
+      "group": "inhibit",
+      "stem": [
+        "다음 그림과 같은 논리회로는?",
+        {"type": "figure", "src": "2023-1/q23-stem.svg", "alt": "H 입력에 부정 표시가 있는 3입력 AND 게이트"}
+      ],
+      "choices": ["Inhibit", "OR", "AND", "Flip-Flop"],
+      "answer": 1,
+      "explanation": "금지회로(Inhibit Circuit)\n- AND 게이트의 여러 입력 중 한 입력을 NOT 회로를 이용하여 금지 입력으로 사용하는 회로이다.\n- 금지 입력값이 1인 경우 AND 게이트의 출력이 1이 될 수 없는 회로이다."
+    },
+    {
+      "no": 24,
+      "category": "arch",
+      "group": "radix-compare",
+      "stem": "다음 중 가장 작은 수는?",
+      "choices": ["2진수 101011000", "8진수 531", "10진수 345", "16진수 159"],
+      "answer": 1,
+      "explanation": "10진수로 나타내면\n① $(101011000)_2=1\\times2^8+1\\times2^6+1\\times2^4+1\\times2^3=256+64+16+8=344$\n② $(531)_8=5\\times8^2+3\\times8^1+1\\times8^0=320+24+1=345$\n③ 345\n④ $(159)_{16}=1\\times16^2+5\\times16^1+9\\times16^0=256+80+9=345$"
+    },
+    {
+      "no": 25,
+      "category": "arch",
+      "group": "minterm",
+      "stem": "4변수 카르노맵에서 최소항(Minterm)의 개수는?",
+      "choices": ["4", "8", "12", "16"],
+      "answer": 4,
+      "explanation": [
+        "4변수 카르노맵에서 최소항의 개수는 AND 연산의 결합으로 $2^n$개의 조합이므로 $2^4=16$개의 변수항으로 구성된다.",
+        "(a) 행 우선 변수 배치 (AB를 행, CD를 열) — 각 칸의 최소항 번호",
+        {
+          "type": "table",
+          "header": ["AB＼CD", "00", "01", "11", "10"],
+          "rows": [
+            ["00", "0", "1", "3", "2"],
+            ["01", "4", "5", "7", "6"],
+            ["11", "12", "13", "15", "14"],
+            ["10", "8", "9", "11", "10"]
+          ]
+        },
+        "(b) 열 우선 변수 배치 (CD를 행, AB를 열)",
+        {
+          "type": "table",
+          "header": ["CD＼AB", "00", "01", "11", "10"],
+          "rows": [
+            ["00", "0", "4", "12", "8"],
+            ["01", "1", "5", "13", "9"],
+            ["11", "3", "7", "15", "11"],
+            ["10", "2", "6", "14", "10"]
+          ]
+        },
+        "4변수 최소항의 조합",
+        {
+          "type": "table",
+          "header": ["최소항", "논리값", "최소항 번호", "최소항", "논리값", "최소항 번호"],
+          "rows": [
+            [
+              "$\\overline{A}\\,\\overline{B}\\,\\overline{C}\\,\\overline{D}$",
+              "0000",
+              "0",
+              "$A\\overline{B}\\,\\overline{C}\\,\\overline{D}$",
+              "1000",
+              "8"
+            ],
+            [
+              "$\\overline{A}\\,\\overline{B}\\,\\overline{C}D$",
+              "0001",
+              "1",
+              "$A\\overline{B}\\,\\overline{C}D$",
+              "1001",
+              "9"
+            ],
+            [
+              "$\\overline{A}\\,\\overline{B}C\\overline{D}$",
+              "0010",
+              "2",
+              "$A\\overline{B}C\\overline{D}$",
+              "1010",
+              "10"
+            ],
+            ["$\\overline{A}\\,\\overline{B}CD$", "0011", "3", "$A\\overline{B}CD$", "1011", "11"],
+            [
+              "$\\overline{A}B\\overline{C}\\,\\overline{D}$",
+              "0100",
+              "4",
+              "$AB\\overline{C}\\,\\overline{D}$",
+              "1100",
+              "12"
+            ],
+            ["$\\overline{A}B\\overline{C}D$", "0101", "5", "$AB\\overline{C}D$", "1101", "13"],
+            ["$\\overline{A}BC\\overline{D}$", "0110", "6", "$ABC\\overline{D}$", "1110", "14"],
+            ["$\\overline{A}BCD$", "0111", "7", "$ABCD$", "1111", "15"]
+          ]
+        }
+      ]
+    },
+    {
+      "no": 26,
+      "category": "arch",
+      "group": "multiplexer",
+      "stem": "여러 회선의 입력이 한곳으로 집중될 때 회선을 선택하도록 하므로, 선택기라고도 하는 회로는?",
+      "choices": [
+        "멀티플렉서(Multiplexer)",
+        "리플 계수기(Ripple Counter)",
+        "디멀티플렉서(Demultiplexer)",
+        "병렬 계수기(Parallel Counter)"
+      ],
+      "answer": 1,
+      "explanation": "멀티플렉서(Multiplexer)\n- 2개 이상의 입력 중에서 필요로 하는 신호를 외부로부터의 선택기호에 의해 1개만 선택하여 출력신호로 꺼낼 수 있는 기능을 가진 조합논리회로이다.\n- 게이트를 사용하여 구성하는 멀티플렉서는 $2^n$개의 입력선과 입력 선택을 위한 $n$개의 선택선 및 하나의 출력선을 가지며, 이 선택선에 가하는 비트 조합에 따라 입력 중의 하나가 선택된다.\n디멀티플렉서(Demultiplexer)\n- 한 신호원으로부터의 데이터를 제어 입력에 의해 여러 개의 출력단 중에서 선택된 출력단에 출력하는 회로이다.\n- $1\\times2^n$ 디멀티플렉서는 하나의 입력과 $2^n$개의 출력선 중에서 하나를 선택하기 위한 $n$개의 선택선을 가진다."
+    },
+    {
+      "no": 27,
+      "category": "arch",
+      "group": "accumulator",
+      "stem": "어떤 연산의 수행 후 연산결과를 일시적으로 보관하는 레지스터는?",
+      "choices": ["Address Register", "Buffer Register", "Data Register", "Accumulator"],
+      "answer": 4,
+      "explanation": "누산기(Accumulator)\n연산장치의 중심 레지스터로 산술 및 논리연산의 결과를 임시로 기억한다."
+    },
+    {
+      "no": 28,
+      "category": "arch",
+      "group": "karnaugh",
+      "stem": [
+        "다음 논리식을 카르노맵을 이용하여 간략화하면?",
+        {"type": "box", "content": "$F=\\overline{A}\\,\\overline{B}C+A\\overline{B}C$"}
+      ],
+      "choices": ["$BC$", "$\\overline{B}C$", "$B\\overline{C}$", "$\\overline{B}\\,\\overline{C}$"],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "table",
+          "header": ["A＼BC", "00", "01", "11", "10"],
+          "rows": [["0", "", "1", "", ""], ["1", "", "1", "", ""]]
+        },
+        "$F=\\overline{B}C$"
+      ]
+    },
+    {
+      "no": 29,
+      "category": "arch",
+      "group": "logic-family",
+      "stem": [
+        "다음과 같은 트랜지스터로 구성된 게이트는?",
+        {"type": "figure", "src": "2023-1/q29-stem.svg", "alt": "NPN 트랜지스터 두 개를 직렬로 연결한 회로"}
+      ],
+      "choices": ["OR 게이트", "AND 게이트", "NOR 게이트", "NAND 게이트"],
+      "answer": 2,
+      "explanation": "A, B 입력이 모두 1일 때 트랜지스터가 도통되어 출력이 1이 되므로 AND 회로이다."
+    },
+    {
+      "no": 30,
+      "category": "digital",
+      "group": "boolean-law",
+      "stem": "논리 대수의 정리 중 옳지 않은 것은?",
+      "choices": ["$A+AB=A+B$", "$A(B+C)=AB+AC$", "$A+BC=(A+B)\\cdot(A+C)$", "$A+(B+C)=(A+B)+C$"],
+      "answer": 1,
+      "explanation": "$A+AB=A(1+B)=A$가 된다.\n불 대수의 법칙\n- 교환법칙 : $A+B=B+A$, $A\\cdot B=B\\cdot A$\n- 결합법칙 : $(A+B)+C=A+(B+C)$\n$(A\\cdot B)\\cdot C=A\\cdot(B\\cdot C)$\n- 분배법칙 : $A+(B\\cdot C)=(A+B)\\cdot(A+C)$\n$A\\cdot(B+C)=A\\cdot B+A\\cdot C$\n기본 정리\n- $A+0=A$, $A\\cdot1=A$, $A+\\overline{A}=1$\n- $A\\cdot\\overline{A}=0$, $A+A=A$, $A\\cdot A=A$\n- $A+1=1$, $A\\cdot0=0$"
+    },
+    {
+      "no": 31,
+      "category": "prog",
+      "group": "scheduling",
+      "stem": [
+        "스케줄링 기법 중 다음과 같은 우선순위 계산 공식을 이용하여 CPU를 할당하는 기법은?",
+        {"type": "box", "content": "우선순위 계산식 = (대기시간 + 서비스 시간) / 서비스 시간"}
+      ],
+      "choices": ["HRN", "SJF", "FCFS", "PRIORITY"],
+      "answer": 1,
+      "explanation": [
+        "스케줄링의 알고리즘별 분류",
+        {
+          "type": "table",
+          "header": ["종류", "방법", "특징", "비고"],
+          "rows": [
+            ["HRN", "실행시간이 긴 프로세스에 불리한 SJF 기법을 보완한 방법", "- 우선순위 = (대기시간 + 서비스 시간)/서비스 시간", "비선점"],
+            ["SJF", "수행시간이 적은 작업을 우선적으로 처리하는 방법", "- 작은 작업에 유리하고, 큰 작업은 시간이 많이 걸림", "비선점"],
+            ["FCFS", "작업이 시스템에 들어온 순서대로 수행하는 방법", "- 대화형에 부적합\n- 간단하고 공평함\n- 반응 속도를 예측 가능", "비선점"],
+            ["PRIORITY", "우선순위를 할당해 우선순위가 높은 순서대로 처리하는 방법", "- 정적 우선순위\n- 동적 우선순위", "비선점"]
+          ]
+        }
+      ]
+    },
+    {
+      "no": 32,
+      "category": "prog",
+      "group": "translator",
+      "stem": "고급언어로 작성된 프로그램을 한꺼번에 번역하여 목적프로그램을 생성하는 프로그램은?",
+      "choices": ["어셈블리어", "컴파일러", "인터프리터", "로 더"],
+      "answer": 2,
+      "explanation": "컴파일러(Compiler)\n전체 프로그램을 한 번에 처리하여 목적프로그램을 생성하는 번역기로, 기억 장소를 차지하지만 실행속도가 빠르다."
+    },
+    {
+      "no": 33,
+      "category": "prog",
+      "group": "c-storage-class",
+      "stem": "C언어의 기억 클래스(Storage Class)에 해당하지 않는 것은?",
+      "choices": [
+        "내부 변수(Internal Variable)",
+        "자동 변수(Automatic Variable)",
+        "정적 변수(Static Variable)",
+        "레지스터 변수(Register Variable)"
+      ],
+      "answer": 1,
+      "explanation": "기억 클래스(Storage Class)\n- 기억 장소를 메모리에 확보할 때 해당 변수의 크기, 데이터를 저장하는 장소인 메모리(Memory)와 레지스터(Resister) 중 어느 곳에 저장시킬 것인가를 결정한다.\n- 그 변수의 유효범위(Scope)를 결정한다.\n기억 클래스(Storage Class) 종류\n- 자동 변수(Automatic Variable) : 함수나 그 함수 내의 블록 안에서 선언되는 변수이다.\n- 정적 변수(Static Variable) : 선언된 함수 또는 해당 블록 내에서만 사용 가능하다.\n- 외부 변수(External Variable) : 함수의 외부에 기억 클래스 없이 정의되고 어떤 함수라도 참조할 수 있는 전역 변수(Global Variable)이다.\n- 레지스터 변수(Register Variable) : 함수 내에서 정의되고 해당 함수 내에서만 사용이 가능한 변수이다."
+    },
+    {
+      "no": 34,
+      "category": "prog",
+      "group": "flowchart",
+      "stem": "순서도 사용에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "프로그램 코딩의 직접적인 기초 자료가 된다.",
+        "오류 발생 시 그 원인을 찾아 수정하기 쉽다.",
+        "프로그램의 내용과 일 처리 순서를 파악하기 쉽다.",
+        "프로그램 언어마다 다르게 표현되므로 공통적으로 사용할 수 없다."
+      ],
+      "answer": 4,
+      "explanation": "순서도의 역할\n- 프로그램 작성의 직접적인 자료가 된다.\n- 업무의 내용과 프로그램을 쉽게 이해할 수 있고, 다른 사람에게 전달하기 쉽다.\n- 프로그램의 정확성 여부를 판단하는 자료가 되며, 오류가 발생하였을 때 그 원인을 찾아 수정하기 쉽다.\n- 프로그램의 논리적인 체계 및 처리내용을 쉽게 파악할 수 있다.\n- 프로그래밍 언어에 관계 없이 공통으로 사용할 수 있다."
+    },
+    {
+      "no": 35,
+      "category": "prog",
+      "group": "assembly",
+      "stem": "어셈블리어(Assembly Language)의 설명으로 옳지 않은 것은?",
+      "choices": [
+        "기호언어(Symbolic Language)라고도 한다.",
+        "번역프로그램으로 컴파일러(Compiler)를 사용한다.",
+        "기종 간에 호환성이 작아 주로 전문가들만 사용한다.",
+        "기계어를 단순히 기호화한 기계중심 언어이다."
+      ],
+      "answer": 2,
+      "explanation": "어셈블리어(Assembly Language)는 번역프로그램으로 어셈블러를 사용한다."
+    },
+    {
+      "no": 36,
+      "category": "prog",
+      "group": "flowchart",
+      "stem": "데이터 처리과정 및 프로그램 결과가 출력되는 전반적인 처리과정의 흐름을 일정한 기호를 사용하여 나타낸 것은?",
+      "choices": ["순서도", "수식도", "로 그", "분석도"],
+      "answer": 1,
+      "explanation": "순서도(Flowchart)\n컴퓨터로 처리하고자 하는 문제를 분석하고, 그 처리 순서를 단계화하여 상호 간의 관계를 알기 쉽게 약속된 기호와 도형을 써서 나타낸 그림이다."
+    },
+    {
+      "no": 37,
+      "category": "prog",
+      "group": "encoder",
+      "stem": "다음 중 인코더의 반대동작을 하는 장치는?",
+      "choices": ["디코더", "전가산기", "멀티플렉서", "디멀티플렉서"],
+      "answer": 1,
+      "explanation": "디코더(Decoder)는 부호화된 2진 데이터를 해독하여 10진수 등으로 변환하므로 인코더의 반대동작을 한다."
+    },
+    {
+      "no": 38,
+      "category": "prog",
+      "group": "c-operator",
+      "stem": [
+        "다음 표준 C언어로 작성한 프로그램의 연산결과는?",
+        {"type": "box", "content": "#include <stdio.h>\nvoid main()\n{\nprintf(\"%d\", 10^12);\n}"}
+      ],
+      "choices": ["6", "8", "24", "14"],
+      "answer": 1,
+      "explanation": [
+        "printf(\"%d\", 10^12)에서 ^는 비트논리연산자로 배타적 논리합(XOR) 연산이다. 10진수를 이진수로 바꾸어 XOR 연산을 하면,",
+        "$1010\\ \\oplus\\ 1100 = 0110$",
+        "$0110_2$이므로, 10진수 6이 된다.",
+        {
+          "type": "table",
+          "groups": [["변수", 2], ["비트곱(AND)", 1], ["비트합(OR)", 1], ["부정(NOT)", 2], ["배타적 논리합(XOR)", 1]],
+          "header": ["x", "y", "x&y", "x|y", "~x", "~y", "x^y"],
+          "rows": [
+            ["0", "0", "0", "0", "1", "1", "0"],
+            ["0", "1", "0", "1", "1", "0", "1"],
+            ["1", "0", "0", "1", "0", "1", "1"],
+            ["1", "1", "1", "1", "0", "0", "0"]
+          ]
+        }
+      ]
+    },
+    {
+      "no": 39,
+      "category": "prog",
+      "group": "language-requirement",
+      "stem": "프로그래밍 언어가 갖추어야 할 요건이 아닌 것은?",
+      "choices": ["프로그래밍 언어의 구조가 체계적이어야 한다.", "언어의 확장이 용이하여야 한다.", "많은 기억 장소를 사용하여야 한다.", "효율적인 언어이어야 한다."],
+      "answer": 3,
+      "explanation": "프로그램 언어가 갖추어야 할 요건\n- 프로그래밍 언어는 단순 명료하고 통일성을 가져야 한다.\n- 프로그래밍 언어의 구조는 체계적이어야 한다.\n- 응용 문제에 자연스럽게 적용할 수 있어야 한다.\n- 확장성이 있어야 한다.\n- 효율적이어야 한다.\n- 외부적인 지원이 가능해야 한다."
+    },
+    {
+      "no": 40,
+      "category": "prog",
+      "group": "programming-steps",
+      "stem": "프로그래밍 절차 중 문제 분석 단계에서 이루어져야 할 작업이 아닌 것은?",
+      "choices": ["프로그램 설계", "전산화의 타당성 검사", "프로그래밍 작업의 문제 정의", "입출력 및 자료의 개괄적 검토"],
+      "answer": 1,
+      "explanation": "문제 분석 단계\n- 경제적 또는 능률적인 측면에서의 타당성을 검토한다.\n- 프로그램에 의하여 해결해야 할 문제를 명확히 정의한다.\n- 입출력 및 자료를 개괄적으로 검토한다.\n- 문제를 해결하기 위한 여러 가지 방법을 비교·분석한다."
+    },
+    {
+      "no": 41,
+      "category": "digital",
+      "group": "program-counter",
+      "stem": "다음에 수행될 명령어의 주소를 나타내는 것은?",
+      "choices": ["Accumulator", "Instruction", "Stack Pointer", "Program Counter"],
+      "answer": 4,
+      "explanation": "④ 프로그램 카운터(Program Counter) : 다음에 실행될 명령어가 저장된 주기억장치의 주소를 저장한다.\n① 누산기(Accumulator) : CPU 내에서 계산의 중간 결과를 저장하는 레지스터이다.\n② 명령어 레지스터(Instruction) : 현재 실행 중인 명령어를 저장한다.\n③ 스택 포인터(Stack Pointer) : 주기억장치 스택의 데이터 삽입과 삭제가 이루어지는 주소를 저장한다."
+    },
+    {
+      "no": 42,
+      "category": "digital",
+      "group": "mpu",
+      "stem": "중앙처리장치(CPU)에 해당하는 부분을 하나의 대규모 집적회로의 칩에 내장시켜 기능을 수행하는 것은?",
+      "choices": ["마이크로프로세서", "컴파일러", "소프트웨어", "레지스터"],
+      "answer": 1,
+      "explanation": "마이크로프로세서(MPU)는 CPU에 해당하는 부분을 하나의 대규모 집적회로(LSI)의 칩에 내장시켜 기능을 수행하는 것이다."
+    },
+    {
+      "no": 43,
+      "category": "digital",
+      "group": "risc",
+      "stem": "RISC(Reduced Instruction Set Computer)의 설명으로 옳은 것은?",
+      "choices": [
+        "메모리에 대한 액세스는 LOAD와 STORE만으로 한정되어 있다.",
+        "명령어마다 다른 수행 사이클을 가지므로 파이프라이닝이 효율적이다.",
+        "마이크로 코드에 의해 해석 후 명령어를 수행한다.",
+        "주소지정방식이 다양하게 존재한다."
+      ],
+      "answer": 1,
+      "explanation": "RISC(Reduced Instruction Set Computer)\n- CPU에서 수행하는 모든 동작의 대부분이 몇 개의 명령어만으로 가능하다.\n- 메모리에 대한 액세스는 LOAD와 STORE만으로 한정되어 있다."
+    },
+    {
+      "no": 44,
+      "category": "digital",
+      "group": "addressing-mode",
+      "stem": "명령의 오퍼랜드 부분의 주소값과 프로그램 카운터의 값이 더해져 실제 데이터가 저장된 기억 장소의 주소를 나타내는 주소지정방식은?",
+      "choices": ["베이스 레지스터 주소지정방식", "상대 주소지정방식", "인덱스 레지스터 주소지정방식", "간접 주소지정방식"],
+      "answer": 2,
+      "explanation": "자료의 접근방법에 따른 주소지정방식\n- 즉시 주소 지정(Immediate Addressing Mode) : 명령어 내에 실제 데이터를 가지고 있는 명령어 형식이다.\n- 직접 주소 지정(Direct Addressing Mode) : 명령어의 Operand 부분이 실제 데이터의 주소인 명령어 형식이다.\n- 간접 주소 지정(Indirect Addressing Mode) : 명령어의 Operand가 가리키는 곳에 실제 데이터의 주소가 있는 명령어 형식이다.\n- 인덱스 주소 지정(Indexed Addressing Mode) : 명령어의 Operand 부분과 Index Register의 값이 더해진 곳에 실제 데이터를 가지고 있는 명령어 형식이다.\n- 상대 주소 지정(Relative Addressing Mode) : 프로그램 카운터(PC)와 명령어의 Operand가 더해진 곳에 실제 데이터를 가지고 있는 명령어 형식이다.\n- 레지스터 주소 지정(Register Addressing Mode) : 직접 주소 지정 방식과 유사하다. 차이점은 오퍼랜드 필드가 메인 메모리의 주소가 아닌 레지스터를 참조한다는 점이다."
+    },
+    {
+      "no": 45,
+      "category": "digital",
+      "group": "indirect-address",
+      "stem": [
+        "다음과 같이 현재 번지부에 표현된 값이 실제 데이터가 기억된 번지가 아니라 그곳에 기억된 내용이 실제의 데이터 번지가 되도록 표시하는 주소지정방식은?",
+        {
+          "type": "figure",
+          "src": "2023-1/q45-stem.svg",
+          "alt": "명령 코드의 번지부 200이 가리키는 기억장치 200번지에 3000이 있고, 3000번지에 데이터 700이 있다"
+        }
+      ],
+      "choices": [
+        "직접 주소(Direct Address)",
+        "간접 주소(Indirect Address)",
+        "상대 주소(Relative Address)",
+        "묵시 주소(Implied Address)"
+      ],
+      "answer": 2,
+      "explanation": "명령어의 번지부(200)가 가리키는 곳에 실제 데이터의 주소(3000)가 있고, 그 주소(3000번지)에 실제 데이터(700)가 있으므로 간접 주소 지정방식이다."
+    },
+    {
+      "no": 46,
+      "category": "digital",
+      "group": "cache-memory",
+      "stem": "캐시 메모리에 대한 설명으로 가장 옳은 것은?",
+      "choices": [
+        "하드웨어나 마이크로 코드방식으로 구현한다.",
+        "전원이 꺼져도 내용은 그대로 유지된다.",
+        "주로 컴퓨터의 주기억장치로 이용된다.",
+        "CPU와 주기억장치 사이의 속도 차이를 해결하기 위한 고속 메모리로 이용된다."
+      ],
+      "answer": 4,
+      "explanation": "캐시 메모리 : 중앙처리장치와 주기억장치 사이의 속도 차이가 크기 때문에 프로그램 실행속도를 중앙처리장치의 속도에 가깝도록 하기 위해 개발한 고속 버퍼 메모리이다."
+    },
+    {
+      "no": 47,
+      "category": "digital",
+      "group": "instruction-cycle",
+      "stem": "주기억장치로부터 명령어를 읽어서 중앙처리장치로 가져오는 사이클은?",
+      "choices": ["Fetch Cycle", "Indirect Cycle", "Execute Cycle", "Interrupt Cycle"],
+      "answer": 1,
+      "explanation": "메이저 스테이트(Major State) 4단계\n- 인출 단계(Fetch Cycle) : 주기억장치(RAM)에 기억된 명령어를 중앙처리장치(CPU)로 가져오는 과정이다.\n- 간접 단계(Indirect Cycle) : 오퍼랜드의 주소를 읽고 해독된 명령어가 간접 주소인 경우 유효 주소를 계산한다.\n- 실행 단계(Execute Cycle) : 오퍼랜드를 읽고 명령을 실행한다.\n- 인터럽트 단계(Interrupt Cycle) : 인터럽트 처리, 인터럽트 발생 시 복귀 주소 저장, 실행 후 Fetch 단계로 이동한다."
+    },
+    {
+      "no": 48,
+      "category": "digital",
+      "group": "io-method",
+      "stem": "입출력 제어방식에 해당하지 않는 것은?",
+      "choices": ["인터페이스 방식", "채널에 의한 방식", "DMA 방식", "중앙처리장치에 의한 방식"],
+      "answer": 1,
+      "explanation": "입출력 시스템의 제어\n- CPU에 의한 입출력\n- 프로그램에 의한 입출력\n- 인터럽트 처리방식에 의한 입출력\n- DMA(Direct Memory Access)에 의한 입출력\n- 채널에 의한 입출력"
+    },
+    {
+      "no": 49,
+      "category": "digital",
+      "group": "channel",
+      "stem": "하나의 채널이 고속 입출력 장치를 하나씩 순차적으로 관리하며, 블록 단위로 전송하는 채널은?",
+      "choices": [
+        "사이클 채널(Cycle Channel)",
+        "실렉터 채널(Selector Channel)",
+        "멀티플렉서 채널(Multiplexer Channel)",
+        "블록 멀티플렉서 채널(Block Multiplexor Channel)"
+      ],
+      "answer": 2,
+      "explanation": "실렉터 채널(Selector Channel)\n- 입출력 동작이 개시되어 종료까지 하나의 입출력 장치를 사용하는 채널이다.\n- 블록(Block) 단위의 전송이 이루어진다.\n- 디스크와 같은 고속장치에서 사용된다."
+    },
+    {
+      "no": 50,
+      "category": "digital",
+      "group": "interrupt",
+      "stem": "프로그램을 실행하는 도중에 예기치 않은 상황이 발생할 경우, 현재 실행 중인 작업을 즉시 중단하고 발생된 상황을 우선 처리한 후 실행 중이던 작업으로 복귀하여 계속 처리하는 것은?",
+      "choices": ["명령 실행", "간접 단계", "명령 인출", "인터럽트"],
+      "answer": 4,
+      "explanation": "인터럽트(Interrupt)\n- 프로그램이 수행되고 있는 동안에 어떤 조건이 발생하여 수행 중인 프로그램을 일시적으로 중지시키게 만드는 조건이나 사건의 발생\n- 다른 프로그램이 수행되는 동안 여러 개의 사건을 처리할 수 있는 메커니즘\n- 인터럽트가 발생하면 마이크로 컨트롤러는 현재 수행 중인 프로그램을 일시 중단하고, 인터럽트 처리를 위한 프로그램을 수행한 후에 다시 원래의 프로그램으로 복귀"
+    },
+    {
+      "no": 51,
+      "category": "digital",
+      "group": "loader",
+      "stem": "로더(Loader)의 수행기능으로 옳지 않은 것은?",
+      "choices": [
+        "재배치가 가능한 주소들을 할당된 기억장치에 맞게 변환한다.",
+        "로드 모듈은 주기억장치로 읽어 들인다.",
+        "프로그램의 수행 순서를 결정한다.",
+        "프로그램을 적재할 주기억장치 내의 공간을 할당한다."
+      ],
+      "answer": 3,
+      "explanation": "로더의 기능 : 할당, 연결, 재배치, 적재"
+    },
+    {
+      "no": 52,
+      "category": "digital",
+      "group": "bus",
+      "stem": "컴퓨터 내에서 실행되는 명령어와 데이터가 이동되는 통로는?",
+      "choices": ["라 인", "버 스", "체 인", "드라이버"],
+      "answer": 2,
+      "explanation": "버스 : 컴퓨터에서 모든 데이터가 이동하는 통로"
+    },
+    {
+      "no": 53,
+      "category": "digital",
+      "group": "memory-address",
+      "stem": "주기억장치에서 기억장치의 지정은 무엇에 따라 행하는가?",
+      "choices": ["레코드(Record)", "블록(Block)", "어드레스(Address)", "필드(Field)"],
+      "answer": 3,
+      "explanation": "주기억장치에서 기억장소는 어드레스(번지)로 지정한다."
+    },
+    {
+      "no": 54,
+      "category": "digital",
+      "group": "topology",
+      "stem": "하나의 회선에 여러 대의 단말장치가 접속되어 있는 방식으로 공통 회선을 사용하며, 멀티드롭 방식이라고도 하는 것은?",
+      "choices": ["Point to Point 방식", "Multipoint 방식", "Switching 방식", "Broadband 방식"],
+      "answer": 2,
+      "explanation": "② 다지점 방식(Multipoint) : 하나의 통신로에 복수의 단말장치가 구성되어 있는 경우와 하나의 단말장치에 복수의 단말장치가 구성되어 있는 회선의 접속방식으로 주로 조회 처리를 위한 방법으로 사용된다.\n① 일지점 방식(Point to Point) : 2개의 정보처리장치가 하나의 통신 회선을 통해 1:1로 접속되어 있는 상태로 정보 전송에 대한 효율성을 증가시키는 목적으로 구성되어 있는 방식이다. 주로 전용 회선을 사용하며 계속적인 전송이 이루어지는 경우 응답속도가 빠르며, 처리능력 역시 고속으로 수행할 수 있다.\n③ 교환 회선 방식(Switching) : 데이터 전송량이 적은 경우 단말장치들이 교환기에 접속되어 있어 광역 네트워크를 구성하여 경제적으로 통신을 수행하기 위한 방법으로 사용된다.\n④ 광대역 방식(Broadband) : 부호화된 데이터를 변조기로 Analog 반송파로 변조하여 전송매체에 송출하는 방식으로 주파수 대역을 달리하여 케이블 1본을 다중화하여 사용할 수 있으나 Modem이 필요하여 비용이 높아진다. 전송거리는 수십 km까지 늘릴 수 있다."
+    },
+    {
+      "no": 55,
+      "category": "digital",
+      "group": "multiple-access",
+      "stem": "위성통신의 다원 접속방법이 아닌 것은?",
+      "choices": ["주파수 분할 다원 접속", "코드 분할 다원 접속", "시간 분할 다원 접속", "신호 분할 다원 접속"],
+      "answer": 4,
+      "explanation": "다원 접속방식\n- 주파수 분할 다원 접속(FDMA)\n- 시간 분할 다원 접속(TDMA)\n- 공간 분할 다원 접속(SDMA)\n- 코드 분할 다원 접속(CDMA)"
+    },
+    {
+      "no": 56,
+      "category": "digital",
+      "group": "instruction-format",
+      "stem": "3-주소 명령어의 설명으로 옳지 않은 것은?",
+      "choices": ["오퍼랜드부가 3개로 구성된다.", "레지스터가 많이 필요하다.", "원시자료를 파괴하지 않는다.", "스택을 이용하여 연산한다."],
+      "answer": 4,
+      "explanation": [
+        "3-주소 명령(3-Address Instruction)\n- OP Code와 3개의 Operand로 구성되는 명령어 형식이다.\n- 연산결과를 위한 Operand 1개와 입력자료를 위한 Operand 2개로 구성된다.",
+        {"type": "table", "rows": [["OP Code", "Operand1", "Operand2", "Operand3"]]},
+        "- 연산 후 입력자료의 값이 보존된다.\n- Operand1은 연산 후 결과값이 저장되는 레지스터이다.\n- Operand2와 Operand3은 연산을 위한 입력자료가 저장되는 레지스터이다.\n- 명령어의 수행시간이 가장 길다.\n- 프로그램의 길이는 가장 짧다."
+      ]
+    },
+    {
+      "no": 57,
+      "category": "digital",
+      "group": "baud",
+      "stem": "정보통신에서 1초에 전송되는 비트(bit)의 수를 나타내는 전송속도의 단위는?",
+      "choices": ["bps", "baud", "cycle", "Hz"],
+      "answer": 1,
+      "explanation": "bps(bits per second)는 1초에 전송되는 비트의 수를 나타내는 전송속도의 단위이다."
+    },
+    {
+      "no": 58,
+      "category": "digital",
+      "group": "parallel-transmission",
+      "stem": "직렬전송에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "하나의 통신회선을 사용하여 한 비트씩 순차적으로 전송하는 방식이다.",
+        "하나의 문자를 구성하는 비트별로 각각 통신회선을 따로 두어 한꺼번에 전송하는 방식이다.",
+        "원거리 전송인 경우에는 통신회선이 한 개만 필요하므로 경제적이다.",
+        "병렬전송에 비하여 데이터 전송속도가 느리다."
+      ],
+      "answer": 2,
+      "explanation": "- 직렬(Serial)전송 : 하나의 문자 정보를 나타내는 데이터 비트를 직렬로 나열한 후 하나의 통신회선을 사용하여 1비트씩 순차적으로 전송하는 방식\n- 병렬(Parallel)전송 : 하나의 데이터를 구성하는 다수 개의 비트별로 각각의 통신회선을 두어서 한꺼번에 전송하는 방식"
+    },
+    {
+      "no": 59,
+      "category": "digital",
+      "group": "interrupt-priority",
+      "stem": "인터럽트 입출력 방식의 처리방법이 아닌 것은?",
+      "choices": ["소프트웨어 폴링", "데이지체인", "우선순위 인터럽트", "핸드셰이크"],
+      "answer": 4,
+      "explanation": "인터럽트 입출력 방식의 처리방법\n- 소프트웨어 폴링\n- 하드웨어 데이지체인(Daisy-chain)\n- 병렬(Parallel) 우선순위"
+    },
+    {
+      "no": 60,
+      "category": "digital",
+      "group": "buffer",
+      "stem": "입출력장치의 동작속도와 전자계산기 내부의 동작속도를 맞추는 데 사용되는 레지스터는?",
+      "choices": ["버퍼 레지스터", "시프트 레지스터", "어드레스 레지스터", "상태 레지스터"],
+      "answer": 1,
+      "explanation": "버퍼 레지스터는 서로 다른 입출력 속도로 자료를 받거나 전송하는 중앙처리장치(CPU) 또는 주변 장치의 임시 저장용 레지스터이다."
+    }
+  ]
+}

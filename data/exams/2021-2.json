@@ -1,0 +1,750 @@
+{
+  "examId": "2021-2",
+  "title": "2021년 제2회",
+  "questions": [
+    {
+      "no": 1,
+      "category": "elec",
+      "group": "ssb",
+      "stem": "단측파대(Single Side Band) 통신에 사용되는 변조회로는?",
+      "choices": ["컬렉터 변조회로", "베이스 변조회로", "주파수 변조회로", "링 변조회로"],
+      "answer": 4,
+      "explanation": "진폭변조에서는 변조된 두 측파대의 상하 각 측파대 안에 변조파인 음성신호는 모두 포함되어 있다. 따라서 내용의 송수신은 어느 한쪽의 측파대만 사용하면 충분히 통신을 할 수 있다. 이와 같은 통신 방법을 단측파대 방식이라고 하며, 평형 변조기나 링 변조기가 이에 속한다."
+    },
+    {
+      "no": 2,
+      "category": "elec",
+      "group": "fm-bandwidth",
+      "stem": "FM 방식에서 변조를 깊게 했을 때 최대 주파수 편이가 $\\Delta f_m$이라면 필요한 주파수 대역폭 $B$는?",
+      "choices": ["$B=0.5\\Delta f_m$", "$B=\\Delta f_m$", "$B=2\\Delta f_m$", "$B=4\\Delta f_m$"],
+      "answer": 2,
+      "explanation": "$\\Delta f_m$은 최대 주파수 편이로 반송파 주파수를 기준으로 하여 주파수의 ± 최대 변화값을 나타내며 변조신호의 진폭 $V_s$에 비례하므로 대역폭 $B=\\Delta f_m$이다."
+    },
+    {
+      "no": 3,
+      "category": "elec",
+      "group": "time-constant",
+      "stem": [
+        "다음 그림의 회로에서 시정수 $\\tau$는 몇 [ms]인가?",
+        {
+          "type": "figure",
+          "src": "2021-2/q03-stem.svg",
+          "alt": "스위치, 전원 E, 4[kΩ] 저항, 6[kΩ] 저항, 10[μF] 콘덴서 회로"
+        }
+      ],
+      "choices": ["24", "40", "60", "100"],
+      "answer": 1,
+      "explanation": "시정수\n- 시간의 변화에 대한 일정한 기준값이다.\n- 이 값을 회로의 시정수 또는 시상수(Time Constant)라고 한다.\n- 시정수의 정의는 지수함수의 지수부의 절댓값을 1로 만드는 값이다.\n$\\tau=RC=\\frac{(4\\times10^3)\\times(6\\times10^3)}{(4\\times10^3)+(6\\times10^3)}\\times(10\\times10^{-6})=0.024$[s]\n$=24$[ms]"
+    },
+    {
+      "no": 4,
+      "category": "elec",
+      "group": "diode-connection",
+      "stem": "다이오드를 사용한 정류회로에서 2개의 다이오드를 직렬로 연결했을 때 나타나는 현상은?",
+      "choices": ["부하 출력의 리플전압이 커진다.", "부하 출력의 리플전압이 줄어든다.", "다이오드는 과전류로부터 보호된다.", "다이오드는 과전압으로부터 보호된다."],
+      "answer": 4,
+      "explanation": "- 다이오드 직렬연결 : 내압 증가 → (과전압으로부터 보호)\n- 다이오드 병렬연결 : 허용 전류 증가 → (과전류로부터 보호)"
+    },
+    {
+      "no": 5,
+      "category": "elec",
+      "group": "transistor-region",
+      "stem": "트랜지스터를 활성영역에서 사용하고자 할 때 E-B 접합부와 C-B 접합부의 바이어스는 어떻게 공급하여야 하는가?",
+      "choices": [
+        "E-B : 순바이어스, C-B : 순바이어스",
+        "E-B : 순바이어스, C-B : 역바이어스",
+        "E-B : 역바이어스, C-B : 순바이어스",
+        "E-B : 역바이어스, C-B : 역바이어스"
+      ],
+      "answer": 2,
+      "explanation": [
+        "바이어스 모드",
+        {
+          "type": "table",
+          "header": ["바이어스 모드", "바이어스 극성 E-B 접합", "바이어스 극성 C-B 접합"],
+          "rows": [
+            ["포화(Saturation)", "정방향", "정방향"],
+            ["활성(Active)", "정방향", "역방향"],
+            ["반전(Inverted)", "역방향", "정방향"],
+            ["차단(Cut-off)", "역방향", "역방향"]
+          ]
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "category": "elec",
+      "group": "rc-time-constant",
+      "stem": "저역통과 RC회로에서 시정수가 의미하는 것은?",
+      "choices": ["응답의 상승속도를 표시한다.", "응답의 위치를 결정해 준다.", "입력의 진폭 크기를 표시한다.", "입력의 주기를 결정해 준다."],
+      "answer": 1,
+      "explanation": "시정수란 입력신호가 변화했을 때 출력신호가 정상 상태에 도달하기까지의 과도기간을 알기 위한 척도(최종값의 63.2%)로서, 입력신호에 대한 응답의 상승속도를 표시한다."
+    },
+    {
+      "no": 7,
+      "category": "elec",
+      "group": "current-charge",
+      "stem": "어느 도체의 단면을 3분 동안 720[C]의 전기량이 지나갔다면 전류의 크기는 몇 [A]인가?",
+      "choices": ["4[A]", "12[A]", "24[A]", "40[A]"],
+      "answer": 1,
+      "explanation": "$I=\\frac{Q}{t}=\\frac{720}{3\\times60}=4$[A]"
+    },
+    {
+      "no": 8,
+      "category": "elec",
+      "group": "modulation-index",
+      "stem": "신호주파수가 4[kHz], 최대 주파수 편이가 16[kHz]이면 변조지수는?",
+      "choices": ["0.25", "0.5", "4", "16"],
+      "answer": 3,
+      "explanation": "변조지수\n주파수 편이($\\Delta f_c$)와 신호주파수($f_s$)의 비\n$m_f=\\frac{\\Delta f_c}{f_s}=\\frac{16}{4}=4$"
+    },
+    {
+      "no": 9,
+      "category": "elec",
+      "group": "rectifier-type",
+      "stem": "정류회로의 종류로 옳지 않은 것은?",
+      "choices": ["고역 정류회로", "반파 정류회로", "전파 정류회로", "브리지 정류회로"],
+      "answer": 1,
+      "explanation": "정류회로의 종류\n- 반파 정류회로\n- 전파 정류회로\n- 브리지 정류회로\n- 배전압회로"
+    },
+    {
+      "no": 10,
+      "category": "elec",
+      "group": "pn-junction-bias",
+      "stem": "PN 접합 다이오드가 순방향 바이어스되었을 때 일어나는 현상으로 옳은 것은?",
+      "choices": ["공핍층 폭이 증가한다.", "접합의 정전용량이 감소한다.", "저항이 감소한다.", "다수캐리어의 전류가 증가하여 전류가 흐르지 않는다."],
+      "answer": 3,
+      "explanation": "PN 접합 다이오드가 순방향 바이어스되었을 때 다이오드는 낮은 저항값이 측정되고, 역방향으로 바이어스되었을 때는 매우 높은 저항값이 측정된다. 다이오드가 순방향과 역방향 모두 매우 낮은 저항값을 나타내면 그 다이오드는 단락되었을 가능성이 있고, 순방향 저항이 매우 높거나 무한대이면 개방된 다이오드를 나타낸다."
+    },
+    {
+      "no": 11,
+      "category": "arch",
+      "group": "instruction-fetch",
+      "stem": "명령어 인출(Instruction Fetch)이란?",
+      "choices": [
+        "제어장치에 있는 명령을 해독하는 것",
+        "제어장치에서 해독된 명령을 실행하는 것",
+        "주기억장치에 기억된 명령을 제어장치로 꺼내 오는 것",
+        "보조기억장치에 기억된 명령을 주기억장치로 꺼내 오는 것"
+      ],
+      "answer": 3,
+      "explanation": "명령어 인출(Instruction Fetch)\n주기억장치(RAM)에 기억한 명령어를 중앙처리장치(CPU)로 가져오는 과정"
+    },
+    {
+      "no": 12,
+      "category": "arch",
+      "group": "buffer",
+      "stem": "주기억장치와 입출력장치 사이에 있는 임시 기억장치는?",
+      "choices": ["스 택", "버 스", "버 퍼", "블 록"],
+      "answer": 3,
+      "explanation": "버퍼 레지스터는 서로 다른 입출력 속도로 자료를 받거나 전송하는 중앙처리장치(CPU) 또는 주변 장치의 임시 저장용 레지스터이다."
+    },
+    {
+      "no": 13,
+      "category": "arch",
+      "group": "network-type",
+      "stem": "근거리 또는 동일 건물 내에서 다수의 컴퓨터를 통신회선을 이용하여 연결하고, 데이터를 공유하게 함으로써 종합적인 정보처리 능력을 갖게 하는 통신망은?",
+      "choices": ["WAN", "VAN", "LAN", "DAN"],
+      "answer": 3,
+      "explanation": "- WAN(Wide Area Network) : 둘 이상의 LAN이 넓은 지역에 걸쳐 연결되어 있는 네트워크\n- 부가가치 통신망(VAN ; Value Added Network) : 공중 전기통신사업자로부터 통신망을 빌려서 컴퓨터와 접속시켜 구성\n- 근거리 통신망(LAN ; Local Area Network) : 빌딩이나 공장, 학교 구내 등 일정 지역 내에 설치된 통신망으로, 약 10[km] 이내의 거리에서 100[Mbps] 이내의 빠른 속도로 데이터 전송이 수행되는 시스템"
+    },
+    {
+      "no": 14,
+      "category": "arch",
+      "group": "auxiliary-memory",
+      "stem": "주소의 개념이 거의 사용되지 않는 보조기억장치로서 순서에 의해서만 접근하는 기억장치(SASD)라고도 하는 것은?",
+      "choices": ["자기디스크", "자기테이프", "자기코어", "램"],
+      "answer": 2,
+      "explanation": "- 순차 접근 저장매체(SASD) : 자기테이프\n- 임의 접근 저장매체(DASD) : 자기디스크, CD-ROM, 하드디스크, 자기코어, 자기드럼"
+    },
+    {
+      "no": 15,
+      "category": "arch",
+      "group": "or-gate",
+      "stem": "어떤 회로의 입력을 $A$, $B$ 출력을 $Y$라고 할 때 $Y=A+B$인 논리회로의 명칭은?",
+      "choices": ["AND", "OR", "NOT", "EX-OR"],
+      "answer": 2,
+      "explanation": [
+        "OR 회로\n두 개의 입력($A$와 $B$)을 받아 $A$와 $B$ 둘 중 하나라도 1이면 결과가 1이 되고, 둘 다 0이면 0이 된다.",
+        {
+          "type": "table",
+          "groups": [["입력", 2], ["출력", 1]],
+          "header": ["A", "B", "Y"],
+          "rows": [["0", "0", "0"], ["0", "1", "1"], ["1", "0", "1"], ["1", "1", "1"]]
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "category": "arch",
+      "group": "decoder",
+      "stem": [
+        "다음과 같은 회로도는?",
+        {
+          "type": "figure",
+          "src": "2021-2/q16-stem.svg",
+          "alt": "A, B 입력과 NOT 게이트, AND 게이트 4개로 된 2×4 디코더 회로"
+        }
+      ],
+      "choices": ["인코더", "카운터", "가산기", "디코더"],
+      "answer": 4,
+      "explanation": [
+        "디코더\n- 디코더(Decoder, 해독기) : 입력 단자에 가해지는 부호화된 2진 데이터를 그에 해당하는 10진수로 변환하여 해독하는 조합논리회로로 출력은 AND 게이트로 구성된다.\n- $n$개의 입력과 $m$개의 출력을 가지는 $n\\times m$ 디코더 : 입력에 가해지는 $N$비트 코드를 해독하여 그 값에 따라 $m$개의 출력 중에서 특정한 하나의 출력을 '1'로 하고 나머지 출력들은 '0'으로 만든다.\n- 문제의 그림은 $2\\times4$ 해독기이며 출력은 AND게이트로 이루어져 있다.\n- $2\\times4$ 디코더",
+        {"type": "figure", "src": "2021-2/q16-exp1.svg", "alt": "2×4 디코더 회로"},
+        "진리표",
+        {
+          "type": "table",
+          "groups": [["입력", 2], ["출력", 4]],
+          "header": ["A", "B", "X0", "X1", "X2", "X3"],
+          "rows": [
+            ["0", "0", "1", "0", "0", "0"],
+            ["0", "1", "0", "1", "0", "0"],
+            ["1", "0", "0", "0", "1", "0"],
+            ["1", "1", "0", "0", "0", "1"]
+          ]
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "category": "arch",
+      "group": "io-method",
+      "stem": [
+        "다음 설명이 의미하는 입출력 방식은?",
+        {
+          "type": "box",
+          "content": "- 주기억장치의 일부를 입출력장치에 할당한다.\n- 입출력장치의 번지와 주기억장치 번지의 구별이 없다.\n- 주기억장치 이용효율이 낮다."
+        }
+      ],
+      "choices": ["격리형 입출력 방식", "메모리 맵 입출력 방식", "혼합형 입출력 방식", "버스형 입출력 방식"],
+      "answer": 2,
+      "explanation": "메모리 맵 입출력 방식\n마이크로프로세서(CPU)가 입출력장치를 액세스할 때 입출력과 메모리의 주소 공간을 분리하지 않고 하나의 메모리 공간에 취급하여 배치하는 방식이다."
+    },
+    {
+      "no": 18,
+      "category": "arch",
+      "group": "register-8bit",
+      "stem": "8비트 컴퓨터의 레지스터에 관한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "Accumulator는 8비트 레지스터이다.",
+        "프로그램카운터(PC)는 16비트 레지스터이다.",
+        "인터럽트 발생 시 복귀할 주소는 PC에 저장한다.",
+        "명령코드는 Instruction Register에 저장된다."
+      ],
+      "answer": 3,
+      "explanation": "인터럽트 발생 시 복귀 주소는 PC에 저장하는 것이 아니라 스택에 저장한다."
+    },
+    {
+      "no": 19,
+      "category": "arch",
+      "group": "instruction-type",
+      "stem": "다음 중 입출력 명령으로만 묶은 것은?",
+      "choices": ["INT, OUT", "JMP, ADD", "LDA, ROL", "CLA, ROR"],
+      "answer": 1,
+      "explanation": "- 분기명령 : JMP\n- 전송명령 : LDA\n- 산술논리연산명령 : ADD\n- 입출력 명령 : INT, OUT"
+    },
+    {
+      "no": 20,
+      "category": "arch",
+      "group": "snr",
+      "stem": "최대 데이터 전송률을 결정하는 요인으로 전송시스템의 성능을 평가하는 가장 중요한 변수는?",
+      "choices": ["지연왜곡", "신호 대 잡음비", "감쇠현상", "증폭도"],
+      "answer": 2,
+      "explanation": "신호 대 잡음비\n신호는 여러 요인에 영향을 받으며 항상 잡음이 따라오게 되는데, 신호 대 잡음비는 어떤 신호에 들어 있는 원래 신호와 잡음의 비를 나타낸 것으로 $SNR=\\frac{P_{signal}}{P_{noise}}$으로 표현한다. 통신시스템 성능을 평가하는 가장 중요한 변수이다."
+    },
+    {
+      "no": 21,
+      "category": "arch",
+      "group": "cpu",
+      "stem": "컴퓨터의 중앙처리장치에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "마이크로프로세서는 중앙처리장치의 기능을 하나의 칩에 집적한 것이다.",
+        "CPU라고 하며 사람의 두뇌에 해당한다.",
+        "연산, 제어, 기억 기능으로 구성되어 있다.",
+        "도스용과 윈도우용으로 구분하여 생산한다."
+      ],
+      "answer": 4,
+      "explanation": "중앙처리장치(CPU ; Central Processing Unit)\n- 마이크로프로세서는 중앙처리장치의 기능을 하나의 칩에 집적한 것\n- 컴퓨터에서 사람의 두뇌와 같은 역할\n- 연산, 제어, 기억 기능으로 구성\n- 컴퓨터 명령어를 해독하고 실행하는 장치"
+    },
+    {
+      "no": 22,
+      "category": "arch",
+      "group": "decoder",
+      "stem": "복수 개의 입력단자와 복수 개의 출력단자를 가진 다출력 조합회로로서 입력단자에 어떤 조합의 부호가 가해졌을 때 그 조합에 대응하여 출력단자에 변형된 조합신호가 나타나도록 하는 회로는?",
+      "choices": ["Complement", "Full Adder", "Decoder", "Parity Generator"],
+      "answer": 3,
+      "explanation": "디코더(Decoder, 해독기)\n- 복수 개의 입력단자와 복수 개의 출력단자를 갖는 장치로, 입력단자의 어느 조합에 신호가 가해졌을 때 그 조합에 대응하는 하나의 출력단자에 신호가 나타나는 것이다.\n- 입력단자에 가해지는 부호화된 2진 데이터를 그에 해당하는 10진수로 변환하여 해독하는 조합논리회로로 출력은 AND 게이트로 구성된다."
+    },
+    {
+      "no": 23,
+      "category": "arch",
+      "group": "stack-instruction",
+      "stem": "명령 형식을 구분함에 있어 오퍼랜드를 구성하는 주소의 수에 따라 0주소 명령, 1주소 명령, 2주소 명령, 3주소 명령 등으로 구분할 수 있다. 이 중 스택 구조를 가지는 명령 형식은?",
+      "choices": ["3주소 명령", "2주소 명령", "1주소 명령", "0주소 명령"],
+      "answer": 4,
+      "explanation": "스택(Stack)\n- 임시 데이터의 저장이나 서브루틴의 호출에서 사용\n- 연속되게 자료를 저장\n- 한쪽 끝에서만 자료를 삽입하거나 삭제할 수 있는 구조\n- 스택영역은 내부 데이터 메모리에 위치\n- 후입선출방식(LIFO ; Last In First Out)\n- 0-주소 지정에 이용된다."
+    },
+    {
+      "no": 24,
+      "category": "arch",
+      "group": "page-replacement",
+      "stem": "운영체제의 페이지 교체 알고리즘 중 최근에 사용하지 않은 페이지를 교체하는 기법으로서, 최근의 사용 여부를 확인하기 위해서 각 페이지마다 2개의 비트가 사용되는 것은?",
+      "choices": ["NUR", "LFU", "LRU", "FIFO"],
+      "answer": 1,
+      "explanation": "페이지 교체(Replacement) 알고리즘\n- 페이지 부재(Page Fault)가 발생하였을 경우, 가상기억장치의 필요한 페이지를 주기억장치의 어떤 페이지 프레임을 선택, 교체해야 하는가를 결정하는 기법\n- 종 류\n  - NUR(Not Used Recently) : 최근에 사용하지 않은 페이지를 교체하는 기법으로, 각 페이지마다 2개의 하드웨어 비트(호출 비트, 변형 비트)가 사용됨\n  - LFU(Least Frequently Used) : 사용 횟수가 가장 적은 페이지를 교체하는 기법\n  - LRU(Least Recently Used) : 최근에 가장 오랫동안 사용하지 않은 페이지를 교체하는 기법으로, 각 페이지마다 계수기를 두어 현 시점에서 볼 때 가장 오래 전에 사용된 페이지를 교체\n  - FIFO(First In First Out) : 가장 먼저 들어온 페이지를 먼저 교체시키는 방법(주기억장치 내에 가장 오래 있었던 페이지를 교체)\n  - OPT(OPTimal replacement, 최적 교체) : 앞으로 가장 오랫동안 사용하지 않을 페이지를 교체하는 기법"
+    },
+    {
+      "no": 25,
+      "category": "arch",
+      "group": "queue",
+      "stem": "FIFO와 관련되는 선형 자료 구조는?",
+      "choices": ["큐", "스 택", "그래프", "트 리"],
+      "answer": 1,
+      "explanation": "- 큐(Queue) : 리스트에 첨가되는 순서대로 데이터가 먼저 나오는 FIFO(First In First Out) 구조\n- 그래프 : 연결할 객체를 나타내는 정점과 객체를 연결하는 간선의 집합으로 구성\n- 트리(Tree) : 그래프의 일종으로, 여러 노드가 한 노드를 가리킬 수 없는 구조"
+    },
+    {
+      "no": 26,
+      "category": "arch",
+      "group": "register",
+      "stem": "중앙처리장치의 제어 부분에 의해서 해독되어 현재 실행중인 명령어를 기억하는 레지스터는?",
+      "choices": [
+        "PC(Program Counter)",
+        "IR(Instruction Register)",
+        "MAR(Memory Address Register)",
+        "MBR(Memory Buffer Register)"
+      ],
+      "answer": 2,
+      "explanation": "현재 실행 중인 명령어를 저장하는 것은 명령어 레지스터(Instruction Register)이다."
+    },
+    {
+      "no": 27,
+      "category": "arch",
+      "group": "excess3",
+      "stem": "다음 중 자기보수적(Self Complement) 성질이 있는 코드는?",
+      "choices": ["3초과 코드", "해밍코드", "그레이코드", "BCD코드"],
+      "answer": 1,
+      "explanation": "3초과 코드(Excess-3)\n- BCD코드 + 3(0011)을 더하여 만든 코드이다.\n- 비가중치(Unweighted Code), 자기보수코드이다.\n- 3초과 코드는 비트마다 일정한 값을 갖지 않는다.\n- 연산동작이 쉽게 이루어지는 특징이 있다."
+    },
+    {
+      "no": 28,
+      "category": "arch",
+      "group": "bcd-capacity",
+      "stem": "6비트 BCD 코드로 서로 다른 문자를 표현할 수 있는 수는 최대 몇 개인가?",
+      "choices": ["16", "32", "64", "128"],
+      "answer": 3,
+      "explanation": "BCD코드(2진화 10진 코드)는 6비트로 구성되므로, $2^6=64$개의 서로 다른 문자의 표현이 가능하다."
+    },
+    {
+      "no": 29,
+      "category": "arch",
+      "group": "accumulator",
+      "stem": "사칙연산, 논리연산 등 중간 결과를 기억하는 기능을 가지고 있는 연산장치의 중심 레지스터는?",
+      "choices": ["누산기(Accumulator)", "데이터 레지스터(Data Register)", "가산기(Adder)", "상태 레지스터(Status Register)"],
+      "answer": 1,
+      "explanation": "누산기(Accumulator)\nCPU 내에서 계산의 중간 결과를 저장하는 레지스터"
+    },
+    {
+      "no": 30,
+      "category": "arch",
+      "group": "hamming",
+      "stem": "해밍코드의 대표적 특징은?",
+      "choices": [
+        "데이터 전송 시 신호가 없을 때를 구별하기 쉽다.",
+        "자기보수(Self Complement)적인 성질이 있다.",
+        "기계적인 동작을 제어하는 데 사용하기 알맞은 코드이다.",
+        "패리티 규칙으로 잘못된 비트를 찾아서 수정할 수 있다."
+      ],
+      "answer": 4,
+      "explanation": "해밍코드(Hamming Code)\n오류 검출 후 자동적으로 정정해 주는 코드로 1비트의 단일 오류를 정정하기 위해 3비트의 여유 비트가 필요하다."
+    },
+    {
+      "no": 31,
+      "category": "prog",
+      "group": "unix",
+      "stem": "UNIX 운영체제에 대한 설명으로 가장 거리가 먼 것은?",
+      "choices": ["다중 프로세스 운영체제이다.", "Windows 기반 운영체제이다.", "다중 사용자 시스템이다.", "주로 C언어로 작성된 운영체제이다."],
+      "answer": 2,
+      "explanation": "UNIX 운영체제\n- 멀티태스킹과 다중 사용자 방식이다.\n- 대부분이 C언어로 구성되어 있다.\n- 확장성, 이식성이 좋다.\n- 네트워크 기능이 강하다.\n- 계층적 파일 구조를 가진다.\n- 대화식 시분할 운영체제이다."
+    },
+    {
+      "no": 32,
+      "category": "prog",
+      "group": "deadlock",
+      "stem": "두 개 이상의 프로세스들이 다른 프로세스가 차지하고 있는 자원을 무한정 기다림에 따라 프로세스의 진행이 중단되는 상태는?",
+      "choices": ["Deadlock", "Relocation", "Spooling", "Swapping"],
+      "answer": 1,
+      "explanation": "교착상태(Deadlocks)\n여러 프로세스들이 각자 자원을 점유하고 있음에도 다른 프로세스가 점유하고 있는 자원을 요청하면서 무한하게 대기하는 상태\n교착상태(Deadlocks)의 발생원인\n- 상호 배제 조건 : 한 번에 한 프로세스만이 자원을 사용\n- 점유와 대기 조건 : 하나의 자원을 점유, 다른 프로세스에 의해 점유된 자원 요구\n- 비선점(비중단) 조건 : 다른 프로세스가 수행 중에 있는 자원을 빼앗지 못함\n- 환형 대기 조건 : 서로 다른 프로세스가 원하는 자원들을 가지며 또한 다른 프로세스가 가지고 있는 자원을 요구하는 형태의 맞물림\n교착상태(Deadlocks) 해결기법\n- 교착상태 예방(Deadlock Prevention) : 교착상태 발생의 4가지 조건 중에 하나를 허용하지 않는 방법\n- 교착상태 회피(Deadlock Avoidance) : 자원 할당이 교착상태를 발생시키는 자원에 대한 요청을 인정하지 않는 방법\n- 교착상태 탐지(Deadlock Detection) : 항상 가능하면 자원 요청을 인정, 주기적으로 교착상태 발생을 탐지하고 발생한 경우 회복하도록 함"
+    },
+    {
+      "no": 33,
+      "category": "prog",
+      "group": "interpreter",
+      "stem": "명령 단위로 차례로 번역하여 즉시 실행하는 방식의 언어 번역 프로그램은?",
+      "choices": ["컴파일러", "링 커", "로 더", "인터프리터"],
+      "answer": 4,
+      "explanation": "번역기의 종류\n- 인터프리터(Interpreter) : 작성된 원시 프로그램을 한 줄씩 읽어 번역 및 실행하는 프로그램으로, 실행 속도가 느리지만 기억 장소를 적게 차지한다(BASIC, LISP, JAVA, PL/I).\n- 컴파일러(Compiler) : 전체 프로그램을 한 번에 처리하여 목적 프로그램을 생성하는 번역기로 기억 장소를 차지하지만 실행 속도가 빠르다(ALGOL, PASCAL, FORTRAN, COBOL, C).\n- 어셈블러(Assembler) : 어셈블리 언어로 작성된 원시 프로그램을 기계어로 번역하는 프로그램이다."
+    },
+    {
+      "no": 34,
+      "category": "prog",
+      "group": "database-purpose",
+      "stem": "대량의 정보를 관리하고 내용을 구조화하여 검색이나 갱신 작업을 효율적으로 실행하는 데이터베이스의 목적이 아닌 것은?",
+      "choices": ["데이터 일관성 유지", "데이터 중복의 최대화", "데이터 무결성 유지", "데이터 독립성 유지"],
+      "answer": 2,
+      "explanation": "데이터베이스의 목적\n- 데이터 일관성 유지\n- 데이터 중복의 최소화\n- 데이터 무결성 유지\n- 데이터 독립성 유지"
+    },
+    {
+      "no": 35,
+      "category": "prog",
+      "group": "c-operator",
+      "stem": "C언어에서 나머지를 구할 때 사용하는 산술연산자는?",
+      "choices": ["%", "&&", "||", "="],
+      "answer": 1,
+      "explanation": "산술 연산자\n- +, −, *, / : 더하기, 빼기, 곱하기, 나누기(나누기에서 정수의 연산은 소수 이하 나머지를 버린다)\n- % : 나머지 결과를 저장(정수 연산에서만 사용)\n- ++, −− : 1 증가 또는 1 감소하는 연산자"
+    },
+    {
+      "no": 36,
+      "category": "prog",
+      "group": "documentation",
+      "stem": "프로그래밍 작업 시 문서화의 목적과 거리가 먼 것은?",
+      "choices": [
+        "개발과정에서의 추가 및 변경에 따르는 혼란을 감소시키기 위해서이다.",
+        "프로그램의 개발 목적 및 과정을 표준화하여 효율적인 작업이 되도록 한다.",
+        "프로그램의 활용을 쉽게 한다.",
+        "프로그래밍 작업 시 요식적 행위의 목적을 달성하기 위해서이다."
+      ],
+      "answer": 4,
+      "explanation": "프로그래밍 작업 시 문서화\n- 개발과정에서의 추가 및 변경에 따른 혼란을 줄인다.\n- 프로그램의 개발 목적 및 과정을 표준화한다.\n- 프로그램의 활용을 쉽게 한다.\n- 프로그램의 운영에 필요한 사항을 문서로 정리하여 기록한다.\n- 프로그램의 유지 보수를 쉽게 한다."
+    },
+    {
+      "no": 37,
+      "category": "prog",
+      "group": "linker",
+      "stem": "독자적으로 번역된 여러 개의 목적 프로그램과 프로그램에서 사용되는 내장함수들을 하나로 모아서 컴퓨터에서 실행 가능하도록 하는 것은?",
+      "choices": ["스프레드시트", "에디터", "디버거", "링 커"],
+      "answer": 4,
+      "explanation": "링커(Linker)\n언어 번역 프로그램이 생성한 목적 프로그램들과 라이브러리 또는 다른 실행 프로그램 등을 연결하여 실행 가능하도록 하는 것이다."
+    },
+    {
+      "no": 38,
+      "category": "prog",
+      "group": "software-development",
+      "stem": "소프트웨어 개발 과정 중 가장 먼저 수행되는 단계는?",
+      "choices": ["시스템 디자인", "코딩 및 구현", "요구 분석", "테스팅 및 에러교정"],
+      "answer": 3,
+      "explanation": "소프트웨어 개발 과정\n① 요구사항 분석(Requirements Analysis)\n② 시스템 명세\n③ 설계(Design)\n④ 프로그래밍(Programming)\n⑤ 테스트(Testing)\n⑥ 유지보수(Maintenance)"
+    },
+    {
+      "no": 39,
+      "category": "prog",
+      "group": "preprocessor",
+      "stem": [
+        "다음 설명에 해당하는 것은?",
+        {
+          "type": "box",
+          "content": "- 원시 프로그램을 기계어 프로그램으로 번역하는 대신에 기존의 고수준 컴파일러 언어로 전환하는 역할을 수행\n- 주석 삭제, 매크로 치환, C언어의 #include문 등의 역할 수행"
+        }
+      ],
+      "choices": ["Decoder", "Translator", "Cross Compiler", "Preprocessor"],
+      "answer": 4,
+      "explanation": "선행 처리(Preprocessor)\n- 주석의 제거, 상수 정의의 치환, 매크로 확장 등 컴파일러가 처리하기 전에 먼저 처리하여 확장된 원시 프로그램을 생성한다.\n- 원시 프로그램을 기계어로 된 목적 프로그램으로 번역하는 대신에 기존의 고수준 컴파일러 언어로 전환하는 역할을 수행한다."
+    },
+    {
+      "no": 40,
+      "category": "prog",
+      "group": "language-process",
+      "stem": "프로그래밍 언어의 수행 순서로 옳은 것은?",
+      "choices": ["컴파일러 → 로더 → 링커", "로더 → 컴파일러 → 링커", "링커 → 로더 → 컴파일러", "컴파일러 → 링커 → 로더"],
+      "answer": 4,
+      "explanation": "프로그램 언어의 수행 순서\n원시(Source) P/G → 번역(컴파일러) → 목적(Object) P/G 생성 → 링커 → 로더 → 실행"
+    },
+    {
+      "no": 41,
+      "category": "digital",
+      "group": "buffer-gate",
+      "stem": [
+        "다음 기호로 사용되는 논리 게이트의 기능으로 옳지 않은 것은?",
+        {"type": "figure", "src": "2021-2/q41-stem.svg", "alt": "삼각형 기호의 버퍼 게이트"}
+      ],
+      "choices": ["지연시간(Delay Time) 기능", "팬 아웃(Fan Out)의 확대", "고주파 발진 기능", "감쇠신호의 회복 기능"],
+      "answer": 3,
+      "explanation": "버퍼(Buffer) 게이트\n- 지연시간(Delay Time) 기능\n- 팬 아웃의 수를 증가\n- 감쇠신호의 회복 기능\n- 입력된 신호 그대로 출력하는 게이트"
+    },
+    {
+      "no": 42,
+      "category": "digital",
+      "group": "xnor",
+      "stem": [
+        "배타적-NOR의 출력이 0일 때는 언제인가?",
+        {"type": "figure", "src": "2021-2/q42-stem.svg", "alt": "배타적 NOR 게이트 기호"}
+      ],
+      "choices": ["$A$, $B$ 모두 0일 때", "$A$, $B$ 모두 1일 때", "$A$와 $B$가 다를 때", "$A$와 $B$가 같을 때"],
+      "answer": 3,
+      "explanation": [
+        "XNOR(Exclusive-NOR) 게이트\n- 입력이 같을 경우에만 '1'의 출력이 나오는 소자\n- 항등 게이트(Equivalence)라고도 함\n기 호",
+        {"type": "figure", "src": "2021-2/q42-exp1.svg", "alt": "배타적 NOR 게이트 기호"},
+        "- 논리식\n$Y=A\\otimes B$ 또는 $Y=\\overline{A\\oplus B}$\n- 진리표",
+        {
+          "type": "table",
+          "groups": [["입력", 2], ["출력", 1]],
+          "header": ["A", "B", "Y"],
+          "rows": [["0", "0", "1"], ["0", "1", "0"], ["1", "0", "0"], ["1", "1", "1"]]
+        }
+      ]
+    },
+    {
+      "no": 43,
+      "category": "digital",
+      "group": "demorgan",
+      "stem": [
+        "다음의 논리회로와 동일한 기능을 하는 논리회로는?",
+        {"type": "figure", "src": "2021-2/q43-stem.svg", "alt": "입력에 부정 표시가 있는 AND 게이트"}
+      ],
+      "choices": [
+        {"type": "figure", "src": "2021-2/q43-c1.svg", "alt": "NOR 게이트"},
+        {"type": "figure", "src": "2021-2/q43-c2.svg", "alt": "입력에 부정 표시가 있는 OR 게이트"},
+        {"type": "figure", "src": "2021-2/q43-c3.svg", "alt": "NAND 게이트"},
+        {"type": "figure", "src": "2021-2/q43-c4.svg", "alt": "입력과 출력에 부정 표시가 있는 OR 게이트"}
+      ],
+      "answer": 1,
+      "explanation": [
+        {"type": "figure", "src": "2021-2/q43-exp1.svg", "alt": "입력에 부정 표시가 있는 AND 게이트"},
+        "드모르간의 정리 $\\overline{X}\\cdot\\overline{Y}=\\overline{X+Y}$에 의해,",
+        "NOR 게이트",
+        {"type": "figure", "src": "2021-2/q43-exp2.svg", "alt": "NOR 게이트"},
+        "와 동일하다."
+      ]
+    },
+    {
+      "no": 44,
+      "category": "digital",
+      "group": "radix-convert",
+      "stem": "10진수 463을 16진수로 옳게 나타낸 것은?",
+      "choices": ["1FC", "1DA", "1CF", "1AD"],
+      "answer": 3,
+      "explanation": [
+        {"type": "table", "rows": [["16", "463", ""], ["16", "28", "15(F)"], ["", "1", "12(C)"]]},
+        "10진수 463을 16진수로 표현하면 1CF이다."
+      ]
+    },
+    {
+      "no": 45,
+      "category": "digital",
+      "group": "radix-compare",
+      "stem": "다음 중 가장 큰 수는?",
+      "choices": ["$(109)_{10}$", "$(156)_8$", "$(1101110)_2$", "$(6F)_{16}$"],
+      "answer": 4,
+      "explanation": "④ $(6F)_{16}=6\\times16^1+15\\times16^0=96+15=(111)_{10}$\n① $(109)_{10}$\n② $(156)_8=1\\times8^2+5\\times8^1+6\\times8^0=(110)_{10}$\n③ $(1101110)_2=1\\times2^6+1\\times2^5+1\\times2^3+1\\times2^2+1\\times2^1=64+32+8+4+2=(110)_{10}$"
+    },
+    {
+      "no": 46,
+      "category": "digital",
+      "group": "comparator",
+      "stem": "두 수를 비교하여 그들의 상대적 크기를 결정하는 조합논리회로는?",
+      "choices": ["가산기", "디코더", "비교기", "모 뎀"],
+      "answer": 3,
+      "explanation": [
+        "비교기(Comparator) : 두 개의 2진수의 크기를 비교하는 회로",
+        {"type": "figure", "src": "2021-2/q46-exp1.svg", "alt": "NOT, AND, XOR 게이트로 구성한 2진 비교기"},
+        "[2진 비교기와 진리표]",
+        {
+          "type": "table",
+          "header": ["A", "B", "A>B", "A=B", "A<B"],
+          "rows": [
+            ["0", "0", "0", "1", "0"],
+            ["0", "1", "0", "0", "1"],
+            ["1", "0", "1", "0", "0"],
+            ["1", "1", "0", "1", "0"]
+          ]
+        }
+      ]
+    },
+    {
+      "no": 47,
+      "category": "digital",
+      "group": "propagation-delay",
+      "stem": "게이트 입력단자에 신호가 들어와 출력단자로 나오기까지 걸리는 시간을 나타내는 것은?",
+      "choices": ["상승시간", "하강시간", "전달지연시간", "팬 아웃"],
+      "answer": 3,
+      "explanation": "③ 전달지연시간 : 입력 펄스 변화에 따른 출력 펄스 변화가 나타나기까지의 지연시간\n① 상승시간(Rise Time) : 출력이 일정한 정상 상태 값의 작은 비율에서 큰 비율로 상승하여 도달할 때까지 소요시간\n② 하강시간(Decay Time) : 최대 진폭 비율에서 정상 진폭 비율까지 소요시간\n④ 팬 아웃 : 게이트 출력에 연결할 수 있는 최대 게이트 수"
+    },
+    {
+      "no": 48,
+      "category": "digital",
+      "group": "gray-code",
+      "stem": "그레이코드 0111을 2진수로 변환하면?",
+      "choices": ["0101", "0100", "1010", "1011"],
+      "answer": 1,
+      "explanation": [
+        "그레이코드의 첫 비트는 그대로 쓰고, 다음부터는 앞에서 구한 2진수 비트와 그 자리의 그레이코드 비트를 XOR한다.",
+        {"type": "table", "rows": [["그레이 코드", "0", "1", "1", "1"], ["2진수", "0", "1", "0", "1"]]},
+        "그레이코드 0111을 2진수로 변환하면 0101이 된다."
+      ]
+    },
+    {
+      "no": 49,
+      "category": "digital",
+      "group": "decoder",
+      "stem": "디코더는 일반적으로 무슨 회로의 집합인가?",
+      "choices": ["OR + AND", "NOT + AND", "AND + NOR", "NOR + NOT"],
+      "answer": 2,
+      "explanation": "디코더(Decoder, 해독기) : 입력단자에 가해지는 부호화된 2진 데이터를 그에 해당하는 10진수로 변환하여 해독하는 조합논리회로로 출력은 NOT + AND 게이트로 구성된다."
+    },
+    {
+      "no": 50,
+      "category": "digital",
+      "group": "demultiplexer",
+      "stem": [
+        "다음 그림과 같은 회로의 명칭은?",
+        {
+          "type": "figure",
+          "src": "2021-2/q50-stem.svg",
+          "alt": "입력 1, 선택 입력 S0 S1, 출력 D0~D3를 가진 AND 게이트 회로"
+        }
+      ],
+      "choices": ["Decoder", "Demultiplexer", "Multiplexer", "Encoder"],
+      "answer": 2,
+      "explanation": "디멀티플렉서(Demultiplexer)\n- 한 신호원으로부터의 데이터를 제어 입력에 의해 여러 개의 출력단 중에서 선택된 출력단에 출력하는 회로이다.\n- $1\\times2^n$ 디멀티플렉서는 하나의 입력과 $2^n$개의 출력선 중에서 하나를 선택하기 위한 $n$개의 선택선을 가진다."
+    },
+    {
+      "no": 51,
+      "category": "digital",
+      "group": "rs-flipflop",
+      "stem": [
+        "다음 그림과 같은 동기적 RS 플립플롭회로에 $S=1$, $R=0$, $C=1$의 입력일 때 출력 $Q$와 $\\overline{Q}$의 값은?",
+        {
+          "type": "figure",
+          "src": "2021-2/q51-stem.svg",
+          "alt": "AND 게이트 2개와 NOR 게이트 2개로 된 동기식 RS 플립플롭"
+        }
+      ],
+      "choices": [
+        "$Q=0,\\ \\overline{Q}=1$",
+        "$Q=1,\\ \\overline{Q}=0$",
+        "$Q=0,\\ \\overline{Q}=$ 이전 상태",
+        "$Q=$ 이전상태, $\\overline{Q}=$ 이전 상태"
+      ],
+      "answer": 2,
+      "explanation": "RS 플립플롭\n- S(Set)와 R(Reset)의 2개의 입력과 2개의 출력 $Q$, $\\overline{Q}$를 가진다.\n- 2진 데이터를 저장하는 레지스터(Register)나 기억(Memory)소자로서 이용"
+    },
+    {
+      "no": 52,
+      "category": "digital",
+      "group": "async-counter",
+      "stem": "비동기식 카운터에 대한 설명으로 틀린 것은?",
+      "choices": [
+        "비트수가 많은 카운터에 적합하다.",
+        "지연시간으로 고속 카운팅에 부적합하다.",
+        "전달의 출력이 다음 단의 트리거 입력이 된다.",
+        "직렬 카운터 또는 리플 카운터라고도 한다."
+      ],
+      "answer": 1,
+      "explanation": "비동기형(Asynchronous Type) 카운터\n- 회로가 간단해서 작은 규모의 계기회로에 적당하다.\n- 클록신호는 첫 단에만 인가해 주면 되지만 지연시간이 문제가 된다.\n- 계수회로에 쓰이는 플립플롭이 종속 연결되어 있어 첫 플립플롭에만 입력 클록을 기하고 다음 플립플롭부터는 바로 앞단 플립플롭의 출력에서 보내오는 클록 펄스만으로 동작한다.\n- 플립플롭의 입력으로는 클록 펄스와 앞단의 출력이 차례로 연결되어 있어 상태가 동시에 변하지 않고 순차적으로 변환된다. 리플계수기라고도 한다."
+    },
+    {
+      "no": 53,
+      "category": "digital",
+      "group": "excitation-table",
+      "stem": "플립플롭이 특정 현재 상태에서 원하는 다음 상태로 변화하는 동작을 하기 위한 입력을 표로 작성한 것은?",
+      "choices": ["카르노표", "게이트표", "트리표", "여기표"],
+      "answer": 4,
+      "explanation": "여기표(Excitation Table)\n플립플롭에서 현재의 상태와 다음 상태를 알 때 플립플롭에 어떤 입력을 주어야 하는가를 표로 나타낸 것이다."
+    },
+    {
+      "no": 54,
+      "category": "digital",
+      "group": "karnaugh",
+      "stem": [
+        "다음과 같은 카르노 도표를 보고 논리함수 $f$를 구하면?",
+        {
+          "type": "table",
+          "header": ["AB \\ C", "0", "1"],
+          "rows": [["00", "0", "1"], ["01", "1", "0"], ["11", "1", "0"], ["10", "0", "1"]]
+        }
+      ],
+      "choices": [
+        "$BC+\\overline{B}\\,\\overline{C}$",
+        "$B\\overline{C}+\\overline{B}C$",
+        "$AB+BC$",
+        "$A\\overline{B}+\\overline{B}C$"
+      ],
+      "answer": 2,
+      "explanation": [
+        "카르노 도표에서 1인 칸을 묶으면,\n- $AB=01,\\ 11$ 행, $C=0$인 칸 → $B\\overline{C}$\n- $AB=00,\\ 10$ 행, $C=1$인 칸 → $\\overline{B}C$\n$\\therefore\\ f=B\\overline{C}+\\overline{B}C$이다."
+      ]
+    },
+    {
+      "no": 55,
+      "category": "digital",
+      "group": "parity",
+      "stem": "어떤 코드에 1인 비트의 수가 짝수나 홀수로 정해진 규칙에서 항상 그 규칙의 짝수나 홀수 개가 되도록 해 주기 위하여 더 첨가된 비트이며, 기계적인 오류를 검사하는 데 사용하는 것은?",
+      "choices": [
+        "패리티 비트(Parity Bit)",
+        "그레이코드(Gray Code)",
+        "3-초과 코드(Excess-3 Code)",
+        "BCD(Binary Coded Decimal)"
+      ],
+      "answer": 1,
+      "explanation": "패리티 비트(Parity Bit)\n- 기계적인 에러를 검출하는 코드이다.\n- 1인 비트의 수가 짝수인가, 홀수인가의 방법에 따른다."
+    },
+    {
+      "no": 56,
+      "category": "digital",
+      "group": "parity-checker",
+      "stem": [
+        "다음 그림과 같은 논리도의 명칭은?",
+        {"type": "figure", "src": "2021-2/q56-stem.svg", "alt": "배타적 NOR 게이트 3개로 구성된 논리도"}
+      ],
+      "choices": ["반가산기", "전가산기", "4비트 홀수 패리티 검사기", "4비트 홀수 패리티 발생기"],
+      "answer": 3,
+      "explanation": "홀수 패리티(Odd Parity Bit) : 전송하고자 하는 전체 2진 데이터에서 '1'의 개수가 홀수 개가 되도록 추가된 bit를 홀수 패리티 비트라 한다.\n- 4비트 홀수 패리티에 대한 논리식 : $Y=(A\\odot B)\\odot(C\\odot P)$이다."
+    },
+    {
+      "no": 57,
+      "category": "digital",
+      "group": "latch",
+      "stem": [
+        "다음 회로의 명칭은?",
+        {"type": "figure", "src": "2021-2/q57-stem.svg", "alt": "NOR 게이트 2개를 교차 연결한 회로"}
+      ],
+      "choices": ["가산기", "감산기", "카운터", "래 치"],
+      "answer": 4,
+      "explanation": "래치(Latch)회로\n- 순차회로에서 한 비트의 정보를 저장하는 회로\n- 두 가지 상태의 입력(Set, Reset)에 따라 출력 상태($Q$, $Q'$)를 가진다.\n- 외부의 신호가 들어오기 전까지 안정한 상태를 유지\n- 래치(Latch)회로는 클록 펄스를 이용하지 않으므로 입력이 변할 때마다 출력값이 변한다."
+    },
+    {
+      "no": 58,
+      "category": "digital",
+      "group": "gate-expression",
+      "stem": [
+        "다음 그림과 같은 회로의 출력은?",
+        {"type": "figure", "src": "2021-2/q58-stem.svg", "alt": "A와 (A의 부정 OR B)를 AND하는 논리회로"}
+      ],
+      "choices": [
+        "$A(\\overline{A}+\\overline{B})$",
+        "$\\overline{A}(\\overline{A}+B)$",
+        "$A(\\overline{A}+B)$",
+        "$\\overline{A}(A+B)$"
+      ],
+      "answer": 3,
+      "explanation": "$F=A\\cdot(\\overline{A}+B)$이다."
+    },
+    {
+      "no": 59,
+      "category": "digital",
+      "group": "combinational-circuit",
+      "stem": "조합논리회로가 아닌 것은?",
+      "choices": ["가산기와 감산기", "해독기와 부호기", "멀티플렉서와 디멀티플렉서", "동기식 계수기와 비동기식 계수기"],
+      "answer": 4,
+      "explanation": "- 조합논리회로 : 출력값이 입력값에 의해 결정(가산기와 감산기, 해독기와 부호기, 멀티플렉서와 디멀티플렉서 등)\n- 순서논리회로 : 입력값과 현재의 상태에 따라 출력값이 결정되는 논리회로(동기식-플립플롭, 카운터, 레지스터, RAM, CPU, 비동기, 래치 등)"
+    },
+    {
+      "no": 60,
+      "category": "digital",
+      "group": "signed-range",
+      "stem": "8비트 기억 소자를 사용한 시스템에서 양수와 음수를 표현하려고 할 때 그 사용영역은 얼마인가?",
+      "choices": ["$+2^7\\sim+(2^7-1)$", "$-2^7\\sim+(2^7-1)$", "$-2^8\\sim+(2^8-1)$", "$-2^7\\sim+(2^7+1)$"],
+      "answer": 2,
+      "explanation": "양수와 음수의 표현범위는 $-(2^{n-1})\\sim+(2^{n-1}-1)$이므로 8비트의 기억소자를 사용한 시스템에서 양수와 음수를 표현하려 할 때 사용범위는 $-(2^{8-1})\\sim+(2^{8-1}-1)=-(2^7)\\sim+(2^7-1)$이다."
+    }
+  ]
+}
