@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" width="360" height="140" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A, B를 입력으로 하는 NAND 게이트 두 개의 출력을 OR 게이트에 입력하는 회로</title>
+<rect width="360" height="140" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="10" y="25" text-anchor="end" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="10" y="113" text-anchor="end" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M16 21 H150" />
+<path d="M16 109 H150" />
+<circle cx="60" cy="21" r="3" fill="#222" stroke="none"/>
+<path d="M60 21 V91 H150" />
+<circle cx="110" cy="109" r="3" fill="#222" stroke="none"/>
+<path d="M110 109 V39 H150" />
+<path d="M150 12.0 H172.0 A18.0 18.0 0 0 1 172.0 48.0 H150 Z" />
+<circle cx="194" cy="30" r="4" fill="#fff"/>
+<path d="M150 82.0 H172.0 A18.0 18.0 0 0 1 172.0 118.0 H150 Z" />
+<circle cx="194" cy="100" r="4" fill="#fff"/>
+<path d="M198 30 L225 30 L225 61 L239 61" />
+<path d="M198 100 L225 100 L225 79 L239 79" />
+<path d="M235 52.0 Q263.6 52.0 279 70 Q263.6 88.0 235 88.0 Q247.32 70 235 52.0 Z" />
+<path d="M279 70 H320" />
+<text x="328" y="75" text-anchor="start" fill="#222" stroke="none" font-style="italic">F</text>
+</g>
+</svg>

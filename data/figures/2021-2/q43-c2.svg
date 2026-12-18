@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력에 부정 표시가 있는 OR 게이트</title>
+<rect width="160" height="70" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 17.0 Q68.6 17.0 84 35 Q68.6 53.0 40 53.0 Q52.32 35 40 17.0 Z" />
+<circle cx="36" cy="26.0" r="4" fill="#fff"/>
+<circle cx="36" cy="44.0" r="4" fill="#fff"/>
+<path d="M20 26.0 H32 M20 44.0 H32" />
+<path d="M84 35 H114" />
+</g>
+</svg>

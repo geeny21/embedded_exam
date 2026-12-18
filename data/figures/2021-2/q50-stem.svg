@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 350" width="430" height="350" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력 1, 선택 입력 S0 S1, 출력 D0~D3의 AND 게이트 회로</title>
+<rect width="430" height="350" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform='translate(30,0)'>
+<circle cx="14" cy="138" r="3.5" fill="#fff"/>
+<text x="6" y="130" text-anchor="end" fill="#222" stroke="none">1</text>
+<path d="M18 138 H40" />
+<circle cx="40" cy="138" r="3" fill="#222" stroke="none"/>
+<path d="M40 48 L40 228" />
+<path d="M290 36.0 H306.0 A24.0 24.0 0 0 1 306.0 84.0 H290 Z" />
+<path d="M40 48 L290 48" />
+<circle cx="40" cy="48" r="3" fill="#222" stroke="none"/>
+<path d="M142 60 L290 60" />
+<circle cx="142" cy="60" r="3" fill="#222" stroke="none"/>
+<path d="M242 72 L290 72" />
+<circle cx="242" cy="72" r="3" fill="#222" stroke="none"/>
+<path d="M330 60 H352" />
+<circle cx="356" cy="60" r="3.5" fill="#fff"/>
+<text x="368" y="65" text-anchor="start" fill="#222" stroke="none" font-style="italic">D<tspan font-size='11' dy='4'>0</tspan></text>
+<path d="M290 96.0 H306.0 A24.0 24.0 0 0 1 306.0 144.0 H290 Z" />
+<path d="M40 108 L290 108" />
+<circle cx="40" cy="108" r="3" fill="#222" stroke="none"/>
+<path d="M142 120 L290 120" />
+<circle cx="142" cy="120" r="3" fill="#222" stroke="none"/>
+<path d="M190 132 L290 132" />
+<circle cx="190" cy="132" r="3" fill="#222" stroke="none"/>
+<path d="M330 120 H352" />
+<circle cx="356" cy="120" r="3.5" fill="#fff"/>
+<text x="368" y="125" text-anchor="start" fill="#222" stroke="none" font-style="italic">D<tspan font-size='11' dy='4'>1</tspan></text>
+<path d="M290 156.0 H306.0 A24.0 24.0 0 0 1 306.0 204.0 H290 Z" />
+<path d="M40 168 L290 168" />
+<circle cx="40" cy="168" r="3" fill="#222" stroke="none"/>
+<path d="M90 180 L290 180" />
+<circle cx="90" cy="180" r="3" fill="#222" stroke="none"/>
+<path d="M242 192 L290 192" />
+<circle cx="242" cy="192" r="3" fill="#222" stroke="none"/>
+<path d="M330 180 H352" />
+<circle cx="356" cy="180" r="3.5" fill="#fff"/>
+<text x="368" y="185" text-anchor="start" fill="#222" stroke="none" font-style="italic">D<tspan font-size='11' dy='4'>2</tspan></text>
+<path d="M290 216.0 H306.0 A24.0 24.0 0 0 1 306.0 264.0 H290 Z" />
+<path d="M40 228 L290 228" />
+<circle cx="40" cy="228" r="3" fill="#222" stroke="none"/>
+<path d="M90 240 L290 240" />
+<circle cx="90" cy="240" r="3" fill="#222" stroke="none"/>
+<path d="M190 252 L290 252" />
+<circle cx="190" cy="252" r="3" fill="#222" stroke="none"/>
+<path d="M330 240 H352" />
+<circle cx="356" cy="240" r="3.5" fill="#fff"/>
+<text x="368" y="245" text-anchor="start" fill="#222" stroke="none" font-style="italic">D<tspan font-size='11' dy='4'>3</tspan></text>
+<circle cx="14" cy="300" r="3.5" fill="#fff"/>
+<text x="8" y="304" text-anchor="end" fill="#222" stroke="none" font-style="italic">S<tspan font-size='11' dy='4'>0</tspan></text>
+<path d="M18 300 H90" />
+<circle cx="90" cy="300" r="3" fill="#222" stroke="none"/>
+<path d="M100 287.0 L126 300 L100 313.0 Z" />
+<circle cx="130" cy="300" r="4" fill="#fff"/>
+<path d="M134 300 L142 300" />
+<path d="M90 300 L90 180" />
+<path d="M142 300 L142 60" />
+<circle cx="14" cy="335" r="3.5" fill="#fff"/>
+<text x="8" y="339" text-anchor="end" fill="#222" stroke="none" font-style="italic">S<tspan font-size='11' dy='4'>1</tspan></text>
+<path d="M18 335 H190" />
+<circle cx="190" cy="335" r="3" fill="#222" stroke="none"/>
+<path d="M200 322.0 L226 335 L200 348.0 Z" />
+<circle cx="230" cy="335" r="4" fill="#fff"/>
+<path d="M234 335 L242 335" />
+<path d="M190 335 L190 132" />
+<path d="M242 335 L242 72" />
+</g>
+</g>
+</svg>

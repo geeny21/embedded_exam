@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 220" width="270" height="220" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>2진 비교기 회로도</title>
+<rect width="270" height="220" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="104" text-anchor="start" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="8" y="122" text-anchor="start" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M24 100 H60" />
+<circle cx="60" cy="100" r="3" fill="#222" stroke="none"/>
+<path d="M24 118 H40" />
+<circle cx="40" cy="118" r="3" fill="#222" stroke="none"/>
+<path d="M40 118 H90" />
+<path d="M60 100 L60 49 L100 49" />
+<path d="M60 100 L60 185 L70 185" />
+<path d="M40 118 L40 31 L70 31" />
+<path d="M40 118 L40 203 L100 203" />
+<path d="M70 18.0 L96 31 L70 44.0 Z" />
+<circle cx="100" cy="31" r="4" fill="#fff"/>
+<path d="M100 31 L100 31" />
+<path d="M120 22.0 H142.0 A18.0 18.0 0 0 1 142.0 58.0 H120 Z" />
+<path d="M100 31 H120" />
+<path d="M100 49 H120" />
+<path d="M160 40 H195" />
+<text x="202" y="44" text-anchor="start" fill="#222" stroke="none" font-style="italic">A&gt;B</text>
+<path d="M70 172.0 L96 185 L70 198.0 Z" />
+<circle cx="100" cy="185" r="4" fill="#fff"/>
+<path d="M100 185 H120" />
+<path d="M120 176.0 H142.0 A18.0 18.0 0 0 1 142.0 212.0 H120 Z" />
+<path d="M100 203 H120" />
+<path d="M160 194 H195" />
+<text x="202" y="198" text-anchor="start" fill="#222" stroke="none" font-style="italic">A&lt;B</text>
+<path d="M60 100 H90" />
+<path d="M110 91.0 Q138.6 91.0 154 109 Q138.6 127.0 110 127.0 Q122.32 109 110 91.0 Z" />
+<path d="M104 91.0 Q116.32 109 104 127.0" />
+<path d="M90 118 H106" />
+<path d="M154 109 L170 109" />
+<path d="M170 96.0 L196 109 L170 122.0 Z" />
+<circle cx="200" cy="109" r="4" fill="#fff"/>
+<path d="M204 109 H230" />
+<text x="238" y="113" text-anchor="start" fill="#222" stroke="none" font-style="italic">A=B</text>
+</g>
+</svg>

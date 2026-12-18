@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 150" width="230" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>콘덴서 직렬, 저항 병렬의 RC 미분회로</title>
+<rect width="230" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="30" cy="25" r="3.5" fill="#fff"/>
+<path d="M30 25 H76.0 M84.0 25 H130 M76.0 15 V35 M84.0 15 V35" />
+<path d="M130 25 H190" />
+<circle cx="194" cy="25" r="3.5" fill="#fff"/>
+<path d="M160 25 V45" />
+
+<path d="M160 30 V57.0 L166 60.0 L154 66.0 L166 72.0 L154 78.0 L166 84.0 L154 90.0 L160 93.0 V120" />
+<path d="M30 130 H194" />
+<circle cx="30" cy="130" r="3.5" fill="#fff"/>
+<circle cx="194" cy="130" r="3.5" fill="#fff"/>
+<circle cx="160" cy="25" r="3" fill="#222" stroke="none"/>
+<circle cx="160" cy="130" r="3" fill="#222" stroke="none"/>
+<text x="80" y="15" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="172" y="80" text-anchor="start" fill="#222" stroke="none" font-style="italic">R</text>
+<text x="28" y="58" text-anchor="start" fill="#222" stroke="none" font-size="13">입력</text>
+<path d="M30 85 h8 v-14 h14 v14 h8 v-14 h14 v14 h8" />
+<text x="60" y="118" text-anchor="start" fill="#222" stroke="none" font-size="13">출력</text>
+</g>
+</svg>

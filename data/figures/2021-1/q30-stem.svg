@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 100" width="240" height="100" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>검사 비트 C, 존 비트 3개(7~5), 디지트 비트 4개(4~1)로 구성된 8비트 구조</title>
+<rect width="240" height="100" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="8" width="26" height="26"/><text x="33.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">C</text>
+<rect x="46" y="8" width="26" height="26"/><text x="59.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">7</text>
+<rect x="72" y="8" width="26" height="26"/><text x="85.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">6</text>
+<rect x="98" y="8" width="26" height="26"/><text x="111.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">5</text>
+<rect x="124" y="8" width="26" height="26"/><text x="137.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">4</text>
+<rect x="150" y="8" width="26" height="26"/><text x="163.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">3</text>
+<rect x="176" y="8" width="26" height="26"/><text x="189.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">2</text>
+<rect x="202" y="8" width="26" height="26"/><text x="215.0" y="26.0" text-anchor="middle" fill="#222" stroke="none" font-size="14">1</text>
+<path d="M33 62 V40" />
+<path d="M33 40 L29 48 L37 48 Z" fill="#222" stroke="none"/>
+<path d="M46 52 V60 H124 V52" />
+<path d="M85 60 V40" />
+<path d="M85 40 L81 48 L89 48 Z" fill="#222" stroke="none"/>
+<path d="M124 52 V60 H228 V52" />
+<path d="M176 60 V40" />
+
+<path d="M176 60 V40" />
+<path d="M176 40 L172 48 L180 48 Z" fill="#222" stroke="none"/>
+<text x="33" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">검사</text>
+<text x="33" y="93" text-anchor="middle" fill="#222" stroke="none" font-size="12">비트</text>
+<text x="85" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">존 비트</text>
+<text x="176" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">디지트 비트</text>
+</g>
+</svg>

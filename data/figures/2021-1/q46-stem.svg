@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" width="360" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A, B를 직접 AND한 값과 A, B를 각각 NOT한 뒤 AND한 값을 OR하는 논리도</title>
+<rect width="360" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="6" y="24" text-anchor="start" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="6" y="48" text-anchor="start" fill="#222" stroke="none" font-size="13">0011</text>
+<path d="M20 34 H70" />
+<circle cx="50" cy="34" r="3" fill="#222" stroke="none"/>
+<path d="M50 34 V21 H140" />
+<path d="M70 21.0 L96 34 L70 47.0 Z" />
+<circle cx="100" cy="34" r="4" fill="#fff"/>
+<path d="M104 34 L112 34 L112 101 L140 101" />
+<text x="6" y="108" text-anchor="start" fill="#222" stroke="none" font-style="italic">B</text>
+<text x="6" y="132" text-anchor="start" fill="#222" stroke="none" font-size="13">0101</text>
+<path d="M20 114 H70" />
+<circle cx="50" cy="114" r="3" fill="#222" stroke="none"/>
+<path d="M50 114 L50 78 L120 78 L120 39 L140 39" />
+<path d="M70 101.0 L96 114 L70 127.0 Z" />
+<circle cx="100" cy="114" r="4" fill="#fff"/>
+<path d="M104 114 L118 114 L118 119 L140 119" />
+<path d="M140 12.0 H166.0 A18.0 18.0 0 0 1 166.0 48.0 H140 Z" />
+<path d="M140 92.0 H166.0 A18.0 18.0 0 0 1 166.0 128.0 H140 Z" />
+<path d="M184 30 L205 30 L205 61 L229 61" />
+<path d="M184 110 L205 110 L205 79 L229 79" />
+<path d="M225 52.0 Q253.6 52.0 269 70 Q253.6 88.0 225 88.0 Q237.32 70 225 52.0 Z" />
+<path d="M269 70 H320" />
+<path d="M320 70 L312 66 L312 74 Z" fill="#222" stroke="none"/>
+<text x="280" y="94" text-anchor="start" fill="#222" stroke="none" font-size="13">출 력</text>
+</g>
+</svg>

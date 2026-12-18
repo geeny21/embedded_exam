@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 80" width="470" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>원시 프로그램이 컴파일러, 링커, 로더를 거쳐 실행되는 과정</title>
+<rect width="470" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="5" y="10" width="100" height="26"/>
+<rect x="125" y="10" width="100" height="26"/>
+<rect x="245" y="10" width="100" height="26"/>
+<rect x="365" y="10" width="100" height="26"/>
+<text x="55" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">원시 프로그램</text>
+<text x="175" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">목적 프로그램</text>
+<text x="295" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">로드 모듈</text>
+<text x="415" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">실 행</text>
+<path d="M105 23 H125" />
+<path d="M125 23 L117 19 L117 27 Z" fill="#222" stroke="none"/>
+<path d="M225 23 H245" />
+<path d="M245 23 L237 19 L237 27 Z" fill="#222" stroke="none"/>
+<path d="M345 23 H365" />
+<path d="M365 23 L357 19 L357 27 Z" fill="#222" stroke="none"/>
+<path d="M115 23 V44" />
+<path d="M235 23 V44" />
+<path d="M355 23 V44" />
+<text x="115" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">(컴파일러)</text>
+<text x="235" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">(링 커)</text>
+<text x="355" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">(로 더)</text>
+</g>
+</svg>

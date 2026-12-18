@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>T 플립플롭 두 개를 직렬로 연결한 회로</title>
+<rect width="300" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="60" y="35" width="60" height="80"/>
+<text x="80" y="80.0" text-anchor="middle" fill="#222" stroke="none">T</text>
+<text x="110" y="57" text-anchor="end" fill="#222" stroke="none" font-size="15">A</text>
+<text x="110" y="105" text-anchor="end" fill="#222" stroke="none" font-size="15">Ā</text>
+<rect x="165" y="35" width="60" height="80"/>
+<text x="185" y="80.0" text-anchor="middle" fill="#222" stroke="none">T</text>
+<text x="215" y="57" text-anchor="end" fill="#222" stroke="none" font-size="15">B</text>
+<text x="215" y="105" text-anchor="end" fill="#222" stroke="none" font-size="15">B̄</text>
+<path d="M10 75 H56" />
+
+<path d="M120 45 H140" />
+<path d="M140 20 V45 V75 H161" />
+<path d="M225 45 H245 V20" />
+<text x="140" y="14" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="245" y="14" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="30" y="62" text-anchor="middle" fill="#222" stroke="none" font-size="13">클록</text>
+<path d="M10 100 H25 V88 H40 V100 H55" />
+<circle cx="58" cy="75" r="3.5" fill="#fff"/>
+<circle cx="163" cy="75" r="3.5" fill="#fff"/>
+<path d="M62 70 L68 75 L62 80" />
+<path d="M167 70 L173 75 L167 80" />
+</g>
+</svg>

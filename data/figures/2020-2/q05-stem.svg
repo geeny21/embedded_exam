@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 150" width="460" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>(a) 5[V] 전원과 2[Ω], 3[Ω], 2.8[Ω] 저항으로 이루어진 회로와 (b) 전원 V와 저항 R의 등가회로</title>
+<rect width="460" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 45 H32 M14 53 H26" />
+<path d="M20 20 V45 M20 53 V100" />
+<path d="M20 20 H40" />
+<path d="M40 20 H52.0 L55.0 14 L61.0 26 L67.0 14 L73.0 26 L79.0 14 L85.0 26 L88.0 20 H100" />
+<path d="M100 20 H140" />
+<circle cx="130" cy="20" r="3" fill="#222" stroke="none"/>
+<path d="M140 20 H150" />
+<path d="M150 20 H162.0 L165.0 14 L171.0 26 L177.0 14 L183.0 26 L189.0 14 L195.0 26 L198.0 20 H210" />
+<path d="M210 20 H228" />
+<circle cx="232" cy="20" r="3.5" fill="#fff"/>
+<path d="M130 20 V42.0 L136 45.0 L124 51.0 L136 57.0 L124 63.0 L136 69.0 L124 75.0 L130 78.0 V100" />
+<circle cx="130" cy="100" r="3" fill="#222" stroke="none"/>
+<path d="M20 100 H228" />
+<circle cx="232" cy="100" r="3.5" fill="#fff"/>
+<text x="70" y="12" text-anchor="middle" fill="#222" stroke="none" font-size="12">2[Ω]</text>
+<text x="180" y="12" text-anchor="middle" fill="#222" stroke="none" font-size="12">2.8[Ω]</text>
+<text x="142" y="62" text-anchor="start" fill="#222" stroke="none" font-size="12">3[Ω]</text>
+<text x="34" y="68" text-anchor="start" fill="#222" stroke="none" font-size="12">5[V]</text>
+<text x="240" y="24" text-anchor="start" fill="#222" stroke="none" font-style="italic">a</text>
+<text x="240" y="104" text-anchor="start" fill="#222" stroke="none" font-style="italic">b</text>
+<text x="120" y="135" text-anchor="middle" fill="#222" stroke="none" font-size="14">(a)</text>
+<path d="M278 45 H302 M284 53 H296" />
+<path d="M290 20 V45 M290 53 V100" />
+<path d="M290 20 H320" />
+<path d="M320 20 H337.0 L340.0 14 L346.0 26 L352.0 14 L358.0 26 L364.0 14 L370.0 26 L373.0 20 H390" />
+<path d="M390 20 H418" />
+<circle cx="422" cy="20" r="3.5" fill="#fff"/>
+<path d="M290 100 H418" />
+<circle cx="422" cy="100" r="3.5" fill="#fff"/>
+<text x="300" y="68" text-anchor="start" fill="#222" stroke="none" font-style="italic">V</text>
+<text x="355" y="12" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<text x="350" y="135" text-anchor="middle" fill="#222" stroke="none" font-size="14">(b)</text>
+</g>
+</svg>

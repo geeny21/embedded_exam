@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 160" width="350" height="160" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>스위치 SW, 전원 E, 4[kΩ] 저항과 병렬로 연결된 6[kΩ] 저항, 10[μF] 콘덴서 회로</title>
+<rect width="350" height="160" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 30 L120 30" />
+<path d="M120 30 H137.0 L140.0 24 L146.0 36 L152.0 24 L158.0 36 L164.0 24 L170.0 36 L173.0 30 H190" />
+<path d="M190 30 L270 30" />
+<circle cx="220" cy="30" r="3" fill="#222" stroke="none"/>
+<text x="155" y="20" text-anchor="middle" fill="#222" stroke="none">4[kΩ]</text>
+<path d="M220 30 V62.0 L226 65.0 L214 71.0 L226 77.0 L214 83.0 L226 89.0 L214 95.0 L220 98.0 V130" />
+<text x="232" y="85" text-anchor="start" fill="#222" stroke="none">6[kΩ]</text>
+<path d="M270 30 L270 62" />
+<path d="M258 62 H282" />
+<path d="M258 72 H282" />
+<path d="M270 72 L270 130" />
+<text x="280" y="60" text-anchor="start" fill="#222" stroke="none">+</text>
+<text x="284" y="80" text-anchor="start" fill="#222" stroke="none">10[μF]</text>
+<path d="M40 130 L270 130" />
+<circle cx="220" cy="130" r="3" fill="#222" stroke="none"/>
+<path d="M40 30 L40 46" />
+<circle cx="40" cy="46" r="3" fill="#222" stroke="none"/>
+<path d="M40 46 L26 68" />
+<circle cx="40" cy="72" r="3" fill="#fff"/>
+<path d="M40 75 L40 88" />
+<path d="M28 88 H52" />
+<path d="M34 96 H46" />
+<path d="M40 96 L40 130" />
+<text x="60" y="100" text-anchor="start" fill="#222" stroke="none" font-style="italic">E</text>
+<text x="56" y="62" text-anchor="start" fill="#222" stroke="none">SW</text>
+</g>
+</svg>

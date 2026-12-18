@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 210" width="250" height="210" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>분압 바이어스 트랜지스터 회로</title>
+<rect width="250" height="210" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 20 H180" />
+<path d="M50 20 V42.0 L56 45.0 L44 51.0 L56 57.0 L44 63.0 L56 69.0 L44 75.0 L50 78.0 V100" />
+<path d="M50 100 V122.0 L56 125.0 L44 131.0 L56 137.0 L44 143.0 L56 149.0 L44 155.0 L50 158.0 V180" />
+<path d="M50 100 H80" />
+<circle cx="50" cy="100" r="3" fill="#222" stroke="none"/>
+<circle cx="110" cy="100" r="18"/>
+<path d="M80 100 H104 M104 90 V110" />
+<path d="M104 96 L116 84 V74" />
+<path d="M104 104 L116 116 V126" />
+<path d="M116 116 L113.1 107.5 L107.5 113.1 Z" fill="#222" stroke="none"/>
+<path d="M116 20 V29.0 L122 32.0 L110 38.0 L122 44.0 L110 50.0 L122 56.0 L110 62.0 L116 65.0 V74" />
+<path d="M116 126 V135.0 L122 138.0 L110 144.0 L122 150.0 L110 156.0 L122 162.0 L110 168.0 L116 171.0 V180" />
+<circle cx="116" cy="20" r="3" fill="#222" stroke="none"/>
+<path d="M38 186 H62 M42 186 l-6 9 M50 186 l-6 9 M58 186 l-6 9" />
+<path d="M104 186 H128 M108 186 l-6 9 M116 186 l-6 9 M124 186 l-6 9" />
+<path d="M50 180 V186 M116 180 V186" />
+<text x="184" y="24" text-anchor="start" fill="#222" stroke="none">+V<tspan font-size='11' dy='4'>CC</tspan></text>
+<text x="40" y="62" text-anchor="end" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>2</tspan></text>
+<text x="40" y="145" text-anchor="end" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="126" y="52" text-anchor="start" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>4</tspan></text>
+<text x="126" y="156" text-anchor="start" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>3</tspan></text>
+<text x="150" y="105" text-anchor="start" fill="#222" stroke="none" font-size="14">TR</text>
+</g>
+</svg>

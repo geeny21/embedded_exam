@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 62" width="140" height="62" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>출력 파형 3</title>
+<rect width="140" height="62" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 46 V14 L34 20 V46 L40 46 V14 L66 20 V46 L72 46 V14 L98 20 V46 L104 46 V14 L130 20" />
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 80" width="210" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>버퍼 게이트 기호</title>
+<rect width="210" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 40 H60" />
+<path d="M60 20.0 L110 40 L60 60.0 Z" />
+<path d="M110 40 H170" />
+<circle cx="26" cy="40" r="3.5" fill="#fff"/>
+<circle cx="174" cy="40" r="3.5" fill="#fff"/>
+<text x="14" y="30" text-anchor="start" fill="#222" stroke="none">A</text>
+<text x="186" y="44" text-anchor="start" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

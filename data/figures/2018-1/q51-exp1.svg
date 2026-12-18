@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 130" width="230" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반가산기: XOR 게이트와 AND 게이트</title>
+<rect width="230" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 23 H55" />
+<path d="M20 41 H25" />
+<circle cx="40" cy="23" r="3" fill="#222" stroke="none"/>
+<path d="M40 23 V76 H60" />
+<path d="M20 41 H56" />
+<circle cx="25" cy="41" r="3" fill="#222" stroke="none"/>
+<path d="M25 41 V94 H60" />
+<path d="M60 14.0 Q88.6 14.0 104 32 Q88.6 50.0 60 50.0 Q72.32 32 60 14.0 Z" />
+<path d="M54 14.0 Q66.32 32 54 50.0" />
+<path d="M60 67.0 H78.0 A18.0 18.0 0 0 1 78.0 103.0 H60 Z" />
+<path d="M104 32 H150" />
+<path d="M96 85 H150" />
+<text x="8" y="27" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="8" y="45" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="156" y="37" text-anchor="start" fill="#222" stroke="none" font-size="14">S=A′B+AB′</text>
+<text x="156" y="90" text-anchor="start" fill="#222" stroke="none" font-size="14">C=A·B</text>
+</g>
+</svg>

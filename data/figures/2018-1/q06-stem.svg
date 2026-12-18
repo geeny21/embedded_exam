@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 170" width="330" height="170" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>직병렬 저항 회로</title>
+<rect width="330" height="170" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 30 H80 M130 30 H300 M40 30 V75 M28 75 H52 M34 85 H46 M40 85 V150 H300" />
+<path d="M80 30 H87.0 L90.0 24 L96.0 36 L102.0 24 L108.0 36 L114.0 24 L120.0 36 L123.0 30 H130" />
+<path d="M180 30 V72.0 L186 75.0 L174 81.0 L186 87.0 L174 93.0 L186 99.0 L174 105.0 L180 108.0 V150" />
+<path d="M240 30 V72.0 L246 75.0 L234 81.0 L246 87.0 L234 93.0 L246 99.0 L234 105.0 L240 108.0 V150" />
+<path d="M300 30 V72.0 L306 75.0 L294 81.0 L306 87.0 L294 93.0 L306 99.0 L294 105.0 L300 108.0 V150" />
+<path d="M180 30 H300" />
+<circle cx="180" cy="30" r="3" fill="#222" stroke="none"/>
+<circle cx="240" cy="30" r="3" fill="#222" stroke="none"/>
+<circle cx="180" cy="150" r="3" fill="#222" stroke="none"/>
+<circle cx="240" cy="150" r="3" fill="#222" stroke="none"/>
+<text x="105" y="18" text-anchor="middle" fill="#222" stroke="none">2Ω</text>
+<text x="166" y="95" text-anchor="end" fill="#222" stroke="none">3Ω</text>
+<text x="226" y="95" text-anchor="end" fill="#222" stroke="none">4Ω</text>
+<text x="286" y="95" text-anchor="end" fill="#222" stroke="none">5Ω</text>
+<text x="58" y="70" text-anchor="start" fill="#222" stroke="none" font-size="14">+</text>
+</g>
+</svg>

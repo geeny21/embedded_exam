@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" width="300" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>배타적 NOR 게이트 3개로 구성된 논리도</title>
+<rect width="300" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="25" text-anchor="start" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="8" y="43" text-anchor="start" fill="#222" stroke="none" font-style="italic">B</text>
+<text x="8" y="95" text-anchor="start" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="8" y="113" text-anchor="start" fill="#222" stroke="none" font-style="italic">P</text>
+<path d="M24 21 H40" />
+<path d="M24 39 H40" />
+<path d="M24 91 H40" />
+<path d="M24 109 H40" />
+<path d="M60 12.0 Q88.6 12.0 104 30 Q88.6 48.0 60 48.0 Q72.32 30 60 12.0 Z" />
+<path d="M54 12.0 Q66.32 30 54 48.0" />
+<path d="M40 21.0 H64 M40 39.0 H64" />
+<circle cx="108" cy="30" r="4" fill="#fff"/>
+<path d="M112 30 H134" />
+<path d="M60 82.0 Q88.6 82.0 104 100 Q88.6 118.0 60 118.0 Q72.32 100 60 82.0 Z" />
+<path d="M54 82.0 Q66.32 100 54 118.0" />
+<path d="M40 91.0 H64 M40 109.0 H64" />
+<circle cx="108" cy="100" r="4" fill="#fff"/>
+<path d="M112 100 H134" />
+<path d="M134 30 L152 30 L152 56 L170 56" />
+<path d="M134 100 L152 100 L152 74 L170 74" />
+<path d="M190 47.0 Q218.6 47.0 234 65 Q218.6 83.0 190 83.0 Q202.32 65 190 47.0 Z" />
+<path d="M184 47.0 Q196.32 65 184 83.0" />
+<path d="M170 56.0 H194 M170 74.0 H194" />
+<circle cx="238" cy="65" r="4" fill="#fff"/>
+<path d="M242 65 H264" />
+<text x="272" y="69" text-anchor="start" fill="#222" stroke="none" font-style="italic">Y</text>
+</g>
+</svg>

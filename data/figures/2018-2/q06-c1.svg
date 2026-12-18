@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 150" width="230" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>±VR로 잘린 정현파</title>
+<rect width="230" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 10 V140" />
+<path d="M40 10 L36 18 L44 18 Z" fill="#222" stroke="none"/>
+<path d="M28 75 H200" />
+<path d="M200 75 L192 71 L192 79 Z" fill="#222" stroke="none"/>
+<text x="204" y="89" text-anchor="start" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M40 75 Q50 30 60 30 H90 Q100 30 105 75 Q110 115 120 120 H140 Q150 115 155 75" />
+<path d="M40 30 H60 M105 75 V120 H120 M40 120 H120" stroke-dasharray="5 4"/>
+<text x="34" y="26" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">V<tspan font-size='11' dy='4'>R</tspan></text>
+<text x="34" y="124" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">-V<tspan font-size='11' dy='4'>R</tspan></text>
+<text x="34" y="90" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">0</text>
+</g>
+</svg>

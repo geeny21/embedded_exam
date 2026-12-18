@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 225" width="310" height="225" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>누산기와 가수 레지스터의 값을 가산기에서 더해 결과를 누산기로 되돌리는 연산기 구조</title>
+<rect width="310" height="225" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="84" y="14" text-anchor="middle" fill="#222" stroke="none">A=2</text>
+<text x="168" y="14" text-anchor="middle" fill="#222" stroke="none">B=2</text>
+<path d="M82 22 V59 M86 22 V59" /><path d="M78 52 L84 59 L90 52" />
+<path d="M168 22 V59 M172 22 V59" /><path d="M164 52 L170 59 L176 52" />
+<rect x="69" y="60" width="54" height="26"/>
+<rect x="143" y="60" width="54" height="26"/>
+<text x="96" y="78" text-anchor="middle" fill="#222" stroke="none">2</text>
+<text x="170" y="78" text-anchor="middle" fill="#222" stroke="none">3</text>
+<path d="M92 86 V122 M96 86 V122" /><path d="M88 115 L94 122 L100 115" />
+<path d="M172 86 V122 M176 86 V122" /><path d="M168 115 L174 122 L180 115" />
+<path d="M76 124 H113 L121 134 H151 L157 124 H192 L162 164 H103 Z" />
+<text x="132" y="154" text-anchor="middle" fill="#222" stroke="none">2+3</text>
+<path d="M129 164 V197 H298 V35 H107 V58 M133 164 V193 H294 V39 H111 V58" />
+<path d="M103 51 L109 58 L115 51" />
+<text x="14" y="112" text-anchor="start" fill="#222" stroke="none">(</text>
+<text x="76" y="112" text-anchor="start" fill="#222" stroke="none">)</text>
+<text x="187" y="101" text-anchor="start" fill="#222" stroke="none" font-size="14">(가수 Reg)</text>
+<text x="38" y="184" text-anchor="middle" fill="#222" stroke="none" font-size="14">(가산기)</text>
+<text x="147" y="182" text-anchor="start" fill="#222" stroke="none" font-size="14">C=3</text>
+<text x="15" y="212" text-anchor="start" fill="#222" stroke="none" font-size="14">A+B=C</text>
+</g>
+</svg>

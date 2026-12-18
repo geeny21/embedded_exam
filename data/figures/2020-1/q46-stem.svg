@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 110" width="260" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>B와 C를 XOR한 값과 A를 OR하는 회로</title>
+<rect width="260" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="10" y="40" text-anchor="end" fill="#222" stroke="none">A</text>
+<text x="10" y="70" text-anchor="end" fill="#222" stroke="none">B</text>
+<text x="10" y="88" text-anchor="end" fill="#222" stroke="none">C</text>
+<path d="M16 36 H154" />
+<path d="M16 66 H64" />
+<path d="M16 84 H64" />
+<path d="M60 57.0 Q88.6 57.0 104 75 Q88.6 93.0 60 93.0 Q72.32 75 60 57.0 Z" />
+<path d="M54 57.0 Q66.32 75 54 93.0" />
+<path d="M104 75 L126 75 L126 54 L154 54" />
+<path d="M150 27.0 Q178.6 27.0 194 45 Q178.6 63.0 150 63.0 Q162.32 45 150 27.0 Z" />
+<path d="M194 45 H240" />
+<text x="248" y="50" text-anchor="start" fill="#222" stroke="none">P</text>
+</g>
+</svg>

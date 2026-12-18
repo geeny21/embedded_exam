@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>다이오드 두 개와 저항으로 구성한 회로(A, B 입력, Y 출력)</title>
+<rect width="200" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="110" cy="8" r="3.5" fill="#fff"/>
+<path d="M110 12 V13.0 L116 16.0 L104 22.0 L116 28.0 L104 34.0 L116 40.0 L104 46.0 L110 49.0 V50" />
+<path d="M110 50 V105" />
+<circle cx="110" cy="70" r="3" fill="#222" stroke="none"/>
+<text x="20" y="74" text-anchor="end" fill="#222" stroke="none">A</text>
+<circle cx="26" cy="70" r="3.5" fill="#fff"/>
+<path d="M30 70 H50" />
+<path d="M50 61 V79 L66 70 Z M66 61 V79" />
+<path d="M66 70 H110" />
+<text x="20" y="109" text-anchor="end" fill="#222" stroke="none">B</text>
+<circle cx="26" cy="105" r="3.5" fill="#fff"/>
+<path d="M30 105 H50" />
+<path d="M50 96 V114 L66 105 Z M66 96 V114" />
+<path d="M66 105 H110" />
+<path d="M110 70 H160" />
+<circle cx="164" cy="70" r="3.5" fill="#fff"/>
+<text x="174" y="75" text-anchor="start" fill="#222" stroke="none" font-style="italic">Y</text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 160" width="250" height="160" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>NOR 게이트 두 개를 교차 연결한 RS 플립플롭</title>
+<rect width="250" height="160" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="31" text-anchor="start" fill="#222" stroke="none" font-style="italic">R</text>
+<path d="M24 27 H86" />
+<path d="M82 18.0 Q110.6 18.0 126 36 Q110.6 54.0 82 54.0 Q94.32 36 82 18.0 Z" />
+<circle cx="130" cy="36" r="4" fill="#fff"/>
+<path d="M134 36 H210" />
+<circle cx="188" cy="36" r="3" fill="#222" stroke="none"/>
+<text x="216" y="40" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q</text>
+<text x="8" y="131" text-anchor="start" fill="#222" stroke="none" font-style="italic">S</text>
+<path d="M24 127 H86" />
+<path d="M82 100.0 Q110.6 100.0 126 118 Q110.6 136.0 82 136.0 Q94.32 118 82 100.0 Z" />
+<circle cx="130" cy="118" r="4" fill="#fff"/>
+<path d="M134 118 H210" />
+<circle cx="188" cy="118" r="3" fill="#222" stroke="none"/>
+<text x="216" y="122" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q̄</text>
+<path d="M188 36 L188 76 L60 104 L60 109 L86 109" />
+<path d="M188 118 L188 80 L60 54 L60 45 L86 45" />
+</g>
+</svg>

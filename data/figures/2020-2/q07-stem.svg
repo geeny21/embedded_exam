@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>펄스 파형에서 이상적인 진폭보다 높은 부분의 높이 a와 펄스 높이 h1</title>
+<rect width="280" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 125 H70 V40 H190 V125 H215" stroke-dasharray="4 3" stroke-width="1"/>
+<path d="M70 125 C74 125 80 70 92 36 Q100 22 112 28 Q124 50 132 46 Q142 30 154 40 Q164 48 176 41 H188 C196 42 196 100 198 118 Q200 126 220 126" />
+<path d="M88 24 H116" />
+<path d="M100 8 V24" />
+<path d="M100 40 V56" />
+<path d="M100 24 L96 16 L104 16 Z" fill="#222" stroke="none"/>
+<path d="M100 40 L96 48 L104 48 Z" fill="#222" stroke="none"/>
+<text x="84" y="20" text-anchor="end" fill="#222" stroke="none" font-style="italic">a</text>
+<path d="M235 40 V125" />
+<path d="M235 40 L231 48 L239 48 Z" fill="#222" stroke="none"/>
+<path d="M235 125 L231 117 L239 117 Z" fill="#222" stroke="none"/>
+<text x="245" y="88" text-anchor="start" fill="#222" stroke="none" font-style="italic">h<tspan font-size='11' dy='4'>1</tspan></text>
+
+<path d="M206 40 H238 M206 126 H238" />
+</g>
+</svg>

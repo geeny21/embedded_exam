@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100" width="220" height="100" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>3상태 버퍼 기호</title>
+<rect width="220" height="100" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 55 H70" />
+<path d="M70 35.0 L120 55 L70 75.0 Z" />
+<path d="M120 55 H190" />
+<path d="M95 15 V42" />
+<text x="95" y="12" text-anchor="middle" fill="#222" stroke="none">S</text>
+<text x="18" y="60" text-anchor="end" fill="#222" stroke="none">X</text>
+<text x="200" y="60" text-anchor="start" fill="#222" stroke="none">F</text>
+</g>
+</svg>

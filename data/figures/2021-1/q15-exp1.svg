@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 125" width="330" height="125" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A에 0000, B에 0101이 입력되는 AND-OR 논리도</title>
+<rect width="330" height="125" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="28" text-anchor="start" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="32" y="22" text-anchor="start" fill="#222" stroke="none" font-size="12">0000</text>
+<path d="M20 31 H130" />
+<text x="8" y="105" text-anchor="start" fill="#222" stroke="none" font-style="italic">B</text>
+<text x="32" y="95" text-anchor="start" fill="#222" stroke="none" font-size="12">0101</text>
+<path d="M22 100 H110" />
+<circle cx="110" cy="100" r="3" fill="#222" stroke="none"/>
+<path d="M110 100 V49 H130" />
+<path d="M130 22.0 H156.0 A18.0 18.0 0 0 1 156.0 58.0 H130 Z" />
+<path d="M174 40 L200 40 L200 66 L219 66" />
+<path d="M110 100 L200 100 L200 84 L219 84" />
+<path d="M215 57.0 Q243.6 57.0 259 75 Q243.6 93.0 215 93.0 Q227.32 75 215 57.0 Z" />
+<path d="M259 75 H300" />
+<path d="M300 75 L292 71 L292 79 Z" fill="#222" stroke="none"/>
+<text x="262" y="98" text-anchor="start" fill="#222" stroke="none" font-size="13">출 력</text>
+<text x="150" y="14" text-anchor="start" fill="#222" stroke="none" font-size="12">A·B=0000</text>
+</g>
+</svg>

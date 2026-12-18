@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215" width="300" height="215" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>NPN 트랜지스터 바이어스 회로: RB, RC, VCC, 입력 결합 콘덴서</title>
+<rect width="300" height="215" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="196" cy="20" r="3.5" fill="#fff"/>
+<text x="204" y="24" text-anchor="start" fill="#222" stroke="none" font-style="italic">+V<tspan font-size='11' dy='4'>CC</tspan></text>
+<path d="M196 24 V40" />
+<path d="M70 40 H196" />
+<path d="M196 40 V52.0 L202 55.0 L190 61.0 L202 67.0 L190 73.0 L202 79.0 L190 85.0 L196 88.0 V100" />
+<path d="M196 100 V104" />
+<path d="M70 40 V67.0 L76 70.0 L64 76.0 L76 82.0 L64 88.0 L76 94.0 L64 100.0 L70 103.0 V130" />
+<path d="M70 130 H160" />
+<circle cx="190" cy="130" r="18"/>
+<path d="M160 130 H184 M184 120 V140" />
+<path d="M184 126 L196 114 V104" />
+<path d="M184 134 L196 146 V156" />
+<path d="M196 146 L193.1 137.5 L187.5 143.1 Z" fill="#222" stroke="none"/>
+<circle cx="196" cy="100" r="3" fill="#222" stroke="none"/>
+<path d="M196 100 H262" />
+<circle cx="266" cy="100" r="3.5" fill="#fff"/>
+<text x="274" y="104" text-anchor="start" fill="#222" stroke="none" font-style="italic">e<tspan font-size='11' dy='4'>0</tspan></text>
+<path d="M196 156 V190" />
+<path d="M184 190 H208 M188 190 l-6 9 M196 190 l-6 9 M204 190 l-6 9" />
+<path d="M30 130 H44 M56 130 H70" />
+<path d="M44 118 V142 M56 118 V142" />
+<circle cx="30" cy="170" r="13"/>
+<path d="M30 157 V130" />
+<path d="M22 170 q4 -8 8 0 t8 0" />
+<path d="M30 183 V192" />
+<path d="M18 192 H42 M22 192 l-6 9 M30 192 l-6 9 M38 192 l-6 9" />
+<text x="56" y="82" text-anchor="end" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>B</tspan></text>
+<text x="208" y="76" text-anchor="start" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>C</tspan></text>
+<text x="78" y="122" text-anchor="start" fill="#222" stroke="none" font-style="italic">I<tspan font-size='11' dy='4'>B</tspan></text>
+<text x="172" y="174" text-anchor="end" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>BE</tspan></text>
+</g>
+</svg>

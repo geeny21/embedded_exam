@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력 저항 Ri와 되먹임 저항 Rf를 가진 반전 증폭 회로</title>
+<rect width="300" height="120" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="20" cy="65" r="3.5" fill="#fff"/>
+<path d="M24 65 H40" />
+<path d="M40 65 H52.0 L55.0 59 L61.0 71 L67.0 59 L73.0 71 L79.0 59 L85.0 71 L88.0 65 H100" />
+<path d="M100 65 H120" />
+<circle cx="120" cy="65" r="3" fill="#222" stroke="none"/>
+<path d="M120 65 H140" />
+<path d="M140 40 V90 L210 65 Z" />
+<text x="160" y="70" text-anchor="start" fill="#222" stroke="none" font-size="14">−A</text>
+<path d="M210 65 H260" />
+<circle cx="235" cy="65" r="3" fill="#222" stroke="none"/>
+<circle cx="264" cy="65" r="3.5" fill="#fff"/>
+<path d="M120 65 V25 H150" />
+<path d="M150 25 H162.0 L165.0 19 L171.0 31 L177.0 19 L183.0 31 L189.0 19 L195.0 31 L198.0 25 H210" />
+<path d="M210 25 H235 V65" />
+<text x="70" y="52" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>i</tspan></text>
+<text x="180" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>f</tspan></text>
+<text x="272" y="70" text-anchor="start" fill="#222" stroke="none" font-style="italic">y</text>
+<text x="10" y="60" text-anchor="end" fill="#222" stroke="none" font-style="italic">x</text>
+<path d="M45 92 H75" />
+<path d="M75 92 L67 88 L67 96 Z" fill="#222" stroke="none"/>
+<text x="82" y="96" text-anchor="start" fill="#222" stroke="none" font-style="italic">i<tspan font-size='11' dy='4'>i</tspan></text>
+</g>
+</svg>

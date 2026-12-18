@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>전가산기 회로도</title>
+<rect width="420" height="170" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 24 H104" />
+<path d="M20 42 H104" />
+<circle cx="60" cy="24" r="3" fill="#222" stroke="none"/>
+<path d="M60 24 V121 H130" />
+<circle cx="45" cy="42" r="3" fill="#222" stroke="none"/>
+<path d="M45 42 V139 H130" />
+<path d="M100 15.0 Q128.6 15.0 144 33 Q128.6 51.0 100 51.0 Q112.32 33 100 15.0 Z" />
+<path d="M94 15.0 Q106.32 33 94 51.0" />
+<path d="M144 33 L210 33" />
+<circle cx="170" cy="33" r="3" fill="#222" stroke="none"/>
+<path d="M170 33 V99 H215" />
+<path d="M20 81 H215" />
+<circle cx="195" cy="81" r="3" fill="#222" stroke="none"/>
+<path d="M195 81 V51 H214" />
+<path d="M210 24.0 Q238.6 24.0 254 42 Q238.6 60.0 210 60.0 Q222.32 42 210 24.0 Z" />
+<path d="M204 24.0 Q216.32 42 204 60.0" />
+<path d="M254 42 H370" />
+<path d="M215 72.0 H237.0 A18.0 18.0 0 0 1 237.0 108.0 H215 Z" />
+<path d="M130 112.0 H152.0 A18.0 18.0 0 0 1 152.0 148.0 H130 Z" />
+<path d="M255 90 L280 90 L280 99 L304 99" />
+<path d="M170 130 L280 130 L280 117 L304 117" />
+<path d="M300 90.0 Q328.6 90.0 344 108 Q328.6 126.0 300 126.0 Q312.32 108 300 90.0 Z" />
+<path d="M344 108 H380" />
+<text x="8" y="28" text-anchor="middle" fill="#222" stroke="none">X</text>
+<text x="8" y="46" text-anchor="middle" fill="#222" stroke="none">Y</text>
+<text x="8" y="85" text-anchor="middle" fill="#222" stroke="none">Z</text>
+<text x="378" y="46" text-anchor="start" fill="#222" stroke="none">S</text>
+<text x="386" y="112" text-anchor="start" fill="#222" stroke="none">C</text>
+</g>
+</svg>

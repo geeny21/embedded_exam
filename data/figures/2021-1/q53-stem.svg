@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" width="240" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력 I0~I3, 선택선 S0, S1, 출력 Y를 가진 블록도</title>
+<rect width="240" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="90" y="10" width="90" height="75"/>
+<text x="8" y="52" text-anchor="start" fill="#222" stroke="none" font-size="13">입</text>
+<text x="8" y="70" text-anchor="start" fill="#222" stroke="none" font-size="13">력</text>
+<path d="M62 24 H90" />
+<path d="M62 40 H90" />
+<path d="M62 56 H90" />
+<path d="M62 72 H90" />
+<text x="58" y="28" text-anchor="end" fill="#222" stroke="none" font-style="italic">I<tspan font-size='11' dy='4'>0</tspan></text>
+<text x="58" y="44" text-anchor="end" fill="#222" stroke="none" font-style="italic">I<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="58" y="60" text-anchor="end" fill="#222" stroke="none" font-style="italic">I<tspan font-size='11' dy='4'>2</tspan></text>
+<text x="58" y="76" text-anchor="end" fill="#222" stroke="none" font-style="italic">I<tspan font-size='11' dy='4'>3</tspan></text>
+<path d="M180 24 H215" />
+<text x="220" y="28" text-anchor="start" fill="#222" stroke="none" font-style="italic">Y</text>
+<text x="205" y="60" text-anchor="start" fill="#222" stroke="none" font-size="13">출</text>
+<text x="205" y="76" text-anchor="start" fill="#222" stroke="none" font-size="13">력</text>
+<path d="M115 85 V104" />
+<path d="M155 85 V104" />
+<text x="115" y="80" text-anchor="middle" fill="#222" stroke="none" font-style="italic">S<tspan font-size='11' dy='4'>0</tspan></text>
+<text x="155" y="80" text-anchor="middle" fill="#222" stroke="none" font-style="italic">S<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="135" y="122" text-anchor="middle" fill="#222" stroke="none" font-size="13">선택선</text>
+</g>
+</svg>

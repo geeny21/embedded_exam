@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 70" width="170" height="70" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>입력에 부정 표시가 있는 AND 게이트</title>
+<rect width="170" height="70" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 17.0 H72.0 A18.0 18.0 0 0 1 72.0 53.0 H50 Z" />
+<circle cx="46" cy="26.0" r="4" fill="#fff"/>
+<circle cx="46" cy="44.0" r="4" fill="#fff"/>
+<path d="M30 26.0 H42 M30 44.0 H42" />
+<path d="M90 35 H120" />
+</g>
+</svg>

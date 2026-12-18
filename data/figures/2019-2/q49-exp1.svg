@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 110" width="440" height="110" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>JK 플립플롭의 J와 K를 묶어 T 플립플롭을 만드는 방법</title>
+<rect width="440" height="110" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(40,0)">
+<rect x="40" y="15" width="56" height="70"/><text x="52" y="34" text-anchor="middle" fill="#222" stroke="none">J</text><text x="84" y="34" text-anchor="middle" fill="#222" stroke="none">Q</text><text x="52" y="76" text-anchor="middle" fill="#222" stroke="none">K</text><text x="84" y="76" text-anchor="middle" fill="#222" stroke="none">Q̄</text>
+<path d="M10 25 H40" />
+<text x="6" y="22" text-anchor="end" fill="#222" stroke="none">1</text>
+<path d="M10 66 H40" />
+
+
+
+<text x="6" y="50" text-anchor="end" fill="#222" stroke="none" font-size="12">입력</text>
+<path d="M12 45 H24 M24 25 V66 M24 25 H40 M24 66 H40" />
+<path d="M96 25 H108 M96 76 H108" />
+<path d="M110 50 H125" />
+<path d="M125 50 L117 46 L117 54 Z" fill="#222" stroke="none"/>
+<rect x="135" y="15" width="56" height="70"/><text x="152" y="53" text-anchor="middle" fill="#222" stroke="none">T</text><text x="176" y="34" text-anchor="middle" fill="#222" stroke="none">Q</text><text x="176" y="76" text-anchor="middle" fill="#222" stroke="none">Q̄</text>
+<path d="M115 50 H135" />
+
+<path d="M191 25 H205 M191 76 H205" />
+<rect x="250" y="15" width="56" height="70"/><text x="272" y="53" text-anchor="middle" fill="#222" stroke="none">T</text><text x="294" y="34" text-anchor="middle" fill="#222" stroke="none">Q</text><text x="294" y="76" text-anchor="middle" fill="#222" stroke="none">Q̄</text>
+<path d="M225 50 H250" />
+<path d="M306 25 H320 M306 76 H320" />
+
+</g>
+</g>
+</svg>

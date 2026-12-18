@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 150" width="230" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>±VR 범위의 정현파 반주기 파형</title>
+<rect width="230" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 10 V140" />
+<path d="M40 10 L36 18 L44 18 Z" fill="#222" stroke="none"/>
+<path d="M28 75 H200" />
+<path d="M200 75 L192 71 L192 79 Z" fill="#222" stroke="none"/>
+<text x="204" y="89" text-anchor="start" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M52 75 Q65 -15 78 75 H112 M112 75 H125 Q137 165 150 75 H180" />
+<path d="M40 30 H190 M40 120 H190 M105 30 V120" stroke-dasharray="5 4"/>
+<text x="34" y="34" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">V<tspan font-size='11' dy='4'>R</tspan></text>
+<text x="34" y="124" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">-V<tspan font-size='11' dy='4'>R</tspan></text>
+<text x="34" y="90" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">0</text>
+</g>
+</svg>

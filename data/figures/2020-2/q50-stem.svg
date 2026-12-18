@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 160" width="290" height="160" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A와 B가 직렬, C와 D가 직렬인 두 가지를 병렬로 연결하고 램프 Y를 접속한 스위치 회로</title>
+<rect width="290" height="160" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 25 H75" />
+<circle cx="75" cy="25" r="3"/><circle cx="115" cy="25" r="3"/><path d="M78 25 L111 14" />
+<path d="M118 25 H135" />
+<circle cx="135" cy="25" r="3"/><circle cx="175" cy="25" r="3"/><path d="M138 25 L171 14" />
+<path d="M178 25 H210" />
+<path d="M60 60 H75" />
+<circle cx="75" cy="60" r="3"/><circle cx="115" cy="60" r="3"/><path d="M78 60 L111 49" />
+<path d="M118 60 H135" />
+<circle cx="135" cy="60" r="3"/><circle cx="175" cy="60" r="3"/><path d="M138 60 L171 49" />
+<path d="M178 60 H210" />
+<path d="M60 25 V60" />
+<path d="M210 25 V60" />
+<circle cx="60" cy="42" r="3" fill="#222" stroke="none"/>
+<circle cx="210" cy="42" r="3" fill="#222" stroke="none"/>
+<path d="M60 42 H25 V82" />
+<path d="M13 82 H37 M19 90 H31" />
+<path d="M25 90 V135 H255 V108" />
+<path d="M210 42 H255 V72" />
+<circle cx="255" cy="90" r="18"/>
+<path d="M243 78 L267 102 M267 78 L243 102" />
+<text x="95" y="16" text-anchor="middle" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="155" y="16" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B</text>
+<text x="95" y="82" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="155" y="82" text-anchor="middle" fill="#222" stroke="none" font-style="italic">D</text>
+<text x="278" y="118" text-anchor="start" fill="#222" stroke="none" font-style="italic">Y</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반전 입력에 R1, R2, 비반전 입력에 R3, R4를 접속한 차동 증폭 회로</title>
+<rect width="280" height="190" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="15" cy="25" r="3.5" fill="#fff"/>
+<path d="M25 25 H37.0 L40.0 19 L46.0 31 L52.0 19 L58.0 31 L64.0 19 L70.0 31 L73.0 25 H85" />
+<path d="M85 25 H100 M100 25 H110" />
+
+<path d="M100 25 H112" />
+<path d="M112 25 H134.0 L137.0 19 L143.0 31 L149.0 19 L155.0 31 L161.0 19 L167.0 31 L170.0 25 H192" />
+<path d="M192 25 H205 V75" />
+<circle cx="100" cy="25" r="3" fill="#222" stroke="none"/>
+<path d="M100 25 V60 H120" />
+<path d="M120 45.0 L180 75 L120 105.0 Z" />
+<text x="128" y="65.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">−</text>
+<text x="128" y="95.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">+</text>
+<path d="M180 75 H205 M205 75 H240" />
+<circle cx="205" cy="75" r="3" fill="#222" stroke="none"/>
+<circle cx="244" cy="75" r="3.5" fill="#fff"/>
+<circle cx="15" cy="135" r="3.5" fill="#fff"/>
+<path d="M25 135 H37.0 L40.0 129 L46.0 141 L52.0 129 L58.0 141 L64.0 129 L70.0 141 L73.0 135 H85" />
+<path d="M85 135 H100" />
+<circle cx="100" cy="135" r="3" fill="#222" stroke="none"/>
+<path d="M100 135 V90 H120" />
+<path d="M100 135 H108" />
+<path d="M108 135 H125.0 L128.0 129 L134.0 141 L140.0 129 L146.0 141 L152.0 129 L158.0 141 L161.0 135 H178" />
+<path d="M178 135 H190 V148" />
+<path d="M178 148 H202 M182 148 l-6 9 M190 148 l-6 9 M198 148 l-6 9" />
+<text x="8" y="12" text-anchor="start" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="8" y="150" text-anchor="start" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>2</tspan></text>
+<text x="258" y="80" text-anchor="start" fill="#222" stroke="none" font-style="italic">V<tspan font-size='11' dy='4'>0</tspan></text>
+<text x="55" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="152" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>2</tspan></text>
+<text x="55" y="124" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>3</tspan></text>
+<text x="143" y="124" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>4</tspan></text>
+</g>
+</svg>

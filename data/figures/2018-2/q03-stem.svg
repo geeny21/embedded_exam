@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>비안정 멀티바이브레이터 회로</title>
+<rect width="300" height="200" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 20 H250" />
+<path d="M40 20 V27.0 L46 30.0 L34 36.0 L46 42.0 L34 48.0 L46 54.0 L34 60.0 L40 63.0 V70" />
+<path d="M95 20 V27.0 L101 30.0 L89 36.0 L101 42.0 L89 48.0 L101 54.0 L89 60.0 L95 63.0 V70" />
+<path d="M170 20 V27.0 L176 30.0 L164 36.0 L176 42.0 L164 48.0 L176 54.0 L164 60.0 L170 63.0 V70" />
+<path d="M215 20 V27.0 L221 30.0 L209 36.0 L221 42.0 L209 48.0 L221 54.0 L209 60.0 L215 63.0 V70" />
+<circle cx="40" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="95" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="170" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="215" cy="20" r="3" fill="#222" stroke="none"/>
+<path d="M40 70 H63.5 M71.5 70 H95 M63.5 60 V80 M71.5 60 V80" />
+<path d="M170 70 H188.5 M196.5 70 H215 M188.5 60 V80 M196.5 60 V80" />
+<circle cx="40" cy="70" r="3" fill="#222" stroke="none"/>
+<circle cx="95" cy="70" r="3" fill="#222" stroke="none"/>
+<circle cx="170" cy="70" r="3" fill="#222" stroke="none"/>
+<circle cx="215" cy="70" r="3" fill="#222" stroke="none"/>
+<g transform="translate(180 0) scale(-1 1)"><circle cx="90" cy="140" r="18"/>
+<path d="M60 140 H84 M84 130 V150" />
+<path d="M84 136 L96 124 V114" />
+<path d="M84 144 L96 156 V166" />
+<path d="M96 156 L93.1 147.5 L87.5 153.1 Z" fill="#222" stroke="none"/></g>
+<circle cx="190" cy="140" r="18"/>
+<path d="M160 140 H184 M184 130 V150" />
+<path d="M184 136 L196 124 V114" />
+<path d="M184 144 L196 156 V166" />
+<path d="M196 156 L193.1 147.5 L187.5 153.1 Z" fill="#222" stroke="none"/>
+<path d="M84 114 V100 H40 V70" />
+<path d="M196 114 V100 H215 V70" />
+<path d="M95 70 L95 85 L160 140" />
+<path d="M170 70 L170 85 L120 140" />
+<path d="M84 166 V172 H250 M196 166 V172" />
+<path d="M250 20 V90 M238 90 H262 M244 100 H256 M250 100 V172" />
+<text x="40" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>C1</tspan></text>
+<text x="95" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>B2</tspan></text>
+<text x="170" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>B1</tspan></text>
+<text x="215" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size='11' dy='4'>C2</tspan></text>
+<text x="67" y="98" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="193" y="98" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size='11' dy='4'>2</tspan></text>
+</g>
+</svg>

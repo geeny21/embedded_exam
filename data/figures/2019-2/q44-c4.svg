@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>보기 4번 논리 기호</title>
+<rect width="200" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 28 H40" />
+<path d="M40 18.0 L62 28 L40 38.0 Z" />
+<circle cx="66" cy="28" r="4" fill="#fff"/>
+<path d="M70 28 H78 V33 H98" />
+<path d="M26 51 H98" />
+<path d="M98 24.0 H120.0 A18.0 18.0 0 0 1 120.0 60.0 H98 Z" />
+<circle cx="142" cy="42" r="4" fill="#fff"/>
+<path d="M146 42 H176" />
+<text x="14" y="32" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="14" y="55" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="184" y="46" text-anchor="start" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

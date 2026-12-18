@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>AND 게이트</title>
+<rect width="200" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 22.0 H92.0 A18.0 18.0 0 0 1 92.0 58.0 H70 Z" />
+<path d="M50 31.0 H74 M50 49.0 H74" />
+<path d="M110 40 H140" />
+<text x="34" y="35" text-anchor="end" fill="#222" stroke="none">A</text>
+<text x="34" y="53" text-anchor="end" fill="#222" stroke="none">B</text>
+<text x="145" y="45" text-anchor="start" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

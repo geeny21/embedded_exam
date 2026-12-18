@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 130" width="170" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>UJT 기호</title>
+<rect width="170" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="95" cy="65" r="30"/>
+<path d="M104 40 V90" />
+<path d="M104 40 H125 V16 M104 90 H125 V116" />
+<path d="M26 52 H62 L96 66" />
+<path d="M96 66 L88 62 L88 70 Z" fill="#222" stroke="none"/>
+<circle cx="22" cy="52" r="3.5" fill="#fff"/>
+<circle cx="125" cy="14" r="3.5" fill="#fff"/>
+<circle cx="125" cy="118" r="3.5" fill="#fff"/>
+<text x="14" y="42" text-anchor="middle" fill="#222" stroke="none">E</text>
+<text x="138" y="20" text-anchor="start" fill="#222" stroke="none" font-style="italic">B<tspan font-size='11' dy='4'>2</tspan></text>
+<text x="138" y="124" text-anchor="start" fill="#222" stroke="none" font-style="italic">B<tspan font-size='11' dy='4'>1</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="540" height="250" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>컴퓨터의 내부적 수치 표현 분류 트리</title>
+<rect width="540" height="250" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="5" y="120" width="90" height="30"/><text x="50.0" y="140.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">내부적 표현</text>
+<rect x="130" y="50" width="110" height="44"/><text x="185.0" y="70.0" text-anchor="middle" fill="#222" stroke="none" font-size="12">정수 표현</text><text x="185.0" y="84.0" text-anchor="middle" fill="#222" stroke="none" font-size="12">(고정 소수점)</text>
+<rect x="130" y="195" width="110" height="44"/><text x="185.0" y="215.0" text-anchor="middle" fill="#222" stroke="none" font-size="12">실수 표현</text><text x="185.0" y="229.0" text-anchor="middle" fill="#222" stroke="none" font-size="12">(부동 소수점)</text>
+<rect x="285" y="16" width="85" height="28"/><text x="327.5" y="35.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">10진 연산</text>
+<rect x="285" y="100" width="85" height="28"/><text x="327.5" y="119.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">2진 연산</text>
+<rect x="285" y="205" width="115" height="28"/><text x="342.5" y="224.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">부동 소수점 연산</text>
+<rect x="420" y="0" width="110" height="26"/><text x="475.0" y="18.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">PACK10진</text>
+<rect x="420" y="34" width="110" height="26"/><text x="475.0" y="52.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">UNPACK10진</text>
+<rect x="420" y="72" width="110" height="26"/><text x="475.0" y="90.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">부호화 절대치</text>
+<rect x="420" y="106" width="110" height="26"/><text x="475.0" y="124.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">1의 보수</text>
+<rect x="420" y="140" width="110" height="26"/><text x="475.0" y="158.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">2의 보수</text>
+<path d="M95 135 L130 72" />
+<path d="M95 135 L130 217" />
+<path d="M240 72 L285 30" />
+<path d="M240 72 L285 114" />
+<path d="M370 30 L420 13" />
+<path d="M370 30 L420 47" />
+<path d="M370 114 L420 85" />
+<path d="M370 114 L420 119" />
+<path d="M370 114 L420 153" />
+<path d="M240 217 L285 219" />
+</g>
+</svg>

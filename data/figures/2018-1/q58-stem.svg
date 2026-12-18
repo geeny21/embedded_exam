@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 250" width="330" height="250" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>2비트 곱셈회로(AND 게이트 4개와 반가산기 2개)</title>
+<rect width="330" height="250" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 10 H174" />
+<path d="M30 25 H300" />
+<path d="M30 40 H284" />
+<path d="M30 55 H214" />
+<text x="20" y="14" text-anchor="end" fill="#222" stroke="none" font-style="italic">b<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="20" y="29" text-anchor="end" fill="#222" stroke="none" font-style="italic">b<tspan font-size='11' dy='4'>0</tspan></text>
+<text x="20" y="44" text-anchor="end" fill="#222" stroke="none" font-style="italic">a<tspan font-size='11' dy='4'>0</tspan></text>
+<text x="20" y="59" text-anchor="end" fill="#222" stroke="none" font-style="italic">a<tspan font-size='11' dy='4'>1</tspan></text>
+<path d="M56.0 80 V100.0 A14.0 14.0 0 0 0 84.0 100.0 V80 Z" />
+<path d="M63 55 V80" />
+<path d="M77 10 V80" />
+<circle cx="63" cy="55" r="3" fill="#222" stroke="none"/>
+<circle cx="77" cy="10" r="3" fill="#222" stroke="none"/>
+<path d="M146.0 80 V100.0 A14.0 14.0 0 0 0 174.0 100.0 V80 Z" />
+<path d="M153 40 V80" />
+<path d="M167 10 V80" />
+<circle cx="153" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="167" cy="10" r="3" fill="#222" stroke="none"/>
+<path d="M206.0 80 V100.0 A14.0 14.0 0 0 0 234.0 100.0 V80 Z" />
+<path d="M213 55 V80" />
+<path d="M227 25 V80" />
+<circle cx="213" cy="55" r="3" fill="#222" stroke="none"/>
+<circle cx="227" cy="25" r="3" fill="#222" stroke="none"/>
+<path d="M276.0 80 V100.0 A14.0 14.0 0 0 0 304.0 100.0 V80 Z" />
+<path d="M283 40 V80" />
+<path d="M297 25 V80" />
+<circle cx="283" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="297" cy="25" r="3" fill="#222" stroke="none"/>
+<rect x="40" y="150" width="60" height="40"/>
+<text x="70" y="167" text-anchor="middle" fill="#222" stroke="none" font-size="14">HA</text>
+<text x="55" y="184" text-anchor="middle" fill="#222" stroke="none" font-size="12">C</text>
+<text x="85" y="184" text-anchor="middle" fill="#222" stroke="none" font-size="12">S</text>
+<rect x="185" y="150" width="60" height="40"/>
+<text x="215" y="167" text-anchor="middle" fill="#222" stroke="none" font-size="14">HA</text>
+<text x="200" y="184" text-anchor="middle" fill="#222" stroke="none" font-size="12">C</text>
+<text x="230" y="184" text-anchor="middle" fill="#222" stroke="none" font-size="12">S</text>
+<path d="M70 114 V130 H55 V150" />
+<path d="M160 114 V130 H200 V150" />
+<path d="M220 114 V135 H230 V150" />
+<path d="M200 190 V205 H140 V140 H85 V150" />
+<path d="M55 190 V222" />
+<path d="M85 190 V222" />
+<path d="M230 190 V222" />
+<path d="M290 114 V222" />
+<path d="M55 222 L51 214 L59 214 Z" fill="#222" stroke="none"/>
+<path d="M85 222 L81 214 L89 214 Z" fill="#222" stroke="none"/>
+<path d="M230 222 L226 214 L234 214 Z" fill="#222" stroke="none"/>
+<path d="M290 222 L286 214 L294 214 Z" fill="#222" stroke="none"/>
+<text x="55" y="240" text-anchor="middle" fill="#222" stroke="none" font-style="italic">c<tspan font-size='11' dy='4'>3</tspan></text>
+<text x="85" y="240" text-anchor="middle" fill="#222" stroke="none" font-style="italic">c<tspan font-size='11' dy='4'>2</tspan></text>
+<text x="230" y="240" text-anchor="middle" fill="#222" stroke="none" font-style="italic">c<tspan font-size='11' dy='4'>1</tspan></text>
+<text x="290" y="240" text-anchor="middle" fill="#222" stroke="none" font-style="italic">c<tspan font-size='11' dy='4'>0</tspan></text>
+</g>
+</svg>

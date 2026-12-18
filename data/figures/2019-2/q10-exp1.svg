@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 150" width="390" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>RC 미분회로: 사각파 입력에 대해 뾰족한 펄스 출력</title>
+<rect width="390" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(40,0)">
+<circle cx="60" cy="40" r="3.5" fill="#fff"/>
+<path d="M60 40 H106.0 M114.0 40 H160 M106.0 30 V50 M114.0 30 V50" />
+<path d="M160 40 H250" />
+<circle cx="254" cy="40" r="3.5" fill="#fff"/>
+<path d="M210 40 V64.5 L216 67.5 L204 73.5 L216 79.5 L204 85.5 L216 91.5 L204 97.5 L210 100.5 V125" />
+<circle cx="210" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="210" cy="125" r="3" fill="#222" stroke="none"/>
+<path d="M60 125 H254" />
+<circle cx="60" cy="125" r="3.5" fill="#fff"/>
+<circle cx="254" cy="125" r="3.5" fill="#fff"/>
+<text x="52" y="36" text-anchor="end" fill="#222" stroke="none" font-size="12">INPUT</text>
+<text x="262" y="36" text-anchor="start" fill="#222" stroke="none" font-size="12">OUTPUT</text>
+<text x="110" y="28" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="222" y="88" text-anchor="start" fill="#222" stroke="none" font-style="italic">R</text>
+<path d="M0 112 h10 v-18 h26 v18 h10 v-18 h20" />
+<path d="M235 100 H240 V76 C244 92 250 98 262 100 H268 V124 C272 110 278 104 292 100" />
+</g>
+</g>
+</svg>

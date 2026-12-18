@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>NOR 게이트</title>
+<rect width="200" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 22.0 Q98.6 22.0 114 40 Q98.6 58.0 70 58.0 Q82.32 40 70 22.0 Z" />
+<path d="M50 31.0 H74 M50 49.0 H74" />
+<circle cx="118" cy="40" r="4" fill="#fff"/>
+<path d="M122 40 H144" />
+<text x="34" y="35" text-anchor="end" fill="#222" stroke="none">A</text>
+<text x="34" y="53" text-anchor="end" fill="#222" stroke="none">B</text>
+<text x="150" y="45" text-anchor="start" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

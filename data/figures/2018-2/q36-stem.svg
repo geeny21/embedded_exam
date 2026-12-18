@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100" width="220" height="100" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>조건 판단 후 처리하고 다시 조건으로 되돌아가는 반복 구조 순서도</title>
+<rect width="220" height="100" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 30 L90 55 L60 80 L30 55 Z" />
+<text x="60" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">조건</text>
+<path d="M90 55 H112" />
+<path d="M112 55 L104 51 L104 59 Z" fill="#222" stroke="none"/>
+<rect x="112" y="43" width="56" height="24"/>
+<text x="140" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">처리</text>
+<path d="M168 55 H185 V16 H60 V30" />
+<path d="M60 30 L56 22 L64 22 Z" fill="#222" stroke="none"/>
+</g>
+</svg>

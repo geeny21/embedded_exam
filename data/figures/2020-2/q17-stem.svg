@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 120" width="260" height="120" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>버스형 토폴로지: 하나의 케이블에 송수신기를 통해 스테이션을 접속</title>
+<rect width="260" height="120" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 62 H240 M20 52 V72 M240 52 V72" />
+<circle cx="65" cy="62" r="3" fill="#222" stroke="none"/>
+<circle cx="110" cy="62" r="3" fill="#222" stroke="none"/>
+<circle cx="155" cy="62" r="3" fill="#222" stroke="none"/>
+<circle cx="205" cy="62" r="3" fill="#222" stroke="none"/>
+<circle cx="65" cy="28" r="7"/>
+<path d="M65 35 V62" />
+<circle cx="155" cy="28" r="7"/>
+<path d="M155 35 V62" />
+<circle cx="205" cy="28" r="7"/>
+<path d="M205 35 V62" />
+<circle cx="110" cy="98" r="7"/>
+<path d="M110 62 V91" />
+<text x="170" y="14" text-anchor="start" fill="#222" stroke="none" font-size="13">스테이션</text>
+<text x="30" y="92" text-anchor="start" fill="#222" stroke="none" font-size="13">송수신기</text>
+</g>
+</svg>

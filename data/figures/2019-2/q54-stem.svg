@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 130" width="330" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>OR 게이트 출력을 NOT에 통과시킨 값과 B를 AND한 회로</title>
+<rect width="330" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 30 H50" />
+<path d="M30 94 H40" />
+<circle cx="40" cy="94" r="3" fill="#222" stroke="none"/>
+
+<path d="M40 94 H210" />
+
+<path d="M20 30 H52" />
+<path d="M20 52 H30 V52" />
+<path d="M30 52 V94" />
+<path d="M52 23.0 Q80.6 23.0 96 41 Q80.6 59.0 52 59.0 Q64.32 41 52 23.0 Z" />
+<path d="M20 94 L40 94" />
+<path d="M96 41 H120" />
+
+<path d="M120 30.0 L142 41 L120 52.0 Z" />
+<circle cx="146" cy="41" r="4" fill="#fff"/>
+<path d="M150 41 L175 41 L175 70 L205 70" />
+<path d="M40 94 L40 94" />
+<path d="M40 94 V94" />
+<path d="M205 62.0 H231.0 A18.0 18.0 0 0 1 231.0 98.0 H205 Z" />
+<path d="M249 80 H290" />
+
+<text x="8" y="35" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="8" y="99" text-anchor="middle" fill="#222" stroke="none">B</text>
+<text x="300" y="85" text-anchor="start" fill="#222" stroke="none">X</text>
+</g>
+</svg>

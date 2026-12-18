@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 395" width="260" height="395" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>프로그래밍 절차 순서도: 오류가 있으면 착오 수정 후 다시 입력 단계로 돌아감</title>
+<rect width="260" height="395" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="115" y="5" width="120" height="26"/><text x="175.0" y="23.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">문제 분석</text>
+<path d="M175 31 V47" />
+<path d="M175 47 L171 39 L179 39 Z" fill="#222" stroke="none"/>
+<rect x="115" y="47" width="120" height="26"/><text x="175.0" y="65.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">입출력 설계</text>
+<path d="M175 73 V89" />
+<path d="M175 89 L171 81 L179 81 Z" fill="#222" stroke="none"/>
+<rect x="115" y="89" width="120" height="26"/><text x="175.0" y="107.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">순서도 작성</text>
+<path d="M175 115 V131" />
+<path d="M175 131 L171 123 L179 123 Z" fill="#222" stroke="none"/>
+<rect x="115" y="131" width="120" height="26"/><text x="175.0" y="149.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 코딩</text>
+<path d="M175 157 V173" />
+<path d="M175 173 L171 165 L179 165 Z" fill="#222" stroke="none"/>
+<rect x="115" y="173" width="120" height="26"/><text x="175.0" y="191.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 입력</text>
+<path d="M175 199 V215" />
+<path d="M175 215 L171 207 L179 207 Z" fill="#222" stroke="none"/>
+<rect x="115" y="215" width="120" height="26"/><text x="175.0" y="233.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 번역</text>
+<path d="M175 241 V258" />
+<path d="M175 258 L171 250 L179 250 Z" fill="#222" stroke="none"/>
+<path d="M175 258 L235 278 L175 298 L115 278 Z"/>
+<text x="175" y="283" text-anchor="middle" fill="#222" stroke="none" font-size="12">오류?</text>
+<path d="M175 298 V318" />
+<path d="M175 318 L171 310 L179 310 Z" fill="#222" stroke="none"/>
+<text x="188" y="312" text-anchor="start" fill="#222" stroke="none" font-size="11">NO</text>
+<rect x="115" y="320" width="120" height="26"/><text x="175.0" y="338.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">프로그램 실행</text>
+<path d="M175 346 V362" />
+<path d="M175 362 L171 354 L179 354 Z" fill="#222" stroke="none"/>
+<rect x="115" y="364" width="120" height="26"/><text x="175.0" y="382.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">문서화</text>
+<path d="M115 278 H60 V256" />
+<path d="M60 256 L56 264 L64 264 Z" fill="#222" stroke="none"/>
+<text x="90" y="272" text-anchor="middle" fill="#222" stroke="none" font-size="11">YES</text>
+<rect x="10" y="232" width="100" height="24"/><text x="60.0" y="249.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">착오 수정</text>
+<path d="M60 232 V36 H175" />
+<path d="M175 36 L167 32 L167 40 Z" fill="#222" stroke="none"/>
+</g>
+</svg>

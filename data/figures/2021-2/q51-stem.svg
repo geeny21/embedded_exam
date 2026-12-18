@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" width="340" height="170" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>AND 게이트 2개와 NOR 게이트 2개로 된 동기식 RS 플립플롭</title>
+<rect width="340" height="170" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="8" y="35" text-anchor="start" fill="#222" stroke="none" font-style="italic">R</text>
+<path d="M24 31 H70" />
+<text x="8" y="89" text-anchor="start" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M24 85 H50" />
+<circle cx="50" cy="85" r="3" fill="#222" stroke="none"/>
+<path d="M50 49 L50 121" />
+<path d="M50 49 H70" />
+<path d="M50 121 H70" />
+<text x="8" y="143" text-anchor="start" fill="#222" stroke="none" font-style="italic">S</text>
+<path d="M24 139 H70" />
+<path d="M70 22.0 H92.0 A18.0 18.0 0 0 1 92.0 58.0 H70 Z" />
+<path d="M70 112.0 H92.0 A18.0 18.0 0 0 1 92.0 148.0 H70 Z" />
+<path d="M110 40 L130 40 L130 31 L150 31" />
+<path d="M110 130 L130 130 L130 139 L150 139" />
+
+<path d="M170 22.0 Q198.6 22.0 214 40 Q198.6 58.0 170 58.0 Q182.32 40 170 22.0 Z" />
+<path d="M150 31.0 H174 M150 49.0 H174" />
+<circle cx="218" cy="40" r="4" fill="#fff"/>
+<path d="M222 40 H244" />
+<path d="M170 112.0 Q198.6 112.0 214 130 Q198.6 148.0 170 148.0 Q182.32 130 170 112.0 Z" />
+<path d="M150 121.0 H174 M150 139.0 H174" />
+<circle cx="218" cy="130" r="4" fill="#fff"/>
+<path d="M222 130 H244" />
+<circle cx="264" cy="40" r="3" fill="#222" stroke="none"/>
+<path d="M264 40 H300" />
+<text x="306" y="44" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q</text>
+<circle cx="264" cy="130" r="3" fill="#222" stroke="none"/>
+<path d="M264 130 H300" />
+<text x="306" y="134" text-anchor="start" fill="#222" stroke="none" font-style="italic">Q̄</text>
+<path d="M264 40 L264 75 L138 100 L138 121 L150 121" />
+<path d="M264 130 L264 95 L138 70 L138 49 L150 49" />
+</g>
+</svg>

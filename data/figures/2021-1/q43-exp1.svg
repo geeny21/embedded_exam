@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 150" width="430" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반가산기 회로도(XOR과 AND)와 블록도</title>
+<rect width="430" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="6" y="30" text-anchor="start" fill="#222" stroke="none">A</text>
+<text x="6" y="54" text-anchor="start" fill="#222" stroke="none">B</text>
+<path d="M20 29 H96" />
+<path d="M20 47 H96" />
+<circle cx="48" cy="29" r="3" fill="#222" stroke="none"/>
+<path d="M48 29 V99 H92" />
+<circle cx="70" cy="47" r="3" fill="#222" stroke="none"/>
+<path d="M70 47 V117 H92" />
+<path d="M92 20.0 Q120.6 20.0 136 38 Q120.6 56.0 92 56.0 Q104.32 38 92 20.0 Z" />
+<path d="M86 20.0 Q98.32 38 86 56.0" />
+<path d="M136 38 H180" />
+<text x="186" y="43" text-anchor="start" fill="#222" stroke="none" font-size="13">S=ĀB+AB̄</text>
+<path d="M92 90.0 H114.0 A18.0 18.0 0 0 1 114.0 126.0 H92 Z" />
+<path d="M132 108 H180" />
+<text x="186" y="113" text-anchor="start" fill="#222" stroke="none" font-size="13">C=AB</text>
+<rect x="335" y="55" width="80" height="40"/><text x="375.0" y="80.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">반가산기</text>
+<path d="M360 25 V55" />
+<path d="M390 25 V55" />
+<text x="360" y="18" text-anchor="middle" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="390" y="18" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M360 95 V118" />
+<path d="M360 118 L356 110 L364 110 Z" fill="#222" stroke="none"/>
+<path d="M390 95 V118" />
+<path d="M390 118 L386 110 L394 110 Z" fill="#222" stroke="none"/>
+<text x="360" y="136" text-anchor="middle" fill="#222" stroke="none" font-style="italic">S</text>
+<text x="390" y="136" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+</g>
+</svg>

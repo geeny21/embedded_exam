@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 135" width="230" height="135" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>스위치 X, Y를 병렬로 연결하고 램프 F를 점등하는 회로</title>
+<rect width="230" height="135" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M55 15 H70" />
+<circle cx="70" cy="15" r="3"/><circle cx="150" cy="15" r="3"/><path d="M73 15 L146 4" />
+<path d="M153 15 H165" />
+<path d="M55 45 H70" />
+<circle cx="70" cy="45" r="3"/><circle cx="150" cy="45" r="3"/><path d="M73 45 L146 34" />
+<path d="M153 45 H165" />
+<path d="M55 15 V45" />
+<path d="M165 15 V45" />
+<circle cx="55" cy="30" r="3" fill="#222" stroke="none"/>
+<circle cx="165" cy="30" r="3" fill="#222" stroke="none"/>
+<path d="M55 30 H20 V60" />
+<path d="M8 60 H32 M14 68 H26" />
+<path d="M20 68 V115 H190 V94" />
+<path d="M165 30 H190 V68" />
+<circle cx="190" cy="81" r="13"/>
+<path d="M182 84 q4 -8 8 0 t8 -4" />
+<text x="112" y="8" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X</text>
+<text x="112" y="66" text-anchor="middle" fill="#222" stroke="none" font-style="italic">Y</text>
+<text x="206" y="108" text-anchor="start" fill="#222" stroke="none" font-style="italic">F</text>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 150" width="230" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>0에서 -2VR 사이의 사다리꼴 파형</title>
+<rect width="230" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 10 V140" />
+<path d="M40 10 L36 18 L44 18 Z" fill="#222" stroke="none"/>
+<path d="M28 30 H200" />
+<path d="M200 30 L192 26 L192 34 Z" fill="#222" stroke="none"/>
+<text x="204" y="44" text-anchor="start" fill="#222" stroke="none" font-style="italic">t</text>
+<path d="M40 75 L65 120 H85 L130 30 H150 L180 75" />
+<path d="M40 75 H190 M105 30 V120" stroke-dasharray="5 4"/>
+<text x="34" y="28" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">0</text>
+<text x="34" y="79" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">-V<tspan font-size='11' dy='4'>R</tspan></text>
+<text x="34" y="124" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="13">-2V<tspan font-size='11' dy='4'>R</tspan></text>
+</g>
+</svg>
