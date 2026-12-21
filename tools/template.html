@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기능사 필기 모의고사</title>
+<style>
+  :root {
+    --bg: #f4f5fb; --card: #fff; --text: #171a2b; --muted: #6b7085; --line: #e4e6f0;
+    --primary: #4f46e5; --primary-soft: #eef0ff; --ok: #15803d; --ok-soft: #e7f7ec; --no: #c62828; --no-soft: #fdecec;
+    --shadow: 0 1px 2px rgba(23,26,43,.06), 0 8px 24px rgba(23,26,43,.06);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); word-break: keep-all; overflow-wrap: anywhere;
+         font: 15px/1.6 "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h2 { font-size: 16px; margin: 0 0 6px; color: var(--muted); }
+  .card { background: var(--card); border-radius: 20px; padding: 18px 20px; margin-bottom: 14px; box-shadow: var(--shadow); }
+  button { font: inherit; font-weight: 600; min-height: 40px; padding: 6px 18px; border: 0; border-radius: 12px;
+           background: var(--primary-soft); color: var(--primary); cursor: pointer; transition: transform .1s, filter .1s; }
+  button:hover:not(:disabled) { filter: brightness(.96); }
+  button:active:not(:disabled) { transform: scale(.97); }
+  button:disabled { opacity: .4; cursor: default; }
+  button.primary { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: #fff; }
+  button:focus-visible, input:focus-visible + span { outline: 3px solid #111; outline-offset: 2px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .spacer { flex: 1; }
+  .muted { font-size: 13px; color: var(--muted); }
+
+  /* 설정 화면 */
+  .hero { background: linear-gradient(135deg, #4338ca, #7c3aed); color: #fff; border-radius: 24px; padding: 24px 22px; margin-bottom: 14px; box-shadow: var(--shadow); }
+  .hero h1 { margin: 0; font-size: 23px; letter-spacing: -.02em; }
+  .hero p { margin: 4px 0 0; opacity: .85; font-size: 14px; }
+  .sec { --c: var(--primary); --soft: var(--primary-soft); border-top: 5px solid var(--c); }
+  .sec.exam { --c: #4f46e5; --soft: #eef0ff; }
+  .sec.cat { --c: #0f766e; --soft: #e2f5f2; }
+  .sec.count { --c: #b45309; --soft: #fdf1df; }
+  .sec.time { --c: #be185d; --soft: #fce8f1; }
+  .sec.order { --c: #0369a1; --soft: #e3f2fc; }
+  .sec-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+  .sec-title { font-size: 18px; font-weight: 800; color: var(--c); }   /* 본문 15px의 120% */
+  .sec-info { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--c); background: var(--soft); border-radius: 20px; padding: 2px 12px; }
+  .opt { position: relative; display: block; }
+  .opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .opt span { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 6px 14px;
+              border: 2px solid var(--line); border-radius: 14px; font-weight: 600; cursor: pointer; text-align: center; transition: background .12s, border-color .12s; }
+  .opt input:checked + span { background: var(--c); border-color: var(--c); color: #fff; }
+  .opt input:disabled + span { opacity: .35; cursor: default; }
+  .grid { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+  .grid.four { grid-template-columns: repeat(4, 1fr); }
+  .check { position: relative; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; cursor: pointer; }
+  .check input { width: 20px; height: 20px; margin: 0; accent-color: var(--c); cursor: pointer; }
+  .rounds { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
+  .all { display: flex; background: var(--soft); border-radius: 14px; padding: 10px 14px; margin-bottom: 4px; }
+  .year { display: grid; grid-template-columns: 80px 1fr; gap: 10px; align-items: center; padding: 10px 2px 0; }
+  .rounds .opt input:checked + span::before { content: "✓"; font-weight: 800; }
+  .startbar { position: sticky; bottom: 0; margin: 0 -16px -16px; padding: 10px 16px 14px; background: var(--bg); box-shadow: 0 -6px 16px rgba(23,26,43,.08); }
+  .startbar button { width: 100%; min-height: 54px; font-size: 17px; border-radius: 16px; }
+  .startbar p { margin: 0 0 6px; text-align: center; font-size: 13px; font-weight: 700; color: var(--muted); }
+
+  /* 풀이 화면 */
+  .bar { position: sticky; top: 0; z-index: 2; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); box-shadow: 0 1px 12px rgba(23,26,43,.08); }
+  .bar > div { max-width: 760px; margin: 0 auto; padding: 10px 16px; }
+  .timer { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; background: var(--primary-soft); color: var(--primary); border-radius: 12px; padding: 0 12px; }
+  .timer.low { background: var(--no-soft); color: var(--no); }
+  .meter { height: 6px; background: var(--line); border-radius: 6px; margin-top: 8px; overflow: hidden; }
+  .meter i { display: block; height: 100%; background: linear-gradient(90deg, #4f46e5, #7c3aed); transition: width .2s; }
+  .palette { display: flex; flex-wrap: wrap; gap: 5px; max-height: 70px; overflow: auto; margin-top: 8px; padding: 1px; }
+  .palette button { width: 34px; min-height: 30px; padding: 0; font-size: 13px; border-radius: 9px; background: #eceef6; color: var(--muted); }
+  .palette button.done { background: var(--primary); color: #fff; }
+  .q { scroll-margin-top: var(--bar, 150px); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+  .meta b { display: grid; place-items: center; min-width: 30px; height: 30px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); font-size: 15px; }
+  .stem { font-weight: 700; font-size: 16px; margin: 10px 0 12px; }
+  .stem .fig, .stem table, .stem .box { font-weight: normal; }
+  .choice { position: relative; display: flex; align-items: center; gap: 12px; padding: 10px 12px; margin-top: 8px; border: 2px solid var(--line); border-radius: 14px; }
+  .choice > input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .choice > span:not(.tag) { flex: none; font-size: 18px; color: var(--muted); }
+  label.choice { cursor: pointer; }
+  label.choice:hover { border-color: #c7c9f5; }
+  label.choice:has(input:checked) { background: var(--primary-soft); border-color: var(--primary); }
+  label.choice:has(input:checked) > span { color: var(--primary); font-weight: 800; }
+  label.choice:has(input:focus-visible) { outline: 3px solid #111; outline-offset: 2px; }
+  .choice.correct { background: var(--ok-soft); border-color: #4ca86a; }
+  .choice.wrong { background: var(--no-soft); border-color: #d96b6b; }
+  .choice > .tag { margin-left: auto; font-size: 12px; font-weight: 700; white-space: nowrap; }
+
+  /* 결과 화면 */
+  .result { text-align: center; }
+  .ring { --p: 0; --c: var(--ok); width: 150px; height: 150px; margin: 6px auto 10px; border-radius: 50%; display: grid; place-items: center;
+          background: radial-gradient(closest-side, #fff 78%, transparent 80% 100%), conic-gradient(var(--c) calc(var(--p) * 1%), var(--line) 0); }
+  .ring.fail { --c: var(--no); }
+  .score { font-size: 34px; font-weight: 800; line-height: 1.2; }
+  .cats { text-align: left; margin: 12px 0 16px; }
+  .cats .row { justify-content: space-between; font-size: 14px; margin-top: 8px; }
+  .result .actions { justify-content: center; margin-top: 12px; }
+  .exp { margin-top: 12px; padding: 12px 14px; background: #f6f7fc; border-radius: 14px; font-size: 14px; }
+  .mark { display: inline-block; font-weight: 800; font-size: 13px; border-radius: 20px; padding: 1px 12px; }
+  .mark.ok { color: var(--ok); background: var(--ok-soft); } .mark.no { color: var(--no); background: var(--no-soft); }
+
+  /* 문제 내용 */
+  .line { min-height: 1em; }
+  .bullet { padding-left: 1em; text-indent: -0.8em; }
+  .fig { display: block; max-width: 100%; height: auto; margin: 6px 0; background: #fff; border-radius: 8px; }
+  .box { border: 1px solid #444; border-radius: 8px; padding: 8px 12px; margin: 6px 0; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; margin: 6px 0; text-align: center; }
+  th, td { border: 1px solid #b8bbcc; padding: 2px 12px; white-space: nowrap; }
+  th { background: #eef0f6; }
+  .math { font-family: "Cambria Math", "Times New Roman", serif; white-space: nowrap; }
+  .math i { padding-right: 1px; }
+  .frac { display: inline-block; vertical-align: middle; text-align: center; margin: 0 2px; line-height: 1.3; }
+  .frac > span { display: block; padding: 0 3px; }
+  .frac > span + span { border-top: 1px solid; }
+  .over { border-top: 1px solid; }
+  dialog { border: 0; border-radius: 20px; padding: 20px; max-width: 340px; box-shadow: var(--shadow); }
+  dialog::backdrop { background: rgba(23,26,43,.45); }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<dialog id="ask"><p id="askText">답안을 제출할까요?</p><form method="dialog" class="row"><span class="spacer"></span><button value="no">취소</button><button value="yes" class="primary">확인</button></form></dialog>
+
+<script id="data" type="application/json"></script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("data").textContent);
+const CATS = DATA.index.categories;
+const EXAMS = DATA.index.exams;
+const RATIO = DATA.index.mockExam;
+const TITLE = DATA.index.title;
+// 같은 주소(GitHub 계정)의 다른 자격증 웹앱과 풀이 기록이 섞이지 않도록 제목을 넣는다
+const STORE = `mock-exam:${TITLE}`;
+document.title = TITLE;
+const MARKS = "①②③④";
+const app = document.getElementById("app");
+
+const ALL = [];
+for (const id of EXAMS)
+  for (const q of DATA.exams[id].questions)
+    ALL.push({ ...q, id: `${id}#${q.no}`, examId: id, key: q.group || `${id}#${q.no}` });
+const BY_ID = new Map(ALL.map(q => [q.id, q]));
+
+// ---------- 출제 ----------
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** 문제 순서: 섞기이면 무작위, 아니면 영역 → 회차 → 문제 번호 순 (한 회차 60문제면 원래 시험 순서) */
+function arrange(ids, order) {
+  if (order !== "number") return shuffle([...ids]);
+  const rank = id => { const q = BY_ID.get(id); return [Object.keys(CATS).indexOf(q.category), EXAMS.indexOf(q.examId), q.no]; };
+  return [...ids].sort((a, b) => { const x = rank(a), y = rank(b); return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; });
+}
+
+const pool = (exams, cat) => ALL.filter(q => exams.includes(q.examId) && (!cat || q.category === cat));
+
+/** 유사 문제(같은 group)는 여러 회차를 섞을 때만 하나로 센다. 한 회차만 고르면 실제 시험처럼 모두 낸다 */
+const unitKey = (q, exams) => exams.length === 1 ? q.id : q.key;
+
+/** 함께 낼 수 있는 최대 문제 수 */
+const capacity = (exams, cat) => new Set(pool(exams, cat).map(q => unitKey(q, exams))).size;
+
+/** 영역 비율대로 n문제를 나누고, 부족한 영역의 몫은 여유 있는 영역에 준다 */
+function quotas(n, available) {
+  const cats = Object.keys(available);
+  const total = cats.reduce((s, c) => s + (RATIO[c] || 0), 0);
+  const want = {}, got = {};
+  for (const c of cats) {
+    want[c] = n * (RATIO[c] || 0) / total;
+    got[c] = Math.min(Math.floor(want[c]), available[c]);
+  }
+  let left = n - cats.reduce((s, c) => s + got[c], 0);
+  while (left > 0) {
+    const open = cats.filter(c => got[c] < available[c]);
+    if (!open.length) break;
+    open.sort((a, b) => (want[b] - got[b]) - (want[a] - got[a]));
+    got[open[0]]++;
+    left--;
+  }
+  return got;
+}
+
+function pick(exams, cat, n) {
+  const units = new Map();
+  for (const q of pool(exams, cat)) {
+    const key = unitKey(q, exams);
+    if (!units.has(key)) units.set(key, []);
+    units.get(key).push(q);
+  }
+  const chosen = shuffle([...units.values()].map(list => list[Math.floor(Math.random() * list.length)]));
+  const buckets = {};
+  for (const c of Object.keys(CATS)) buckets[c] = chosen.filter(q => q.category === c);
+  const count = quotas(n, Object.fromEntries(Object.entries(buckets).map(([c, l]) => [c, l.length])));
+  return Object.keys(CATS).flatMap(c => buckets[c].slice(0, count[c])).map(q => q.id);
+}
+
+// ---------- 상태 저장 ----------
+let state = { phase: "setup", settings: { exams: null, cat: "", count: 60, minutes: 60, order: "shuffle" } };   // exams: null이면 전체
+let timerId = null;
+
+function store() {
+  try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { /* 저장 불가여도 풀이는 가능 */ }
+}
+
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE));
+    if (!saved || !saved.settings) return;
+    const ids = [...(saved.ids || []), ...(saved.retry?.ids || [])];
+    state = ids.every(id => BY_ID.has(id)) ? saved : { phase: "setup", settings: saved.settings };
+  } catch (e) { /* 저장된 값이 깨졌으면 처음부터 */ }
+}
+
+// ---------- 표시 ----------
+const SYMBOLS = { ll: "≪", gg: "≫", le: "≤", ge: "≥", neq: "≠", approx: "≈", leftarrow: "←", rightarrow: "→",
+  triangle: "△", Delta: "Δ", alpha: "α", beta: "β", mu: "μ", pi: "π", tau: "τ", omega: "ω", Omega: "Ω",
+  oplus: "⊕", odot: "⊙", cdot: "·", times: "×", div: "÷", pm: "±", infty: "∞" };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function math(tex) {
+  let i = 0;
+  function atom() {
+    const c = tex[i++];
+    if (c === undefined) return "";
+    if (c === "{") { const s = seq(); i++; return s; }
+    if (c === "_") return "<sub>" + atom() + "</sub>";
+    if (c === "^") return "<sup>" + atom() + "</sup>";
+    if (c === "\\") {
+      const name = /^[A-Za-z]+|^./.exec(tex.slice(i))?.[0] ?? "";
+      i += name.length;
+      if (name === "frac") { const a = atom(), b = atom(); return `<span class="frac"><span>${a}</span><span>${b}</span></span>`; }
+      if (name === "overline") return `<span class="over">${atom()}</span>`;
+      if (name === "sqrt") return `√<span class="over">${atom()}</span>`;
+      if (name in SYMBOLS) return " " + SYMBOLS[name] + " ";
+      return esc(name);
+    }
+    if (/[A-Za-z]/.test(c)) return `<i>${c}</i>`;
+    if (c === "=" || c === "+") return ` ${c} `;
+    if (c === "-") return " − ";
+    if (c === " ") return "";
+    return esc(c);
+  }
+  function seq() {
+    let out = "";
+    while (i < tex.length && tex[i] !== "}") out += atom();
+    return out;
+  }
+  let out = "";
+  while (i < tex.length) out += atom();
+  return `<span class="math">${out}</span>`;
+}
+
+const inline = s => String(s).split("$").map((part, k) => k % 2 ? math(part) : esc(part)).join("");
+
+function render(c) {
+  if (c === undefined || c === null) return "";
+  if (typeof c === "string")
+    return c.split("\n").map(l => `<div class="line${l.startsWith("- ") ? " bullet" : ""}">${inline(l.replace(/^- /, "• "))}</div>`).join("");
+  if (Array.isArray(c)) return c.map(render).join("");
+  if (c.type === "figure") return `<img class="fig" src="${DATA.figures[c.src]}" alt="${esc(c.alt)}">`;
+  if (c.type === "box") return `<div class="box">${render(c.content)}</div>`;
+  const row = (cells, tag) => "<tr>" + cells.map(x => `<${tag}>${inline(x)}</${tag}>`).join("") + "</tr>";
+  let h = "";
+  if (c.groups) h += "<tr>" + c.groups.map(([t, n]) => `<th colspan="${+n}">${inline(t)}</th>`).join("") + "</tr>";
+  if (c.header) h += row(c.header, "th");
+  return `<div class="scroll"><table>${h}${c.rows.map(r => row(r, "td")).join("")}</table></div>`;
+}
+
+const contentOf = ch => ch && typeof ch === "object" && "content" in ch ? ch.content : ch;
+const clock = sec => `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
+
+function confirmBox(text) {
+  const dlg = document.getElementById("ask");
+  document.getElementById("askText").textContent = text;
+  dlg.returnValue = "no";
+  dlg.showModal();
+  return new Promise(done => dlg.addEventListener("close", () => done(dlg.returnValue === "yes"), { once: true }));
+}
+
+// ---------- ① 설정 ----------
+/** 고른 회차. null(전체)이면 나중에 추가한 회차도 포함한다 */
+const selectedExams = s => s.exams === null ? [...EXAMS] : EXAMS.filter(id => s.exams.includes(id));
+
+/** 이전 버전에서 저장한 설정(exam 하나)을 옮긴다 */
+function upgrade(s) {
+  if (s.exams === undefined) s.exams = s.exam ? [s.exam] : null;
+  delete s.exam;
+}
+
+/** 회차를 연도별로 묶는다. "2012-1" → 2012년 / 1회 */
+function years() {
+  const map = new Map();
+  for (const id of EXAMS) {
+    const m = /^(\d{4})-(.+)$/.exec(id);
+    const year = m ? `${m[1]}년` : "기타";
+    if (!map.has(year)) map.set(year, []);
+    map.get(year).push({ id, label: m ? `${m[2]}회` : DATA.exams[id].title });
+  }
+  return [...map];
+}
+
+/** 보기 버튼 묶음. 문제 수는 10단위, 선택 가능한 수를 넘으면 저장값은 두고 화면에서만 줄인다 */
+const effectiveCount = (s, max) => Math.max(10, Math.min(s.count, max));
+
+function radios(name, items, current) {
+  return items.map(([value, text, off]) =>
+    `<label class="opt"><input type="radio" name="${name}" data-key="${name}:${esc(value)}" value="${esc(value)}" ${String(value) === String(current) ? "checked" : ""} ${off ? "disabled" : ""}><span>${esc(text)}</span></label>`).join("");
+}
+
+function drawSetup() {
+  const s = state.settings;
+  upgrade(s);
+  const chosen = selectedExams(s);
+  const cap = capacity(chosen, s.cat);
+  const max = Math.min(60, Math.floor(cap / 10) * 10);
+  const count = effectiveCount(s, max);
+  const counts = [];
+  for (let n = 10; n <= 60; n += 10) counts.push([n, `${n}문제`, n > max]);
+
+  const section = (cls, title, info, html) =>
+    `<section class="card sec ${cls}" role="group" aria-label="${title}"><div class="sec-head"><span class="sec-title">${title}</span><span class="sec-info">${info}</span></div>${html}</section>`;
+  const rounds = years().map(([year, list]) => `<div class="year">
+      <label class="check"><input type="checkbox" data-key="year:${year}" data-year="${list.map(e => e.id).join(",")}">${esc(year)}</label>
+      <div class="grid rounds">${list.map(e => `<label class="opt"><input type="checkbox" data-key="exam:${e.id}" data-exam="${esc(e.id)}" ${chosen.includes(e.id) ? "checked" : ""}><span>${esc(e.label)}</span></label>`).join("")}</div>
+    </div>`).join("");
+
+  const ready = chosen.length > 0 && max >= 10;
+  const catName = s.cat ? CATS[s.cat] : "전체 영역";
+  const order = s.order === "number" ? "number" : "shuffle";
+  const orderName = order === "number" ? "번호순" : "섞기";
+  const notice = !chosen.length ? "회차를 선택하세요" : !ready ? "이 범위에는 문제가 10개보다 적습니다"
+    : `${chosen.length}개 회차 · ${catName} · ${count}문제 · ${s.minutes}분 · ${orderName}`;
+
+  app.innerHTML = `<main>
+    <div class="hero"><h1>${esc(TITLE)}</h1><p>회차와 영역을 골라 실전처럼 풀어 보세요.</p></div>
+    ${section("exam", "회차", `${chosen.length}개 선택`, `<label class="check all"><input type="checkbox" id="allExams" data-key="all">전체</label>${rounds}`)}
+    ${section("cat", "영역", `${cap}문제 가능`, `<div class="grid wide">${radios("cat", [["", "전체"], ...Object.entries(CATS)], s.cat)}</div>`)}
+    ${section("count", "문제 수", ready ? `${count}문제` : "-", `<div class="grid">${radios("count", counts, ready ? count : "")}</div><p class="muted">${chosen.length === 1 ? "한 회차만 고르면 그 회차의 문제를 모두 낼 수 있습니다." : "여러 회차를 고르면 비슷한 문제는 하나만 냅니다."}</p>`)}
+    ${section("time", "시험 시간", `${s.minutes}분`, `<div class="grid four">${radios("minutes", [15, 30, 45, 60].map(m => [m, `${m}분`]), s.minutes)}</div>`)}
+    ${section("order", "문제 순서", orderName, `<div class="grid wide">${radios("order", [["shuffle", "섞기"], ["number", "번호순"]], order)}</div><p class="muted">번호순은 영역, 회차, 문제 번호 순서로 냅니다. 보기 순서는 바뀌지 않습니다.</p>`)}
+    <div class="startbar"><p>${esc(notice)}</p><button class="primary" id="start" ${ready ? "" : "disabled"}>시험 시작</button></div>
+  </main>`;
+
+  // 전체·연도 체크박스의 체크/일부 선택 상태
+  const mark = (box, ids) => {
+    const on = ids.filter(id => chosen.includes(id)).length;
+    box.checked = on === ids.length;
+    box.indeterminate = on > 0 && on < ids.length;
+  };
+  const all = document.getElementById("allExams");
+  mark(all, EXAMS);
+  app.querySelectorAll("[data-year]").forEach(el => mark(el, el.dataset.year.split(",")));
+
+  const redraw = el => {
+    store();
+    drawSetup();
+    app.querySelector(`[data-key="${el.dataset.key}"]`)?.focus({ preventScroll: true });
+  };
+  const setExams = ids => { s.exams = EXAMS.every(id => ids.includes(id)) ? null : EXAMS.filter(id => ids.includes(id)); };
+  all.onchange = () => { s.exams = all.checked ? null : []; redraw(all); };
+  app.querySelectorAll("[data-year], [data-exam]").forEach(el => el.onchange = () => {
+    const ids = el.dataset.year ? el.dataset.year.split(",") : [el.dataset.exam];
+    const rest = selectedExams(s).filter(id => !ids.includes(id));
+    setExams(el.checked ? [...rest, ...ids] : rest);
+    redraw(el);
+  });
+  app.querySelectorAll("input[type=radio]").forEach(el => el.onchange = () => {
+    s[el.name] = el.name === "cat" || el.name === "order" ? el.value : +el.value;
+    redraw(el);
+  });
+  document.getElementById("start").onclick = startExam;
+}
+
+function startExam() {
+  const s = state.settings;
+  const chosen = selectedExams(s);
+  const count = effectiveCount(s, Math.min(60, Math.floor(capacity(chosen, s.cat) / 10) * 10));
+  state = { phase: "exam", settings: s, ids: arrange(pick(chosen, s.cat, count), s.order), answers: {},
+            startedAt: Date.now(), endsAt: Date.now() + s.minutes * 60000 };
+  store();
+  show();
+}
+
+// ---------- ② 풀이 (④ 다시 풀기 공용) ----------
+const current = () => state.phase === "retry" ? state.retry : state;
+
+function drawSolve() {
+  const retry = state.phase === "retry";
+  const { ids, answers } = current();
+  app.innerHTML = `<div class="bar"><div>
+      <div class="row">
+        ${retry ? "<b>틀린 문제 다시 풀기</b>" : '<span class="timer" id="timer"></span>'}
+        <span class="muted" id="progress"></span><span class="spacer"></span>
+        <button id="quit">${retry ? "결과로 돌아가기" : "그만두기"}</button>
+        <button class="primary" id="submit">${retry ? "채점하기" : "답안 제출"}</button>
+      </div>
+      <div class="meter"><i id="meter"></i></div>
+      <div class="palette">${ids.map((id, i) => `<button data-go="${i}">${i + 1}</button>`).join("")}</div>
+    </div></div>
+    <main>${ids.map((id, i) => {
+      const q = BY_ID.get(id);
+      return `<section class="card q" id="q${i}">
+        <div class="meta"><b>${i + 1}</b>${esc(CATS[q.category])}</div>
+        <div class="stem">${render(q.stem)}</div>
+        ${q.choices.map((ch, k) => `<label class="choice"><input type="radio" name="a${i}" data-id="${esc(id)}" value="${k + 1}" ${answers[id] === k + 1 ? "checked" : ""}><span>${MARKS[k]}</span><div>${render(contentOf(ch))}</div></label>`).join("")}
+      </section>`;
+    }).join("")}</main>`;
+
+  const progress = () => {
+    const done = ids.filter(id => current().answers[id]).length;
+    document.getElementById("progress").textContent = `${done} / ${ids.length} 풀이`;
+    document.getElementById("meter").style.width = `${done / ids.length * 100}%`;
+    app.querySelectorAll(".palette button").forEach((b, i) => b.classList.toggle("done", !!current().answers[ids[i]]));
+  };
+  app.querySelectorAll("input[type=radio]").forEach(el => el.onchange = () => {
+    current().answers[el.dataset.id] = +el.value;
+    store();
+    progress();
+  });
+  app.querySelectorAll("[data-go]").forEach(b => b.onclick = () => document.getElementById("q" + b.dataset.go).scrollIntoView());
+  document.getElementById("submit").onclick = async () => {
+    const rest = ids.filter(id => !current().answers[id]).length;
+    const text = rest ? `안 푼 문제가 ${rest}개 있습니다. 제출할까요?` : "답안을 제출할까요?";
+    const phase = state.phase;
+    if (await confirmBox(text) && state.phase === phase) submit();
+  };
+  document.getElementById("quit").onclick = async () => {
+    if (retry) { state.phase = "result"; store(); show(); return; }
+    if (await confirmBox("풀던 시험을 버리고 설정 화면으로 갈까요?") && state.phase === "exam") newExam();
+  };
+  progress();
+  document.documentElement.style.setProperty("--bar", app.querySelector(".bar").offsetHeight + 10 + "px");
+  if (!retry) {
+    tick();
+    if (state.phase === "exam") timerId = setInterval(tick, 500);
+  }
+}
+
+function tick() {
+  const left = Math.max(0, Math.ceil((state.endsAt - Date.now()) / 1000));
+  if (left === 0) { document.getElementById("ask").close("no"); submit(true); return; }
+  const el = document.getElementById("timer");
+  el.textContent = clock(left);
+  el.classList.toggle("low", left <= 300);
+}
+
+function submit(timedOut = false) {
+  clearInterval(timerId);
+  if (state.phase === "retry") state.phase = "retryResult";
+  else {
+    state.phase = "result";
+    state.timedOut = timedOut;
+    state.used = Math.round((Math.min(Date.now(), state.endsAt) - state.startedAt) / 1000);
+    state.wrongOnly = false;
+  }
+  store();
+  show();
+}
+
+// ---------- ③ 결과 ----------
+const isRight = (id, answers) => answers[id] === BY_ID.get(id).answer;
+
+function reviewCard(id, no, answers) {
+  const q = BY_ID.get(id), mine = answers[id], ok = mine === q.answer;
+  const choices = q.choices.map((ch, k) => {
+    const n = k + 1, cls = n === q.answer ? " correct" : n === mine ? " wrong" : "";
+    const tag = [n === mine ? "내 답" : "", n === q.answer ? "정답" : ""].filter(Boolean).join(" · ");
+    return `<div class="choice${cls}"><span>${MARKS[k]}</span><div>${render(contentOf(ch))}</div><span class="tag">${tag}</span></div>`;
+  }).join("");
+  const notes = q.choices.map((ch, k) => ch?.note ? `<div class="row" style="flex-wrap:nowrap;align-items:flex-start"><span>${MARKS[k]}</span><div>${render(ch.note)}</div></div>` : "").join("");
+  return `<section class="card q">
+    <div class="meta"><b>${no}</b>${esc(CATS[q.category])} · ${esc(DATA.exams[q.examId].title)} ${q.no}번
+      <span class="mark ${ok ? "ok" : "no"}">${ok ? "정답" : mine ? "오답" : "안 풂"}</span></div>
+    <div class="stem">${render(q.stem)}</div>${choices}
+    <div class="exp"><b>해설</b>${render(q.explanation)}${notes}</div>
+  </section>`;
+}
+
+function drawResult() {
+  const retry = state.phase === "retryResult";
+  const { ids, answers } = retry ? state.retry : state;
+  const right = ids.filter(id => isRight(id, answers)).length;
+  const wrong = ids.filter(id => !isRight(id, answers));
+  const firstScore = Math.round(state.ids.filter(id => isRight(id, state.answers)).length / state.ids.length * 100);
+  let summary;
+  if (retry) {
+    summary = `<h2>다시 풀기 결과</h2><div class="ring" style="--p:${right / ids.length * 100}"><div class="score">${right} / ${ids.length}</div></div>
+      <p>${wrong.length ? `아직 틀린 문제가 ${wrong.length}개 있습니다.` : "틀렸던 문제를 모두 맞혔습니다."}</p>
+      <p class="muted">처음 점수 ${firstScore}점</p>`;
+  } else {
+    const byCat = Object.entries(CATS).map(([c, name]) => {
+      const list = ids.filter(id => BY_ID.get(id).category === c);
+      if (!list.length) return "";
+      const ok = list.filter(id => isRight(id, answers)).length;
+      return `<div class="row"><span>${esc(name)}</span><b>${ok} / ${list.length}</b></div><div class="meter"><i style="width:${ok / list.length * 100}%"></i></div>`;
+    }).join("");
+    const passed = firstScore >= 60;
+    summary = `<h2>시험 결과</h2><div class="ring ${passed ? "" : "fail"}" style="--p:${firstScore}"><div class="score">${firstScore}점</div></div>
+      <span class="mark ${passed ? "ok" : "no"}">${passed ? "합격" : "불합격"}</span>
+      <p>${ids.length}문제 중 ${right}개 정답 · 걸린 시간 ${clock(state.used)}${state.timedOut ? " (시간이 끝나 자동 제출)" : ""}</p>
+      <div class="cats">${byCat}</div>`;
+  }
+  const only = !retry && state.wrongOnly;
+  app.innerHTML = `<main><div class="card result">${summary}<div class="row actions">
+      ${wrong.length ? `<button class="primary" id="again">틀린 문제 다시 풀기 (${wrong.length})</button>` : ""}
+      ${retry ? '<button id="back">처음 결과 보기</button>' : wrong.length ? `<button id="filter">${only ? "전체 보기" : "틀린 문제만 보기"}</button>` : ""}
+      <button id="new">새 시험</button></div></div>
+    ${ids.map((id, i) => only && isRight(id, answers) ? "" : reviewCard(id, i + 1, answers)).join("")}</main>`;
+  const on = (name, fn) => { const el = document.getElementById(name); if (el) el.onclick = fn; };
+  on("again", () => {
+    state.retry = { ids: arrange(wrong, state.settings.order), answers: {} };
+    state.phase = "retry";
+    store();
+    show();
+  });
+  on("back", () => { state.phase = "result"; store(); show(); });
+  on("filter", () => { state.wrongOnly = !state.wrongOnly; store(); drawResult(); });
+  on("new", newExam);
+}
+
+function newExam() {
+  clearInterval(timerId);
+  state = { phase: "setup", settings: state.settings };
+  store();
+  show();
+}
+
+function show() {
+  clearInterval(timerId);
+  if (state.phase === "exam" || state.phase === "retry") drawSolve();
+  else if (state.phase === "result" || state.phase === "retryResult") drawResult();
+  else drawSetup();
+  scrollTo(0, 0);
+}
+
+restore();
+show();
+</script>
+
+
+</body></html>
